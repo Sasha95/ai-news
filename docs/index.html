@@ -54,6 +54,7 @@
 <main class="wrap"></main>
 <footer class="wrap muted"></footer>
 <script type="module">
+import { search } from './search.js'
 const $ = s => document.querySelector(s)
 
 // Tiny DOM builder: text goes into text nodes and links must be http(s), so feed content can't inject HTML.
@@ -76,6 +77,9 @@ const tabFromHash = () => (location.hash.slice(1) in TABS ? location.hash.slice(
 const S = { tab: tabFromHash(), lang: localStorage.getItem('lang') || 'orig', group: '', cat: '', days: '7', q: '', view: 'new', cats: new Set() }
 const set = patch => { Object.assign(S, patch); render() }
 const tr = (it, field) => (S.lang !== 'orig' && it.tr?.[S.lang]?.[field]) || it[field]
+const trs = (it, field) => Object.values(it.tr ?? {}).map(t => t[field])
+const nothing = () => h('p', { class: 'muted' }, 'Ничего не найдено')
+const searchBox = (placeholder, draw) => h('input', { type: 'search', placeholder, value: S.q, oninput: e => { S.q = e.target.value; draw() } })
 
 const rtf = new Intl.RelativeTimeFormat('ru', { numeric: 'auto' })
 function ago(d) {
@@ -117,20 +121,20 @@ const newsCard = n => h('article', { class: n.importance >= 4 ? 'card hot' : 'ca
 function newsView() {
   const list = h('div')
   const draw = () => {
-    const q = S.q.trim().toLowerCase()
     const since = Date.now() - S.days * 864e5
-    const items = data.news.filter(n => Date.parse(n.date) >= since && (!S.group || n.group === S.group) && (!S.cat || n.category === S.cat) &&
-      (!q || JSON.stringify([n.title, n.summary, n.source, n.tr]).toLowerCase().includes(q)))
+    const items = data.news.filter(n => Date.parse(n.date) >= since && (!S.group || n.group === S.group) && (!S.cat || n.category === S.cat))
+    const found = search(items, S.q, n => [[n.title, trs(n, 'title'), n.tags], [n.summary, trs(n, 'summary'), n.source]])
+    if (found) return list.replaceChildren(found.length ? h('h2', {}, `Найдено: ${found.length}`) : nothing(), ...found.map(newsCard))
     const days = new Map()
     for (const n of items) days.set(dayName(n.date), [...(days.get(dayName(n.date)) ?? []), n])
     list.replaceChildren(...(items.length
       ? [...days].flatMap(([day, ns]) => [h('h2', {}, day), ...ns.sort((a, b) => b.importance - a.importance).map(newsCard)])
-      : [h('p', { class: 'muted' }, 'Ничего не найдено')]))
+      : [nothing()]))
   }
   draw()
   return [
     h('div', { class: 'filters' },
-      h('input', { type: 'search', placeholder: 'Поиск по новостям', value: S.q, oninput: e => { S.q = e.target.value; draw() } }),
+      searchBox('Поиск по новостям на любом языке', draw),
       seg({ '': 'Все источники', ...GROUP }, S.group, group => set({ group })),
       seg({ '': 'Все темы', ...CAT }, S.cat, cat => set({ cat })),
       seg({ 1: 'Сутки', 3: '3 дня', 7: 'Неделя' }, S.days, days => set({ days }))),
@@ -148,15 +152,22 @@ const repoCard = r => h('article', { class: 'card' },
     r.topics.map(t => h('span', { class: 'tag' }, t))))
 
 function reposView() {
-  const items = data.repos.filter(r => r.views.includes(S.view) && (!S.cats.size || r.cats.some(c => S.cats.has(c)))).sort((a, b) => b.stars - a.stars)
+  const list = h('div')
+  const draw = () => {
+    const items = data.repos.filter(r => r.views.includes(S.view) && (!S.cats.size || r.cats.some(c => S.cats.has(c)))).sort((a, b) => b.stars - a.stars)
+    const found = search(items, S.q, r => [[r.name, r.topics, r.tags], [r.desc, trs(r, 'desc'), r.language]]) ?? items
+    list.replaceChildren(...(found.length ? found.map(repoCard) : [nothing()]))
+  }
+  draw()
   const toggle = c => { S.cats.has(c) ? S.cats.delete(c) : S.cats.add(c); render() }
   return [
     h('div', { class: 'filters' },
+      searchBox('Поиск по репозиториям на любом языке', draw),
       seg({ new: 'Новые за 30 дней', top: 'Популярные, обновлялись за неделю' }, S.view, view => set({ view })),
       h('div', { class: 'row' },
         h('button', { 'aria-pressed': String(!S.cats.size), onclick: () => { S.cats.clear(); render() } }, 'Все категории'),
         data.repoCats.map(c => h('button', { 'aria-pressed': String(S.cats.has(c)), onclick: () => toggle(c) }, c)))),
-    items.length ? items.map(repoCard) : h('p', { class: 'muted' }, 'Ничего не найдено'),
+    list,
   ]
 }
 

@@ -231,6 +231,18 @@ ${JSON.stringify(repos.map((r, i) => ({ id: String(i), desc: r.desc })))}`,
   for (const r of out) if (repos[Number(r.id)]) repos[Number(r.id)].tr = r.tr
 }
 
+// Search tags (names, topic, synonyms in every site language) let a search in one language find items in another.
+async function tag(items) {
+  const input = items.map((it, i) => ({ id: String(i), title: it.title ?? it.name, text: (it.summary ?? [it.desc, ...it.topics].join(' ')).slice(0, 300) }))
+  const { items: out } = await claude(
+    `Below are AI news items and GitHub repositories. For each one return tags for the site search: 5-8 short lowercase keywords in each of these languages: ${langs}. Include names (companies, products, models, people), the topic, and synonyms and related terms people would type to find it, e.g. for a speech model: tts, text-to-speech, voice, озвучка, синтез речи, голос.
+
+${JSON.stringify(input)}`,
+    list({ type: 'object', required: ['id', 'tags'], properties: { id: { type: 'string' }, tags: { type: 'array', items: { type: 'string' } } } }),
+  )
+  for (const r of out) if (items[Number(r.id)]) items[Number(r.id)].tags = r.tags.slice(0, 24)
+}
+
 async function digest(news) {
   const day = news.filter(n => now - Date.parse(n.date) < DAY).sort((a, b) => b.importance - a.importance).slice(0, 40)
   if (day.length < 3) return null
@@ -259,6 +271,14 @@ if (process.argv.includes('--test')) {
   assert.equal(cleanUrl('javascript:alert(1)'), null)
   assert.equal(cleanUrl('', 'https://x.com/'), null)
   assert.equal(cleanUrl('/news/a', 'https://x.com/blog'), 'https://x.com/news/a')
+  const { search } = await import('./docs/search.js')
+  const docs = [{ title: 'New TTS model', tags: ['озвучка', 'синтез речи'] }, { title: 'Агенты для браузера' }, { title: 'Browser agent framework' }, { title: 'Browser automation framework' }]
+  const find = q => search(docs, q, d => [[d.title, d.tags], []])?.map(d => docs.indexOf(d))
+  assert.equal(find(' для '), undefined) // only stop words: no search, the site shows everything
+  assert.deepEqual(find('озвучки'), [0]) // found by a tag, another word form
+  assert.deepEqual(find('агентов в браузере'), [1])
+  assert.deepEqual(find('browser agents'), [2]) // a short query needs all its words
+  assert.deepEqual(find('browser agent framework'), [2, 3]) // a longer one can miss one, ranked by words matched
   console.log('self-check ok')
   process.exit()
 }
@@ -270,11 +290,14 @@ const [pending, repos] = await Promise.all([
   fetchRepos().catch(e => (errors.push({ source: 'GitHub', error: e.message }), prev.repos)),
 ])
 const prevRepos = new Map(prev.repos.map(r => [r.name, r]))
-for (const r of repos) if (prevRepos.get(r.name)?.desc === r.desc) r.tr = prevRepos.get(r.name).tr
+for (const r of repos) {
+  const p = prevRepos.get(r.name)
+  if (p?.desc === r.desc) Object.assign(r, { tr: p.tr, tags: p.tags })
+}
 
 const batch = pending.slice(0, MAX_NEW)
 const untranslated = repos.filter(r => r.desc && !r.tr).slice(0, MAX_NEW)
-const inChunks = (items, fn) => Array.from({ length: Math.ceil(items.length / CHUNK) }, (_, i) => fn(items.slice(i * CHUNK, (i + 1) * CHUNK)))
+const inChunks = (items, fn, size = CHUNK) => Array.from({ length: Math.ceil(items.length / size) }, (_, i) => fn(items.slice(i * size, (i + 1) * size)))
 console.log(`Claude: ${batch.length} of ${pending.length} new items, ${untranslated.length} repo descriptions`)
 const jobs = await Promise.allSettled([...inChunks(batch, enrich), ...inChunks(untranslated, translateRepos)])
 const failures = jobs.filter(j => j.status === 'rejected').map(j => j.reason.message)
@@ -283,6 +306,11 @@ const done = batch.filter(it => 'keep' in it)
 for (const it of done) state.seen[it.url] = iso(now)
 const kept = done.filter(it => it.keep).map(({ keep, ...it }) => it)
 const news = [...kept, ...prev.news].filter(n => now - Date.parse(n.date) < WINDOW).sort((a, b) => b.date.localeCompare(a.date))
+
+// New items, plus any left untagged by a failed run. Tags are short, so chunks are bigger.
+const untagged = [...news, ...repos].filter(it => !it.tags)
+console.log(`Claude: search tags for ${untagged.length} items`)
+for (const j of await Promise.allSettled(inChunks(untagged, tag, 100))) if (j.status === 'rejected') failures.push(j.reason.message)
 
 let digestOut = prev.digest
 if (kept.length || !digestOut) {
