@@ -1,0 +1,54 @@
+# Every 6 hours: collect news with Claude Code on your subscription, commit the data, deploy docs/ to GitHub Pages.
+# Setup: README.md, section "Публикация на GitHub Pages".
+name: collect
+
+on:
+  schedule:
+    - cron: '23 */6 * * *' # UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write # commit docs/data.json and state.json
+  pages: write
+  id-token: write
+
+concurrency: collect
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install Claude Code
+        run: |
+          curl -fsSL https://claude.ai/install.sh | bash -s stable
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Collect news
+        run: node collect.mjs
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }} # from `claude setup-token`
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }} # optional, e.g. sonnet
+          GITHUB_TOKEN: ${{ github.token }} # higher GitHub search rate limit
+
+      - name: Commit data
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/data.json state.json
+          git diff --cached --quiet || { git commit -m "data: $(date -u +%FT%RZ)" && git pull --rebase -q && git push; }
+
+      - uses: actions/upload-pages-artifact@v5
+        if: ${{ !cancelled() }}
+        with:
+          path: docs
+
+      - uses: actions/deploy-pages@v5
+        id: deploy
+        if: ${{ !cancelled() }}
