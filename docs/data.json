@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T20:59:45.978Z",
+ "updatedAt": "2026-12-02T21:03:35.975Z",
  "langs": [
   "ru",
   "en"
@@ -7245,7 +7245,7 @@
    "name": "ersinkoc/phonebox",
    "url": "https://github.com/ersinkoc/phonebox",
    "desc": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
-   "stars": 10658,
+   "stars": 10660,
    "language": "JavaScript",
    "topics": [
     "android",
@@ -7452,7 +7452,7 @@
    "name": "nexu-io/opengame",
    "url": "https://github.com/nexu-io/opengame",
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-   "stars": 4900,
+   "stars": 4901,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -7533,7 +7533,7 @@
    "name": "gary23w/f-ck_data_brokers",
    "url": "https://github.com/gary23w/f-ck_data_brokers",
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-   "stars": 4031,
+   "stars": 4034,
    "language": "Python",
    "topics": [
     "ccpa",
@@ -7544,7 +7544,7 @@
     "lgpd"
    ],
    "created": "2026-11-26T17:53:07Z",
-   "pushed": "2026-12-02T16:00:25Z",
+   "pushed": "2026-12-02T21:03:24Z",
    "cats": [
     "AI для разработки"
    ],
@@ -7695,7 +7695,7 @@
    "name": "sybil-solutions/inference-optimisation-skill",
    "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
    "desc": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
-   "stars": 3085,
+   "stars": 3086,
    "language": "Python",
    "topics": [
     "agent-skill",
@@ -7856,7 +7856,7 @@
    "name": "erkamyaman/unslop-anything",
    "url": "https://github.com/erkamyaman/unslop-anything",
    "desc": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-   "stars": 2364,
+   "stars": 2365,
    "language": "JavaScript",
    "topics": [
     "accessibility",
@@ -7896,7 +7896,7 @@
    "name": "voyager-so/vork",
    "url": "https://github.com/voyager-so/vork",
    "desc": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
-   "stars": 2218,
+   "stars": 2219,
    "language": "Rust",
    "topics": [
     "3d",
@@ -8220,7 +8220,7 @@
    "name": "morluto/rea",
    "url": "https://github.com/morluto/rea",
    "desc": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-   "stars": 487205,
+   "stars": 487211,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -8231,7 +8231,7 @@
     "cpp"
    ],
    "created": "2026-04-14T00:51:32Z",
-   "pushed": "2026-12-02T20:59:29Z",
+   "pushed": "2026-12-02T21:02:38Z",
    "cats": [
     "AI для разработки"
    ],
@@ -8260,7 +8260,7 @@
    "name": "affaan-m/ECC",
    "url": "https://github.com/affaan-m/ECC",
    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-   "stars": 315234,
+   "stars": 315238,
    "language": "JavaScript",
    "topics": [
     "ai-agents",
@@ -8301,7 +8301,7 @@
    "name": "NousResearch/hermes-agent",
    "url": "https://github.com/NousResearch/hermes-agent",
    "desc": "The agent that grows with you",
-   "stars": 267776,
+   "stars": 267778,
    "language": "Python",
    "topics": [
     "ai",
@@ -8312,7 +8312,7 @@
     "claude"
    ],
    "created": "2025-07-22T22:22:28Z",
-   "pushed": "2026-12-02T20:58:07Z",
+   "pushed": "2026-12-02T21:01:45Z",
    "cats": [
     "AI для разработки",
     "Агенты и LLM-фреймворки"
@@ -8353,7 +8353,7 @@
     "development"
    ],
    "created": "2019-06-22T09:24:21Z",
-   "pushed": "2026-12-02T20:45:07Z",
+   "pushed": "2026-12-02T21:01:36Z",
    "cats": [
     "AI для разработки"
    ],
@@ -8621,7 +8621,7 @@
    "name": "Graphify-Labs/graphify",
    "url": "https://github.com/Graphify-Labs/graphify",
    "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-   "stars": 156266,
+   "stars": 156269,
    "language": "Python",
    "topics": [
     "ai-agents",
@@ -8662,7 +8662,7 @@
    "name": "stablyai/orca",
    "url": "https://github.com/stablyai/orca",
    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "stars": 151453,
+   "stars": 151454,
    "language": "TypeScript",
    "topics": [
     "agent-ide",
@@ -8673,7 +8673,7 @@
     "codex"
    ],
    "created": "2026-03-17T03:28:57Z",
-   "pushed": "2026-12-02T20:59:45Z",
+   "pushed": "2026-12-02T21:03:36Z",
    "cats": [
     "AI для разработки",
     "Агенты и LLM-фреймворки"
@@ -8713,7 +8713,7 @@
     "codex"
    ],
    "created": "2026-03-11T21:22:45Z",
-   "pushed": "2026-12-02T20:58:40Z",
+   "pushed": "2026-12-02T21:03:22Z",
    "cats": [
     "AI для разработки",
     "Агенты и LLM-фреймворки"
@@ -8743,7 +8743,7 @@
    "name": "VoltAgent/awesome-design-md",
    "url": "https://github.com/VoltAgent/awesome-design-md",
    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-   "stars": 131218,
+   "stars": 131220,
    "language": null,
    "topics": [
     "awesome-list",
@@ -8754,7 +8754,7 @@
     "landing-page"
    ],
    "created": "2026-03-31T16:37:01Z",
-   "pushed": "2026-12-02T14:27:46Z",
+   "pushed": "2026-12-02T21:01:45Z",
    "cats": [
     "AI для разработки"
    ],
@@ -8946,7 +8946,7 @@
    "name": "pbakaus/impeccable",
    "url": "https://github.com/pbakaus/impeccable",
    "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-   "stars": 120910,
+   "stars": 120911,
    "language": "Rust",
    "topics": [
     "agent-skills",
@@ -8985,7 +8985,7 @@
    "name": "paperclipai/paperclip",
    "url": "https://github.com/paperclipai/paperclip",
    "desc": "The open-source app everyone uses to manage agents at work",
-   "stars": 118962,
+   "stars": 118963,
    "language": "TypeScript",
    "topics": [
     "acpx",
@@ -8996,7 +8996,7 @@
     "ai-engineering"
    ],
    "created": "2026-03-02T15:01:51Z",
-   "pushed": "2026-12-02T20:53:18Z",
+   "pushed": "2026-12-02T21:03:17Z",
    "cats": [
     "AI для разработки",
     "Агенты и LLM-фреймворки"
@@ -9718,7 +9718,7 @@
     "multi-agent"
    ],
    "created": "2026-11-19T16:28:22Z",
-   "pushed": "2026-12-02T20:50:51Z",
+   "pushed": "2026-12-02T21:00:20Z",
    "cats": [
     "Агенты и LLM-фреймворки"
    ],
@@ -9827,7 +9827,7 @@
    "name": "deepseek-ai/deepseek-harness",
    "url": "https://github.com/deepseek-ai/deepseek-harness",
    "desc": "DeepSeek Harness: Everything is a Plugin.",
-   "stars": 290138,
+   "stars": 290139,
    "language": "TypeScript",
    "topics": [
     "ai-agents",
@@ -9865,7 +9865,7 @@
    "name": "firecrawl/firecrawl",
    "url": "https://github.com/firecrawl/firecrawl",
    "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-   "stars": 215281,
+   "stars": 215283,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -9905,7 +9905,7 @@
    "name": "microsoft/markitdown",
    "url": "https://github.com/microsoft/markitdown",
    "desc": "Python tool for converting files and office documents to Markdown.",
-   "stars": 199495,
+   "stars": 199497,
    "language": "Python",
    "topics": [
     "autogen",
@@ -9945,7 +9945,7 @@
    "name": "langchain-ai/langchain",
    "url": "https://github.com/langchain-ai/langchain",
    "desc": "The agent engineering platform.",
-   "stars": 150310,
+   "stars": 150309,
    "language": "Python",
    "topics": [
     "agents",
@@ -10114,7 +10114,7 @@
     "animation"
    ],
    "created": "2026-03-10T01:51:06Z",
-   "pushed": "2026-12-02T20:54:35Z",
+   "pushed": "2026-12-02T21:02:45Z",
    "cats": [
     "Агенты и LLM-фреймворки",
     "Генерация медиа"
@@ -10187,7 +10187,7 @@
    "name": "cheaper-inference/OmniRoute",
    "url": "https://github.com/cheaper-inference/OmniRoute",
    "desc": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
-   "stars": 91839,
+   "stars": 91840,
    "language": "TypeScript",
    "topics": [
     "a2a",
@@ -10347,7 +10347,7 @@
    "name": "microsoft/ai-agents-for-beginners",
    "url": "https://github.com/microsoft/ai-agents-for-beginners",
    "desc": "18 Lessons to Get Started Building AI Agents",
-   "stars": 81532,
+   "stars": 81533,
    "language": "Jupyter Notebook",
    "topics": [
     "agentic-ai",
@@ -10507,7 +10507,7 @@
    "name": "hyperionaidev/smolmaxxing",
    "url": "https://github.com/hyperionaidev/smolmaxxing",
    "desc": "maxxing the ability to run different LLMs on the smallest devices possible",
-   "stars": 1195,
+   "stars": 1196,
    "language": "Objective-C++",
    "topics": [
     "edge-ai",
@@ -11366,7 +11366,7 @@
     "gemma"
    ],
    "created": "2023-11-29T16:50:09Z",
-   "pushed": "2026-12-02T20:59:25Z",
+   "pushed": "2026-12-02T21:02:10Z",
    "cats": [
     "Модели и локальный запуск",
     "Генерация медиа"
@@ -12007,7 +12007,7 @@
     "pdf"
    ],
    "created": "2024-01-10T05:17:42Z",
-   "pushed": "2026-12-02T00:03:51Z",
+   "pushed": "2026-12-02T21:00:43Z",
    "cats": [
     "Модели и локальный запуск"
    ],
@@ -12199,7 +12199,7 @@
    "name": "Tracer-Cloud/opensre",
    "url": "https://github.com/Tracer-Cloud/opensre",
    "desc": "The open-source agent for CI/CD reliability.",
-   "stars": 17560,
+   "stars": 17562,
    "language": "Python",
    "topics": [
     "alerting",
@@ -13045,7 +13045,7 @@
    "name": "Comfy-Org/ComfyUI",
    "url": "https://github.com/Comfy-Org/ComfyUI",
    "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-   "stars": 149648,
+   "stars": 149649,
    "language": "Python",
    "topics": [
     "ai",
@@ -13056,7 +13056,7 @@
     "stable-diffusion"
    ],
    "created": "2023-01-17T03:15:56Z",
-   "pushed": "2026-12-02T19:25:50Z",
+   "pushed": "2026-12-02T21:01:24Z",
    "cats": [
     "Генерация медиа"
    ],
@@ -13168,7 +13168,7 @@
    "name": "OpenMontageInc/OpenMontage",
    "url": "https://github.com/OpenMontageInc/OpenMontage",
    "desc": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
-   "stars": 85089,
+   "stars": 85090,
    "language": "Python",
    "topics": [
     "agent",
@@ -13448,7 +13448,7 @@
    "name": "lemomo-ai/lemo-opuscar",
    "url": "https://github.com/lemomo-ai/lemo-opuscar",
    "desc": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-   "stars": 24193,
+   "stars": 24194,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -13574,7 +13574,7 @@
    "name": "nexu-io/openmotion",
    "url": "https://github.com/nexu-io/openmotion",
    "desc": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude",
-   "stars": 18341,
+   "stars": 18342,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -13694,7 +13694,7 @@
    "name": "JuneYaooo/rea-video",
    "url": "https://github.com/JuneYaooo/rea-video",
    "desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-   "stars": 15665,
+   "stars": 15666,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -13970,5 +13970,10 @@
    ]
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "Import AI",
+   "error": "HTTP 403"
+  }
+ ]
 }
