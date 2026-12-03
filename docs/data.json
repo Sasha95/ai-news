@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T20:09:55.320Z",
+ "updatedAt": "2026-12-03T20:14:45.195Z",
  "langs": [
   "ru",
   "en"
@@ -10288,7 +10288,7 @@
    "name": "erkamyaman/rust-anything",
    "url": "https://github.com/erkamyaman/rust-anything",
    "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-   "stars": 13433,
+   "stars": 13434,
    "language": "Rust",
    "topics": [
     "agent-skills",
@@ -10331,7 +10331,7 @@
    "name": "ersinkoc/phonebox",
    "url": "https://github.com/ersinkoc/phonebox",
    "desc": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
-   "stars": 11304,
+   "stars": 11307,
    "language": "JavaScript",
    "topics": [
     "android",
@@ -10412,7 +10412,7 @@
    "name": "EL4CTEO/fast-anything",
    "url": "https://github.com/EL4CTEO/fast-anything",
    "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-   "stars": 5729,
+   "stars": 5730,
    "language": "Rust",
    "topics": [
     "agent-skills",
@@ -10540,7 +10540,7 @@
    "name": "wrong-nebula/forma",
    "url": "https://github.com/wrong-nebula/forma",
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-   "stars": 4368,
+   "stars": 4384,
    "language": "Rust",
    "topics": [
     "3d",
@@ -10636,7 +10636,7 @@
     "llama-cpp"
    ],
    "created": "2026-11-10T20:01:01Z",
-   "pushed": "2026-12-03T20:04:21Z",
+   "pushed": "2026-12-03T20:10:31Z",
    "cats": [
     "AI для разработки"
    ],
@@ -10665,7 +10665,7 @@
    "name": "DeadInternetStudios/100x-engineer-skill",
    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
    "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-   "stars": 3960,
+   "stars": 3962,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -10707,7 +10707,7 @@
    "name": "INK-Q/agy-fast",
    "url": "https://github.com/INK-Q/agy-fast",
    "desc": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-   "stars": 3636,
+   "stars": 3637,
    "language": "TypeScript",
    "topics": [
     "ai-agent",
@@ -10992,7 +10992,7 @@
    "name": "voyager-so/vork",
    "url": "https://github.com/voyager-so/vork",
    "desc": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
-   "stars": 2301,
+   "stars": 2305,
    "language": "Rust",
    "topics": [
     "3d",
@@ -11045,7 +11045,7 @@
     "claude-code"
    ],
    "created": "2026-11-09T00:50:28Z",
-   "pushed": "2026-12-03T20:03:49Z",
+   "pushed": "2026-12-03T20:12:37Z",
    "cats": [
     "AI для разработки",
     "Агенты и LLM-фреймворки"
@@ -11242,7 +11242,7 @@
    "name": "Moh4696/cinematic-skill",
    "url": "https://github.com/Moh4696/cinematic-skill",
    "desc": "Agent skill for narrated cinematic films built entirely from code.",
-   "stars": 1308,
+   "stars": 1309,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -11325,7 +11325,7 @@
    "name": "morluto/rea",
    "url": "https://github.com/morluto/rea",
    "desc": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-   "stars": 488393,
+   "stars": 488394,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -11336,7 +11336,7 @@
     "cpp"
    ],
    "created": "2026-04-14T00:51:32Z",
-   "pushed": "2026-12-03T20:03:15Z",
+   "pushed": "2026-12-03T20:12:31Z",
    "cats": [
     "AI для разработки",
     "Плагины и навыки агентов"
@@ -11366,7 +11366,7 @@
    "name": "affaan-m/ECC",
    "url": "https://github.com/affaan-m/ECC",
    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-   "stars": 315821,
+   "stars": 315822,
    "language": "JavaScript",
    "topics": [
     "ai-agents",
@@ -11407,7 +11407,7 @@
    "name": "NousResearch/hermes-agent",
    "url": "https://github.com/NousResearch/hermes-agent",
    "desc": "The agent that grows with you",
-   "stars": 268045,
+   "stars": 268048,
    "language": "Python",
    "topics": [
     "ai",
@@ -11418,7 +11418,7 @@
     "claude"
    ],
    "created": "2025-07-22T22:22:28Z",
-   "pushed": "2026-12-03T20:08:54Z",
+   "pushed": "2026-12-03T20:14:11Z",
    "cats": [
     "AI для разработки",
     "Агенты и LLM-фреймворки"
@@ -11489,7 +11489,7 @@
    "name": "Significant-Gravitas/AutoGPT",
    "url": "https://github.com/Significant-Gravitas/AutoGPT",
    "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-   "stars": 188270,
+   "stars": 188271,
    "language": "Python",
    "topics": [
     "agentic-ai",
@@ -11500,7 +11500,7 @@
     "automation"
    ],
    "created": "2023-03-16T09:21:07Z",
-   "pushed": "2026-12-03T20:00:08Z",
+   "pushed": "2026-12-03T20:13:57Z",
    "cats": [
     "AI для разработки",
     "Агенты и LLM-фреймворки",
@@ -11575,7 +11575,7 @@
    "name": "open-webui/open-webui",
    "url": "https://github.com/open-webui/open-webui",
    "desc": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-   "stars": 160151,
+   "stars": 160152,
    "language": "Svelte",
    "topics": [
     "ai",
@@ -11661,7 +11661,7 @@
    "name": "farion1231/cc-switch",
    "url": "https://github.com/farion1231/cc-switch",
    "desc": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-   "stars": 158982,
+   "stars": 158983,
    "language": "Rust",
    "topics": [
     "ai-tools",
@@ -11701,7 +11701,7 @@
    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-   "stars": 158137,
+   "stars": 158138,
    "language": "Python",
    "topics": [
     "ai-skills",
@@ -11782,7 +11782,7 @@
    "name": "stablyai/orca",
    "url": "https://github.com/stablyai/orca",
    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "stars": 153996,
+   "stars": 154001,
    "language": "TypeScript",
    "topics": [
     "agent-ide",
@@ -11793,7 +11793,7 @@
     "codex"
    ],
    "created": "2026-03-17T03:28:57Z",
-   "pushed": "2026-12-03T20:09:06Z",
+   "pushed": "2026-12-03T20:13:42Z",
    "cats": [
     "AI для разработки",
     "Агенты и LLM-фреймворки"
@@ -11985,7 +11985,7 @@
    "name": "addyosmani/agent-skills",
    "url": "https://github.com/addyosmani/agent-skills",
    "desc": "Production-grade engineering skills for AI coding agents.",
-   "stars": 122402,
+   "stars": 122404,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -12070,7 +12070,7 @@
    "name": "paperclipai/paperclip",
    "url": "https://github.com/paperclipai/paperclip",
    "desc": "The open-source app everyone uses to manage agents at work",
-   "stars": 119202,
+   "stars": 119203,
    "language": "TypeScript",
    "topics": [
     "acpx",
@@ -12081,7 +12081,7 @@
     "ai-engineering"
    ],
    "created": "2026-03-02T15:01:51Z",
-   "pushed": "2026-12-03T20:01:38Z",
+   "pushed": "2026-12-03T20:13:17Z",
    "cats": [
     "AI для разработки",
     "Плагины и навыки агентов",
@@ -12234,7 +12234,7 @@
    "name": "tt-a1i/archify",
    "url": "https://github.com/tt-a1i/archify",
    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-   "stars": 102908,
+   "stars": 102909,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -12311,7 +12311,7 @@
    "name": "heygen-com/hyperframes",
    "url": "https://github.com/heygen-com/hyperframes",
    "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-   "stars": 95288,
+   "stars": 95290,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -12322,7 +12322,7 @@
     "animation"
    ],
    "created": "2026-03-10T01:51:06Z",
-   "pushed": "2026-12-03T20:09:37Z",
+   "pushed": "2026-12-03T20:14:10Z",
    "cats": [
     "AI для разработки",
     "Плагины и навыки агентов",
@@ -12600,7 +12600,7 @@
    "name": "Moh4696/inkworks-skill",
    "url": "https://github.com/Moh4696/inkworks-skill",
    "desc": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
-   "stars": 827,
+   "stars": 828,
    "language": "JavaScript",
    "topics": [
     "3d",
@@ -12999,7 +12999,7 @@
    "name": "pbakaus/impeccable",
    "url": "https://github.com/pbakaus/impeccable",
    "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-   "stars": 121462,
+   "stars": 121466,
    "language": "Rust",
    "topics": [
     "agent-skills",
@@ -13009,7 +13009,7 @@
     "slop"
    ],
    "created": "2025-11-16T01:52:04Z",
-   "pushed": "2026-12-03T20:08:04Z",
+   "pushed": "2026-12-03T20:13:05Z",
    "cats": [
     "Плагины и навыки агентов"
    ],
@@ -13078,7 +13078,7 @@
    "name": "mvanhorn/last30days-skill",
    "url": "https://github.com/mvanhorn/last30days-skill",
    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-   "stars": 80149,
+   "stars": 80151,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -13118,7 +13118,7 @@
    "name": "cathrynlavery/diagram-design",
    "url": "https://github.com/cathrynlavery/diagram-design",
    "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-   "stars": 78490,
+   "stars": 78492,
    "language": "HTML",
    "topics": [
     "agent-skills",
@@ -13276,7 +13276,7 @@
    "name": "emilkowalski/skills",
    "url": "https://github.com/emilkowalski/skills",
    "desc": "Skills for Designers and Engineers.",
-   "stars": 62466,
+   "stars": 62467,
    "language": "Markdown",
    "topics": [
     "agent-skills",
@@ -13355,7 +13355,7 @@
    "name": "hesreallyhim/awesome-claude-code",
    "url": "https://github.com/hesreallyhim/awesome-claude-code",
    "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top n",
-   "stars": 59322,
+   "stars": 59323,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -13630,7 +13630,7 @@
    "name": "microsoft/FreeHand",
    "url": "https://github.com/microsoft/FreeHand",
    "desc": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lo",
-   "stars": 1026,
+   "stars": 1030,
    "language": "Python",
    "topics": [
     "agent-harness",
@@ -14616,7 +14616,7 @@
    "name": "github/spec-kit",
    "url": "https://github.com/github/spec-kit",
    "desc": "💫 Toolkit to help you get started with SDD or any other process!",
-   "stars": 153668,
+   "stars": 153670,
    "language": "Python",
    "topics": [
     "ai",
@@ -15336,7 +15336,7 @@
     "pydantic"
    ],
    "created": "2024-06-21T15:55:04Z",
-   "pushed": "2026-12-03T20:08:40Z",
+   "pushed": "2026-12-03T20:11:01Z",
    "cats": [
     "Метафреймворки"
    ],
@@ -15375,7 +15375,7 @@
     "ai-observability"
    ],
    "created": "2026-02-11T17:02:53Z",
-   "pushed": "2026-12-03T20:08:04Z",
+   "pushed": "2026-12-03T20:11:58Z",
    "cats": [
     "Метафреймворки"
    ],
@@ -15403,7 +15403,7 @@
    "name": "Canner/WrenAI",
    "url": "https://github.com/Canner/WrenAI",
    "desc": "GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Amazon Redshift, Databricks and more.",
-   "stars": 18471,
+   "stars": 18472,
    "language": "Python",
    "topics": [
     "ai-agents",
@@ -15526,7 +15526,7 @@
     "spec-driven-development"
    ],
    "created": "2026-05-22T11:36:21Z",
-   "pushed": "2026-12-03T19:47:09Z",
+   "pushed": "2026-12-03T20:13:52Z",
    "cats": [
     "Метафреймворки"
    ],
@@ -16713,7 +16713,7 @@
     "quantization"
    ],
    "created": "2024-06-20T20:13:34Z",
-   "pushed": "2026-12-03T20:10:17Z",
+   "pushed": "2026-12-03T20:13:11Z",
    "cats": [
     "Оптимизация токенов и инференса"
    ],
@@ -17367,7 +17367,7 @@
    "name": "TIGER-AI-Lab/WebsiteBench",
    "url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
    "desc": "Can AI agents rebuild websites through browser exploration?",
-   "stars": 921,
+   "stars": 922,
    "language": "Python",
    "topics": [
     "agent-evaluation",
@@ -17488,7 +17488,7 @@
    "name": "sherwinvishesh/clara",
    "url": "https://github.com/sherwinvishesh/clara",
    "desc": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-   "stars": 795,
+   "stars": 796,
    "language": "TypeScript",
    "topics": [
     "agile",
@@ -17579,7 +17579,7 @@
     "multi-agent"
    ],
    "created": "2026-11-19T16:28:22Z",
-   "pushed": "2026-12-03T20:08:04Z",
+   "pushed": "2026-12-03T20:11:45Z",
    "cats": [
     "Агенты и LLM-фреймворки"
    ],
@@ -17686,7 +17686,7 @@
    "name": "firecrawl/firecrawl",
    "url": "https://github.com/firecrawl/firecrawl",
    "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-   "stars": 216144,
+   "stars": 216147,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -17777,7 +17777,7 @@
     "deepagents"
    ],
    "created": "2022-10-17T02:58:36Z",
-   "pushed": "2026-12-03T20:10:32Z",
+   "pushed": "2026-12-03T20:12:57Z",
    "cats": [
     "Агенты и LLM-фреймворки"
    ],
@@ -17844,7 +17844,7 @@
    "name": "google-gemini/gemini-cli",
    "url": "https://github.com/google-gemini/gemini-cli",
    "desc": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-   "stars": 109559,
+   "stars": 109560,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -17927,7 +17927,7 @@
    "name": "Ebony-Vinyl/dsh-our-free-model",
    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
    "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-   "stars": 93599,
+   "stars": 93601,
    "language": "JavaScript",
    "topics": [
     "ai-agents",
@@ -17970,7 +17970,7 @@
    "name": "cheaper-inference/OmniRoute",
    "url": "https://github.com/cheaper-inference/OmniRoute",
    "desc": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
-   "stars": 92024,
+   "stars": 92025,
    "language": "TypeScript",
    "topics": [
     "a2a",
@@ -19115,7 +19115,7 @@
    "name": "harry0703/MoneyPrinterTurbo",
    "url": "https://github.com/harry0703/MoneyPrinterTurbo",
    "desc": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-   "stars": 147435,
+   "stars": 147437,
    "language": "Python",
    "topics": [
     "ai-video-generator",
@@ -19405,7 +19405,7 @@
     "anthropic"
    ],
    "created": "2025-01-05T22:47:49Z",
-   "pushed": "2026-12-03T20:10:27Z",
+   "pushed": "2026-12-03T20:13:54Z",
    "cats": [
     "Воркфлоу и автоматизация"
    ],
@@ -19521,7 +19521,7 @@
     "microservice-framework"
    ],
    "created": "2019-10-16T22:15:35Z",
-   "pushed": "2026-12-03T20:11:00Z",
+   "pushed": "2026-12-03T20:12:03Z",
    "cats": [
     "Воркфлоу и автоматизация"
    ],
@@ -19826,7 +19826,7 @@
    "name": "iamajmeena/neonclipping",
    "url": "https://github.com/iamajmeena/neonclipping",
    "desc": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
-   "stars": 3254,
+   "stars": 3255,
    "language": "Python",
    "topics": [
     "ai-video-clipper",
@@ -20203,7 +20203,7 @@
     "llm"
    ],
    "created": "2026-11-23T08:48:17Z",
-   "pushed": "2026-12-03T20:04:06Z",
+   "pushed": "2026-12-03T20:11:32Z",
    "cats": [
     "Модели и локальный запуск"
    ],
@@ -20534,7 +20534,7 @@
    "name": "ollama/ollama",
    "url": "https://github.com/ollama/ollama",
    "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "stars": 189006,
+   "stars": 189007,
    "language": "Go",
    "topics": [
     "deepseek",
@@ -20545,7 +20545,7 @@
     "gpt-oss"
    ],
    "created": "2023-06-26T19:39:32Z",
-   "pushed": "2026-12-03T19:56:57Z",
+   "pushed": "2026-12-03T20:14:32Z",
    "cats": [
     "Модели и локальный запуск"
    ],
@@ -20991,7 +20991,7 @@
     "desktop-app"
    ],
    "created": "2026-01-14T01:39:31Z",
-   "pushed": "2026-12-03T20:11:11Z",
+   "pushed": "2026-12-03T20:12:10Z",
    "cats": [
     "Модели и локальный запуск"
    ],
@@ -22290,7 +22290,7 @@
     "huggingface"
    ],
    "created": "2026-04-09T21:40:26Z",
-   "pushed": "2026-12-03T20:11:18Z",
+   "pushed": "2026-12-03T20:13:35Z",
    "cats": [
     "Генерация медиа"
    ],
@@ -22319,7 +22319,7 @@
    "name": "OpenMontageInc/OpenMontage",
    "url": "https://github.com/OpenMontageInc/OpenMontage",
    "desc": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
-   "stars": 85340,
+   "stars": 85341,
    "language": "Python",
    "topics": [
     "agent",
@@ -22370,7 +22370,7 @@
     "distributed"
    ],
    "created": "2023-03-18T22:58:02Z",
-   "pushed": "2026-12-03T20:01:28Z",
+   "pushed": "2026-12-03T20:14:29Z",
    "cats": [
     "Генерация медиа"
    ],
@@ -22519,7 +22519,7 @@
    "name": "invoke-ai/InvokeAI",
    "url": "https://github.com/invoke-ai/InvokeAI",
    "desc": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation ",
-   "stars": 29225,
+   "stars": 29226,
    "language": "TypeScript",
    "topics": [
     "ai-art",
@@ -22759,7 +22759,7 @@
    "name": "JuneYaooo/rea-video",
    "url": "https://github.com/JuneYaooo/rea-video",
    "desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-   "stars": 15949,
+   "stars": 15950,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -23080,5 +23080,10 @@
    ]
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "Import AI",
+   "error": "HTTP 403"
+  }
+ ]
 }
