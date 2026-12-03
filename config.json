@@ -1,8 +1,12 @@
 {
   "langs": ["ru", "en"],
   "repoCategories": {
-    "AI для разработки": "mcp OR claude-code OR coding-agent OR ai-coding OR vibe-coding OR agent-skills",
+    "AI для разработки": "mcp OR claude-code OR coding-agent OR ai-coding OR vibe-coding OR agentic-coding",
+    "Плагины и навыки агентов": "agent-skills OR claude-skills OR claude-code-plugin OR claude-code-plugins OR codex-skills OR subagents",
+    "Метафреймворки": "spec-driven-development OR spec-driven OR sdd OR context-engineering OR agent-harness OR harness-engineering",
+    "Оптимизация токенов и инференса": "token-optimization OR token-efficiency OR context-compression OR prompt-compression OR inference-optimization OR quantization",
     "Агенты и LLM-фреймворки": "ai-agents OR agent-framework OR multi-agent OR rag OR llm-framework OR langchain",
+    "Воркфлоу и автоматизация": "agentic-workflow OR agentic-workflows OR ai-workflow OR ai-automation OR workflow-automation OR n8n",
     "Модели и локальный запуск": "local-llm OR llm-inference OR fine-tuning OR ollama OR llamacpp OR vllm",
     "Генерация медиа": "text-to-image OR text-to-video OR text-to-speech OR image-generation OR video-generation OR comfyui"
   },

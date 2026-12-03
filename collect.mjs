@@ -150,6 +150,8 @@ async function fetchRepos() {
   const views = { new: `created:>${since(30)}`, top: `stars:>500 pushed:>${since(7)}` }
   const headers = { accept: 'application/vnd.github+json' }
   if (process.env.GITHUB_TOKEN) headers.authorization = `Bearer ${process.env.GITHUB_TOKEN}`
+  // GitHub search allows 30 requests a minute with a token and 10 without: space out tokenless (local) runs.
+  const pause = process.env.GITHUB_TOKEN ? 0 : 6500
   const repos = new Map()
   for (const [cat, topics] of Object.entries(config.repoCategories))
     for (const [view, filter] of Object.entries(views)) {
@@ -161,6 +163,7 @@ async function fetchRepos() {
         if (!repo.views.includes(view)) repo.views.push(view)
         repos.set(r.full_name, repo)
       }
+      await new Promise(r => setTimeout(r, pause))
     }
   return [...repos.values()]
 }
