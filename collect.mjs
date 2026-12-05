@@ -238,7 +238,7 @@ ${JSON.stringify(repos.map((r, i) => ({ id: String(i), desc: r.desc })))}`,
 async function tag(items) {
   const input = items.map((it, i) => ({ id: String(i), title: it.title ?? it.name, text: (it.summary ?? [it.desc, ...it.topics].join(' ')).slice(0, 300) }))
   const { items: out } = await claude(
-    `Below are AI news items and GitHub repositories. For each one return tags for the site search: 5-8 short lowercase keywords in each of these languages: ${langs}. Include names (companies, products, models, people), the topic, and synonyms and related terms people would type to find it, e.g. for a speech model: tts, text-to-speech, voice, speech synthesis, voiceover.
+    `Below are AI news items and GitHub repositories. For each one return tags for the site search: 5-8 short lowercase keywords in each of these languages: ${langs}. Include names (companies, products, models, people), the topic, and synonyms and related terms people would type to find it, e.g. for a speech model: tts, text-to-speech, voice, озвучка, синтез речи, голос.
 
 ${JSON.stringify(input)}`,
     list({ type: 'object', required: ['id', 'tags'], properties: { id: { type: 'string' }, tags: { type: 'array', items: { type: 'string' } } } }),
@@ -275,11 +275,11 @@ if (process.argv.includes('--test')) {
   assert.equal(cleanUrl('', 'https://x.com/'), null)
   assert.equal(cleanUrl('/news/a', 'https://x.com/blog'), 'https://x.com/news/a')
   const { search } = await import('./docs/search.js')
-  const docs = [{ title: 'New TTS model', tags: ['voiceover', 'speech synthesis'] }, { title: 'Coding assistants compared' }, { title: 'Browser agent framework' }, { title: 'Browser automation framework' }]
+  const docs = [{ title: 'New TTS model', tags: ['озвучка', 'синтез речи'] }, { title: 'Агенты для браузера' }, { title: 'Browser agent framework' }, { title: 'Browser automation framework' }]
   const find = q => search(docs, q, d => [[d.title, d.tags], []])?.map(d => docs.indexOf(d))
-  assert.equal(find(' for '), undefined) // only stop words: no search, the site shows everything
-  assert.deepEqual(find('voiceovers'), [0]) // found by a tag, another word form
-  assert.deepEqual(find('assistants for coding'), [1])
+  assert.equal(find(' для '), undefined) // only stop words: no search, the site shows everything
+  assert.deepEqual(find('озвучки'), [0]) // found by a tag, another word form
+  assert.deepEqual(find('агентов в браузере'), [1])
   assert.deepEqual(find('browser agents'), [2]) // a short query needs all its words
   assert.deepEqual(find('browser agent framework'), [2, 3]) // a longer one can miss one, ranked by words matched
   console.log('self-check ok')

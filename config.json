@@ -1,5 +1,5 @@
 {
-  "langs": ["en"],
+  "langs": ["ru", "en"],
   "repoCategories": {
     "AI coding": "mcp OR claude-code OR coding-agent OR ai-coding OR vibe-coding OR agentic-coding",
     "Agent plugins & skills": "agent-skills OR claude-skills OR claude-code-plugin OR claude-code-plugins OR codex-skills OR subagents",
@@ -37,6 +37,9 @@
     { "name": "Latent Space", "url": "https://www.latent.space/feed", "group": "community" },
     { "name": "Import AI", "url": "https://importai.substack.com/feed", "group": "community" },
     { "name": "Interconnects", "url": "https://www.interconnects.ai/feed", "group": "community" },
-    { "name": "Ahead of AI", "url": "https://magazine.sebastianraschka.com/feed", "group": "community" }
+    { "name": "Ahead of AI", "url": "https://magazine.sebastianraschka.com/feed", "group": "community" },
+    { "name": "Habr: AI", "url": "https://habr.com/ru/rss/hub/artificial_intelligence/all/?fl=ru", "group": "ru" },
+    { "name": "Habr: ML", "url": "https://habr.com/ru/rss/hub/machine_learning/all/?fl=ru", "group": "ru" },
+    { "name": "Habr: NLP", "url": "https://habr.com/ru/rss/hub/natural_language_processing/all/?fl=ru", "group": "ru" }
   ]
 }

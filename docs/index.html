@@ -70,40 +70,86 @@ function h(tag, attrs = {}, ...kids) {
   return el
 }
 
-const CAT = { models: 'Models', products: 'Products', dev: 'Dev tools', research: 'Research', business: 'Business', policy: 'Policy & safety' }
-const GROUP = { company: 'Companies', media: 'Media', community: 'Community' }
-const TABS = { digest: 'Digest', news: 'News', repos: 'Repositories' }
-const tabFromHash = () => (location.hash.slice(1) in TABS ? location.hash.slice(1) : 'digest')
-const S = { tab: tabFromHash(), lang: localStorage.getItem('lang') || 'orig', group: '', cat: '', days: '7', q: '', view: 'new', cats: new Set() }
+// Site languages. The switch changes the interface and the content together: news, the digest and repo
+// descriptions are shown in the chosen language when Claude has translated them, otherwise in the original.
+const UI = {
+  en: {
+    tabs: { digest: 'Digest', news: 'News', repos: 'Repositories' },
+    cat: { models: 'Models', products: 'Products', dev: 'Dev tools', research: 'Research', business: 'Business', policy: 'Policy & safety' },
+    group: { company: 'Companies', media: 'Media', community: 'Community', ru: 'In Russian' },
+    days: { 1: '24 hours', 3: '3 days', 7: 'Week' },
+    views: { new: 'New in the last 30 days', top: 'Popular, pushed this week' },
+    repoCats: {}, // config.json names are already in English
+    today: 'Today', yesterday: 'Yesterday', nothing: 'Nothing found', comments: 'comments',
+    noDigest: 'The digest will appear after the next collection run.',
+    digest: when => `Top stories of the last 24 hours · ${when}`,
+    found: n => `Found: ${n}`,
+    searchNews: 'Search news in any language', allSources: 'All sources', allTopics: 'All topics',
+    searchRepos: 'Search repositories in any language', allCats: 'All categories',
+    created: ago => `created ${ago}`, pushed: ago => `pushed ${ago}`,
+    noData: 'No data yet: run node collect.mjs',
+    updated: ago => `updated ${ago}`,
+    sources: list => `Sources (${list.length}): ${list.join(', ')}.`,
+    failed: list => `Failed to update: ${list}.`,
+    note: 'Selection, translations and the digest are made automatically by Claude Code and may contain mistakes. Content belongs to the sources; headlines link to the originals.',
+  },
+  ru: {
+    tabs: { digest: 'Сводка', news: 'Новости', repos: 'Репозитории' },
+    cat: { models: 'Модели', products: 'Продукты', dev: 'Разработка', research: 'Исследования', business: 'Бизнес', policy: 'Регулирование и безопасность' },
+    group: { company: 'Компании', media: 'Медиа', community: 'Комьюнити', ru: 'На русском' },
+    days: { 1: 'Сутки', 3: '3 дня', 7: 'Неделя' },
+    views: { new: 'Новые за 30 дней', top: 'Популярные, обновлялись за неделю' },
+    // config.json repoCategories names; a category missing here shows its English name
+    repoCats: { 'AI coding': 'AI для разработки', 'Agent plugins & skills': 'Плагины и навыки агентов', Metaframeworks: 'Метафреймворки', 'Token & inference optimization': 'Оптимизация токенов и инференса', 'Agents & LLM frameworks': 'Агенты и LLM-фреймворки', 'Workflows & automation': 'Воркфлоу и автоматизация', 'Models & local inference': 'Модели и локальный запуск', 'Media generation': 'Генерация медиа' },
+    today: 'Сегодня', yesterday: 'Вчера', nothing: 'Ничего не найдено', comments: 'обсуждение',
+    noDigest: 'Сводка появится после следующего сбора.',
+    digest: when => `Главное за сутки · ${when}`,
+    found: n => `Найдено: ${n}`,
+    searchNews: 'Поиск по новостям на любом языке', allSources: 'Все источники', allTopics: 'Все темы',
+    searchRepos: 'Поиск по репозиториям на любом языке', allCats: 'Все категории',
+    created: ago => `создан ${ago}`, pushed: ago => `коммит ${ago}`,
+    noData: 'Данных пока нет: запустите node collect.mjs',
+    updated: ago => `обновлено ${ago}`,
+    sources: list => `Источники (${list.length}): ${list.join(', ')}.`,
+    failed: list => `Не удалось обновить: ${list}.`,
+    note: 'Отбор, переводы и сводку автоматически делает Claude Code, возможны ошибки. Материалы принадлежат источникам, заголовки ведут на оригиналы.',
+  },
+}
+const TABS = ['digest', 'news', 'repos']
+const tabFromHash = () => (TABS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'digest')
+const saved = localStorage.getItem('lang') // set only by the switch; otherwise the browser language decides
+const S = { tab: tabFromHash(), lang: Object.hasOwn(UI, saved) ? saved : navigator.language?.startsWith('ru') ? 'ru' : 'en', group: '', cat: '', days: '7', q: '', view: 'new', cats: new Set() }
+let T = UI[S.lang]
 const set = patch => { Object.assign(S, patch); render() }
-const tr = (it, field) => (S.lang !== 'orig' && it.tr?.[S.lang]?.[field]) || it[field]
-const nothing = () => h('p', { class: 'muted' }, 'Nothing found')
+const tr = (it, field) => it.tr?.[S.lang]?.[field] || it[field]
+const nothing = () => h('p', { class: 'muted' }, T.nothing)
 const searchBox = (placeholder, draw) => h('input', { type: 'search', placeholder, value: S.q, oninput: e => { S.q = e.target.value; draw() } })
 
-const rtf = new Intl.RelativeTimeFormat('en', { numeric: 'auto' })
+const rtf = {}
 function ago(d) {
+  const f = (rtf[S.lang] ??= new Intl.RelativeTimeFormat(S.lang, { numeric: 'auto' }))
   const min = (Date.parse(d) - Date.now()) / 6e4
-  if (min > -60) return rtf.format(Math.round(min), 'minute')
-  if (min > -1440) return rtf.format(Math.round(min / 60), 'hour')
-  return rtf.format(Math.round(min / 1440), 'day')
+  if (min > -60) return f.format(Math.round(min), 'minute')
+  if (min > -1440) return f.format(Math.round(min / 60), 'hour')
+  return f.format(Math.round(min / 1440), 'day')
 }
 function dayName(d) {
   const day = new Date(d).toDateString()
-  if (day === new Date().toDateString()) return 'Today'
-  if (day === new Date(Date.now() - 864e5).toDateString()) return 'Yesterday'
-  return new Date(d).toLocaleDateString('en', { weekday: 'long', day: 'numeric', month: 'long' })
+  if (day === new Date().toDateString()) return T.today
+  if (day === new Date(Date.now() - 864e5).toDateString()) return T.yesterday
+  return new Date(d).toLocaleDateString(S.lang, { weekday: 'long', day: 'numeric', month: 'long' })
 }
 const short = n => (n >= 1e3 ? `${(n / 1e3).toFixed(n >= 1e4 ? 0 : 1)}k` : String(n))
 const seg = (opts, cur, pick) => h('div', { class: 'row' }, Object.entries(opts).map(([v, label]) => h('button', { 'aria-pressed': String(v === cur), onclick: () => pick(v) }, label)))
 
 function digestView() {
   const d = data.digest
-  if (!d) return h('p', { class: 'muted' }, 'The digest will appear after the next collection run.')
+  if (!d) return h('p', { class: 'muted' }, T.noDigest)
   const lang = d[S.lang] ? S.lang : data.langs[0]
   const byId = new Map(data.news.map(n => [n.id, n]))
-  const when = new Date(d.date).toLocaleString('en', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })
+  const when = new Date(d.date).toLocaleString(S.lang, { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })
   return [
-    h('h2', {}, `Top stories of the last 24 hours · ${when}`),
+    h('h2', {}, T.digest(when)),
     h('ol', { class: 'digest' }, d[lang].map(p =>
       h('li', {}, p.text, h('div', { class: 'meta' }, p.ids.map(id => byId.get(id)).filter(Boolean).map(n => h('a', { href: n.url, title: tr(n, 'title') }, n.source)))))),
   ]
@@ -113,9 +159,9 @@ const newsCard = n => h('article', { class: n.importance >= 4 ? 'card hot' : 'ca
   h('a', { class: 't', href: n.url }, tr(n, 'title')),
   tr(n, 'summary') ? h('p', {}, tr(n, 'summary')) : null,
   h('div', { class: 'meta' },
-    h('span', {}, n.source), h('span', {}, ago(n.date)), h('span', { class: 'tag' }, CAT[n.category] ?? n.category),
+    h('span', {}, n.source), h('span', {}, ago(n.date)), h('span', { class: 'tag' }, T.cat[n.category] ?? n.category),
     n.score ? h('span', {}, `▲ ${n.score}`) : null,
-    n.discuss ? h('a', { href: n.discuss }, 'comments') : null))
+    n.discuss ? h('a', { href: n.discuss }, T.comments) : null))
 
 function newsView() {
   const list = h('div')
@@ -123,7 +169,7 @@ function newsView() {
     const since = Date.now() - S.days * 864e5
     const items = data.news.filter(n => Date.parse(n.date) >= since && (!S.group || n.group === S.group) && (!S.cat || n.category === S.cat))
     const found = search(items, S.q, newsFields)
-    if (found) return list.replaceChildren(found.length ? h('h2', {}, `Found: ${found.length}`) : nothing(), ...found.map(newsCard))
+    if (found) return list.replaceChildren(found.length ? h('h2', {}, T.found(found.length)) : nothing(), ...found.map(newsCard))
     const days = new Map()
     for (const n of items) days.set(dayName(n.date), [...(days.get(dayName(n.date)) ?? []), n])
     list.replaceChildren(...(items.length
@@ -133,10 +179,10 @@ function newsView() {
   draw()
   return [
     h('div', { class: 'filters' },
-      searchBox('Search news', draw),
-      seg({ '': 'All sources', ...GROUP }, S.group, group => set({ group })),
-      seg({ '': 'All topics', ...CAT }, S.cat, cat => set({ cat })),
-      seg({ 1: '24 hours', 3: '3 days', 7: 'Week' }, S.days, days => set({ days }))),
+      searchBox(T.searchNews, draw),
+      seg({ '': T.allSources, ...T.group }, S.group, group => set({ group })),
+      seg({ '': T.allTopics, ...T.cat }, S.cat, cat => set({ cat })),
+      seg(T.days, S.days, days => set({ days }))),
     list,
   ]
 }
@@ -147,7 +193,7 @@ const repoCard = r => h('article', { class: 'card' },
   h('div', { class: 'meta' },
     h('span', {}, `★ ${short(r.stars)}`),
     r.language ? h('span', {}, r.language) : null,
-    h('span', {}, S.view === 'new' ? `created ${ago(r.created)}` : `pushed ${ago(r.pushed)}`),
+    h('span', {}, S.view === 'new' ? T.created(ago(r.created)) : T.pushed(ago(r.pushed))),
     r.topics.map(t => h('span', { class: 'tag' }, t))))
 
 function reposView() {
@@ -161,34 +207,34 @@ function reposView() {
   const toggle = c => { S.cats.has(c) ? S.cats.delete(c) : S.cats.add(c); render() }
   return [
     h('div', { class: 'filters' },
-      searchBox('Search repositories', draw),
-      seg({ new: 'New in the last 30 days', top: 'Popular, pushed this week' }, S.view, view => set({ view })),
+      searchBox(T.searchRepos, draw),
+      seg(T.views, S.view, view => set({ view })),
       h('div', { class: 'row' },
-        h('button', { 'aria-pressed': String(!S.cats.size), onclick: () => { S.cats.clear(); render() } }, 'All categories'),
-        data.repoCats.map(c => h('button', { 'aria-pressed': String(S.cats.has(c)), onclick: () => toggle(c) }, c)))),
+        h('button', { 'aria-pressed': String(!S.cats.size), onclick: () => { S.cats.clear(); render() } }, T.allCats),
+        data.repoCats.map(c => h('button', { 'aria-pressed': String(S.cats.has(c)), onclick: () => toggle(c) }, T.repoCats[c] ?? c)))),
     list,
   ]
 }
 
 function render() {
-  if (S.lang !== 'orig' && !data.langs.includes(S.lang)) S.lang = 'orig'
-  localStorage.setItem('lang', S.lang)
-  $('#lang').replaceChildren(seg({ orig: 'Original', ...Object.fromEntries(data.langs.map(l => [l, l.toUpperCase()])) }, S.lang, lang => set({ lang })))
-  $('#tabs').replaceChildren(...Object.entries(TABS).map(([t, label]) => h('button', { 'aria-pressed': String(t === S.tab), onclick: () => { location.hash = t } }, label)))
+  T = UI[S.lang]
+  document.documentElement.lang = S.lang
+  $('#updated').textContent = T.updated(ago(data.updatedAt))
+  $('#lang').replaceChildren(seg(Object.fromEntries(Object.keys(UI).map(l => [l, l.toUpperCase()])), S.lang, lang => { localStorage.setItem('lang', lang); set({ lang }) }))
+  $('#tabs').replaceChildren(...TABS.map(tab => h('button', { 'aria-pressed': String(tab === S.tab), onclick: () => { location.hash = tab } }, T.tabs[tab])))
   $('main').replaceChildren(...[{ digest: digestView, news: newsView, repos: reposView }[S.tab]()].flat(Infinity))
+  $('footer').replaceChildren(...[
+    h('p', {}, T.sources(data.sources)),
+    data.errors.length ? h('p', {}, T.failed(data.errors.map(e => `${e.source} (${e.error})`).join('; '))) : null,
+    h('p', {}, T.note),
+  ].filter(Boolean))
 }
 
 const data = await fetch('data.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => null)
 if (!data) {
-  $('main').append(h('p', { class: 'muted' }, 'No data yet: run node collect.mjs'))
+  $('main').append(h('p', { class: 'muted' }, T.noData))
 } else {
   addEventListener('hashchange', () => set({ tab: tabFromHash() }))
-  $('#updated').textContent = `updated ${ago(data.updatedAt)}`
-  $('footer').append(...[
-    h('p', {}, `Sources (${data.sources.length}): ${data.sources.join(', ')}.`),
-    data.errors.length ? h('p', {}, `Failed to update: ${data.errors.map(e => `${e.source} (${e.error})`).join('; ')}.`) : null,
-    h('p', {}, 'Selection, translations and the digest are made automatically by Claude Code and may contain mistakes. Content belongs to the sources; headlines link to the originals.'),
-  ].filter(Boolean))
   render()
 }
 </script>

@@ -1,10 +1,10 @@
-// Search for the site and the MCP server. Query words are matched at word starts in an item's original text,
-// its translations and the search tags Claude writes during collection (keywords and synonyms).
+// Search for the site and the MCP server. Query words are matched at word starts, in every language of an item:
+// the original, the translations and the search tags Claude writes during collection (keywords and synonyms in RU and EN).
 // fields(item) -> [strong, weak]: a hit in strong (title, tags) is 2 points, in weak (text) 1.
 // Ranked by query words matched, then points. Kept: items matching at least 2/3 of the words the best item matches,
 // so a short query needs all its words and a long one can miss some.
-const STOP = new Set('the and for with about how what'.split(' '))
-const norm = s => s.toLowerCase()
+const STOP = new Set('для про как что это или все the and for with about how what'.split(' '))
+const norm = s => s.toLowerCase().replaceAll('ё', 'е')
 
 export function search(items, q, fields) {
   const words = norm(q).match(/[\p{L}\p{N}]+/gu)?.filter(w => w.length > 1 && !STOP.has(w)) ?? []

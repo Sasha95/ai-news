@@ -1,6 +1,6 @@
 # AI News
 
-An aggregator of AI news and trending AI repositories on GitHub. 27 sources: AI company blogs, tech media and developer communities. The site is static and lives on GitHub Pages. It is filled by an agent running on **Claude Code with your subscription**, no Anthropic API key needed.
+An aggregator of AI news and trending AI repositories on GitHub, in English and Russian. 30 sources: AI company blogs, tech media, developer communities and Habr. The site is static and lives on GitHub Pages. It is filled by an agent running on **Claude Code with your subscription**, no Anthropic API key needed.
 
 ```
 GitHub Actions cron (every 6 h) → node collect.mjs → claude -p (subscription) → docs/data.json → GitHub Pages
@@ -9,9 +9,9 @@ GitHub Actions cron (every 6 h) → node collect.mjs → claude -p (subscription
 ## How it works
 
 1. `collect.mjs` (Node 20+, no dependencies) fetches the sources in `config.json`: RSS/Atom, Hacker News, HF Daily Papers and pages without RSS (Anthropic, Meta AI). It also searches GitHub for AI repositories in eight categories (AI coding, agent plugins and skills, metaframeworks, token and inference optimization, agents, workflows, models, media generation): new in the last 30 days and popular.
-2. New items go to `claude -p`. Claude keeps what is about AI, sets the topic and importance, translates items in other languages into English, and writes the daily digest and search tags: keywords and synonyms.
+2. New items go to `claude -p`. Claude keeps what is about AI, sets the topic and importance, translates into Russian and English, and writes the daily digest and search tags: keywords and synonyms in both languages.
 3. The result is written to `docs/data.json`, which the site reads. `state.json` keeps track of what has been processed.
-4. `docs/index.html` is the site: the digest; news with filters by source, topic and period; repositories with a category filter; search by meaning (`docs/search.js`): a query for "voiceover" also finds an article about text-to-speech; an "Original / EN" switch for items translated from other languages.
+4. `docs/index.html` is the site: the digest; news with filters by source, topic and period; repositories with a category filter; search by meaning in either language (`docs/search.js`): a query for "voiceover" also finds an article about text-to-speech, and a Russian query finds English articles; an EN / RU switch for the interface and the content together, which starts in the browser's language.
 5. `mcp.mjs` is an MCP server over the same data, so Claude Code can answer "what's new in AI today?" ([below](#mcp-server)).
 
 Claude runs without tools, MCP servers, hooks or plugins (`--tools "" --safe-mode --strict-mcp-config`), so feed text is only data to it. `ANTHROPIC_API_KEY` and `ANTHROPIC_AUTH_TOKEN` are removed from the environment: calls always go through the subscription.
@@ -40,7 +40,7 @@ Without `GITHUB_TOKEN`, GitHub search allows 10 requests a minute and each categ
 - `news` — news from the last 7 days: search, or the most important first; filters by topic and period;
 - `repos` — trending AI repositories: search, or the most starred first; filters by category, new or popular.
 
-It reads the published `data.json` from GitHub Pages, so answers stay fresh without `git pull`, and falls back to the local `docs/data.json` when offline. A fork points it at its own site with `AI_NEWS_URL`.
+Answers are in English: items in other languages come with their English translation. It reads the published `data.json` from GitHub Pages, so answers stay fresh without `git pull`, and falls back to the local `docs/data.json` when offline. A fork points it at its own site with `AI_NEWS_URL`.
 
 Claude Code picks it up in this project from `.mcp.json`. To use it in every project:
 
@@ -76,8 +76,8 @@ Anthropic documents the `claude setup-token` token for CI and scripts. Still, su
 
 Everything is in `config.json`:
 
-- `langs` — languages of translations, the digest and search tags.
-- `sources` — news sources. `group`: `company`, `media` or `community`. Types:
+- `langs` — languages of translations, the digest and search tags. The site's interface strings for each language are in `UI` in `docs/index.html`.
+- `sources` — news sources. `group`: `company`, `media`, `community` or `ru`. Types:
   - no `type` — RSS or Atom at `url`;
   - `"type": "page"` — a page without RSS. On the first run the links on it are remembered; after that every new link counts as news. Works only if the links are in the page's HTML (no JS rendering);
   - `"type": "hn"` with `minPoints` — Hacker News; `"type": "hf"` with `top` — Hugging Face Daily Papers.
