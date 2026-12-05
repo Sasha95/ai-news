@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI News — AI news and trending AI repositories</title>
+<meta name="description" content="AI news from dozens of sources and trending AI repositories on GitHub. Collected on a schedule by Claude Code.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+<style>
+  :root { --bg: #f6f6f4; --card: #fff; --fg: #18181b; --muted: #6b6b73; --line: #e4e4e7; --chip: #ebebe8; --accent: #d9480f; color-scheme: light dark }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0e0e10; --card: #17171a; --fg: #f2f2f3; --muted: #a0a0a8; --line: #2a2a2e; --chip: #242428; --accent: #ff8b52 } }
+  * { box-sizing: border-box }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased }
+  a { color: inherit }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 16px }
+  header { position: sticky; top: 0; z-index: 1; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--line) }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 10px 0 6px }
+  h1 { margin: 0; font-size: 19px; letter-spacing: -.02em }
+  h1 span { color: var(--accent) }
+  .muted { color: var(--muted); font-size: 13px }
+  .grow { flex: 1 }
+  .row { display: flex; flex-wrap: wrap; gap: 6px }
+  button { font: inherit; font-size: 13px; color: inherit; background: var(--chip); border: 0; border-radius: 999px; padding: 4px 11px; cursor: pointer }
+  button:hover { filter: brightness(.96) }
+  button[aria-pressed="true"] { background: var(--fg); color: var(--bg) }
+  #tabs { padding-bottom: 8px }
+  #tabs button { font-size: 14.5px; border-radius: 8px; padding: 5px 12px; background: none }
+  #tabs button[aria-pressed="true"] { background: var(--chip); color: var(--fg); font-weight: 600 }
+  .filters { display: grid; gap: 8px; margin: 18px 0 4px }
+  input[type="search"] { font: inherit; width: 100%; padding: 9px 13px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: inherit; outline-color: var(--accent) }
+  h2 { margin: 26px 0 10px; font-size: 12.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .07em; color: var(--muted) }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 15px; margin-bottom: 8px }
+  .card.hot { border-left: 3px solid var(--accent) }
+  .t { font-weight: 600; font-size: 15.5px; text-decoration: none }
+  .t:hover { text-decoration: underline }
+  .card p { margin: 4px 0 0; color: var(--muted); font-size: 14px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin-top: 7px; font-size: 12.5px; color: var(--muted) }
+  .meta a { color: var(--muted) }
+  .tag { background: var(--chip); border-radius: 6px; padding: 1px 7px; font-size: 12px }
+  ol.digest { margin: 0; padding: 0; list-style: none; counter-reset: d }
+  ol.digest li { counter-increment: d; position: relative; padding: 13px 15px 13px 50px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 8px }
+  ol.digest li::before { content: counter(d); position: absolute; left: 15px; top: 14px; width: 22px; height: 22px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 12px; font-weight: 700; display: grid; place-items: center }
+  footer { padding: 28px 16px 56px }
+  footer p { margin: 6px 0 }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="bar"><h1>AI <span>News</span></h1><span id="updated" class="muted"></span><span class="grow"></span><div id="lang"></div></div>
+    <nav id="tabs" class="row"></nav>
+  </div>
+</header>
+<main class="wrap"></main>
+<footer class="wrap muted"></footer>
+<script type="module">
+import { search, newsFields, repoFields } from './search.js'
+const $ = s => document.querySelector(s)
+
+// Tiny DOM builder: text goes into text nodes and links must be http(s), so feed content can't inject HTML.
+function h(tag, attrs = {}, ...kids) {
+  const el = document.createElement(tag)
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v == null || v === false) continue
+    if (k.startsWith('on')) el.addEventListener(k.slice(2), v)
+    else if (k === 'href') { if (/^https?:\/\//i.test(v)) Object.assign(el, { href: v, target: '_blank', rel: 'noopener' }) }
+    else el.setAttribute(k, v)
+  }
+  el.append(...kids.flat(Infinity).filter(k => k != null && k !== false && k !== ''))
+  return el
+}
+
+const CAT = { models: 'Models', products: 'Products', dev: 'Dev tools', research: 'Research', business: 'Business', policy: 'Policy & safety' }
+const GROUP = { company: 'Companies', media: 'Media', community: 'Community' }
+const TABS = { digest: 'Digest', news: 'News', repos: 'Repositories' }
+const tabFromHash = () => (location.hash.slice(1) in TABS ? location.hash.slice(1) : 'digest')
+const S = { tab: tabFromHash(), lang: localStorage.getItem('lang') || 'orig', group: '', cat: '', days: '7', q: '', view: 'new', cats: new Set() }
+const set = patch => { Object.assign(S, patch); render() }
+const tr = (it, field) => (S.lang !== 'orig' && it.tr?.[S.lang]?.[field]) || it[field]
+const nothing = () => h('p', { class: 'muted' }, 'Nothing found')
+const searchBox = (placeholder, draw) => h('input', { type: 'search', placeholder, value: S.q, oninput: e => { S.q = e.target.value; draw() } })
+
+const rtf = new Intl.RelativeTimeFormat('en', { numeric: 'auto' })
+function ago(d) {
+  const min = (Date.parse(d) - Date.now()) / 6e4
+  if (min > -60) return rtf.format(Math.round(min), 'minute')
+  if (min > -1440) return rtf.format(Math.round(min / 60), 'hour')
+  return rtf.format(Math.round(min / 1440), 'day')
+}
+function dayName(d) {
+  const day = new Date(d).toDateString()
+  if (day === new Date().toDateString()) return 'Today'
+  if (day === new Date(Date.now() - 864e5).toDateString()) return 'Yesterday'
+  return new Date(d).toLocaleDateString('en', { weekday: 'long', day: 'numeric', month: 'long' })
+}
+const short = n => (n >= 1e3 ? `${(n / 1e3).toFixed(n >= 1e4 ? 0 : 1)}k` : String(n))
+const seg = (opts, cur, pick) => h('div', { class: 'row' }, Object.entries(opts).map(([v, label]) => h('button', { 'aria-pressed': String(v === cur), onclick: () => pick(v) }, label)))
+
+function digestView() {
+  const d = data.digest
+  if (!d) return h('p', { class: 'muted' }, 'The digest will appear after the next collection run.')
+  const lang = d[S.lang] ? S.lang : data.langs[0]
+  const byId = new Map(data.news.map(n => [n.id, n]))
+  const when = new Date(d.date).toLocaleString('en', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })
+  return [
+    h('h2', {}, `Top stories of the last 24 hours · ${when}`),
+    h('ol', { class: 'digest' }, d[lang].map(p =>
+      h('li', {}, p.text, h('div', { class: 'meta' }, p.ids.map(id => byId.get(id)).filter(Boolean).map(n => h('a', { href: n.url, title: tr(n, 'title') }, n.source)))))),
+  ]
+}
+
+const newsCard = n => h('article', { class: n.importance >= 4 ? 'card hot' : 'card' },
+  h('a', { class: 't', href: n.url }, tr(n, 'title')),
+  tr(n, 'summary') ? h('p', {}, tr(n, 'summary')) : null,
+  h('div', { class: 'meta' },
+    h('span', {}, n.source), h('span', {}, ago(n.date)), h('span', { class: 'tag' }, CAT[n.category] ?? n.category),
+    n.score ? h('span', {}, `▲ ${n.score}`) : null,
+    n.discuss ? h('a', { href: n.discuss }, 'comments') : null))
+
+function newsView() {
+  const list = h('div')
+  const draw = () => {
+    const since = Date.now() - S.days * 864e5
+    const items = data.news.filter(n => Date.parse(n.date) >= since && (!S.group || n.group === S.group) && (!S.cat || n.category === S.cat))
+    const found = search(items, S.q, newsFields)
+    if (found) return list.replaceChildren(found.length ? h('h2', {}, `Found: ${found.length}`) : nothing(), ...found.map(newsCard))
+    const days = new Map()
+    for (const n of items) days.set(dayName(n.date), [...(days.get(dayName(n.date)) ?? []), n])
+    list.replaceChildren(...(items.length
+      ? [...days].flatMap(([day, ns]) => [h('h2', {}, day), ...ns.sort((a, b) => b.importance - a.importance).map(newsCard)])
+      : [nothing()]))
+  }
+  draw()
+  return [
+    h('div', { class: 'filters' },
+      searchBox('Search news', draw),
+      seg({ '': 'All sources', ...GROUP }, S.group, group => set({ group })),
+      seg({ '': 'All topics', ...CAT }, S.cat, cat => set({ cat })),
+      seg({ 1: '24 hours', 3: '3 days', 7: 'Week' }, S.days, days => set({ days }))),
+    list,
+  ]
+}
+
+const repoCard = r => h('article', { class: 'card' },
+  h('a', { class: 't', href: r.url }, r.name),
+  r.desc ? h('p', {}, tr(r, 'desc')) : null,
+  h('div', { class: 'meta' },
+    h('span', {}, `★ ${short(r.stars)}`),
+    r.language ? h('span', {}, r.language) : null,
+    h('span', {}, S.view === 'new' ? `created ${ago(r.created)}` : `pushed ${ago(r.pushed)}`),
+    r.topics.map(t => h('span', { class: 'tag' }, t))))
+
+function reposView() {
+  const list = h('div')
+  const draw = () => {
+    const items = data.repos.filter(r => r.views.includes(S.view) && (!S.cats.size || r.cats.some(c => S.cats.has(c)))).sort((a, b) => b.stars - a.stars)
+    const found = search(items, S.q, repoFields) ?? items
+    list.replaceChildren(...(found.length ? found.map(repoCard) : [nothing()]))
+  }
+  draw()
+  const toggle = c => { S.cats.has(c) ? S.cats.delete(c) : S.cats.add(c); render() }
+  return [
+    h('div', { class: 'filters' },
+      searchBox('Search repositories', draw),
+      seg({ new: 'New in the last 30 days', top: 'Popular, pushed this week' }, S.view, view => set({ view })),
+      h('div', { class: 'row' },
+        h('button', { 'aria-pressed': String(!S.cats.size), onclick: () => { S.cats.clear(); render() } }, 'All categories'),
+        data.repoCats.map(c => h('button', { 'aria-pressed': String(S.cats.has(c)), onclick: () => toggle(c) }, c)))),
+    list,
+  ]
+}
+
+function render() {
+  if (S.lang !== 'orig' && !data.langs.includes(S.lang)) S.lang = 'orig'
+  localStorage.setItem('lang', S.lang)
+  $('#lang').replaceChildren(seg({ orig: 'Original', ...Object.fromEntries(data.langs.map(l => [l, l.toUpperCase()])) }, S.lang, lang => set({ lang })))
+  $('#tabs').replaceChildren(...Object.entries(TABS).map(([t, label]) => h('button', { 'aria-pressed': String(t === S.tab), onclick: () => { location.hash = t } }, label)))
+  $('main').replaceChildren(...[{ digest: digestView, news: newsView, repos: reposView }[S.tab]()].flat(Infinity))
+}
+
+const data = await fetch('data.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => null)
+if (!data) {
+  $('main').append(h('p', { class: 'muted' }, 'No data yet: run node collect.mjs'))
+} else {
+  addEventListener('hashchange', () => set({ tab: tabFromHash() }))
+  $('#updated').textContent = `updated ${ago(data.updatedAt)}`
+  $('footer').append(...[
+    h('p', {}, `Sources (${data.sources.length}): ${data.sources.join(', ')}.`),
+    data.errors.length ? h('p', {}, `Failed to update: ${data.errors.map(e => `${e.source} (${e.error})`).join('; ')}.`) : null,
+    h('p', {}, 'Selection, translations and the digest are made automatically by Claude Code and may contain mistakes. Content belongs to the sources; headlines link to the originals.'),
+  ].filter(Boolean))
+  render()
+}
+</script>
+</body>
+</html>

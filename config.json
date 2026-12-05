@@ -1,0 +1,42 @@
+{
+  "langs": ["en"],
+  "repoCategories": {
+    "AI coding": "mcp OR claude-code OR coding-agent OR ai-coding OR vibe-coding OR agentic-coding",
+    "Agent plugins & skills": "agent-skills OR claude-skills OR claude-code-plugin OR claude-code-plugins OR codex-skills OR subagents",
+    "Metaframeworks": "spec-driven-development OR spec-driven OR sdd OR context-engineering OR agent-harness OR harness-engineering",
+    "Token & inference optimization": "token-optimization OR token-efficiency OR context-compression OR prompt-compression OR inference-optimization OR quantization",
+    "Agents & LLM frameworks": "ai-agents OR agent-framework OR multi-agent OR rag OR llm-framework OR langchain",
+    "Workflows & automation": "agentic-workflow OR agentic-workflows OR ai-workflow OR ai-automation OR workflow-automation OR n8n",
+    "Models & local inference": "local-llm OR llm-inference OR fine-tuning OR ollama OR llamacpp OR vllm",
+    "Media generation": "text-to-image OR text-to-video OR text-to-speech OR image-generation OR video-generation OR comfyui"
+  },
+  "sources": [
+    { "name": "OpenAI", "url": "https://openai.com/news/rss.xml", "group": "company" },
+    { "name": "Anthropic", "url": "https://www.anthropic.com/news", "type": "page", "group": "company" },
+    { "name": "Google DeepMind", "url": "https://deepmind.google/blog/rss.xml", "group": "company" },
+    { "name": "Google AI", "url": "https://blog.google/technology/ai/rss/", "group": "company" },
+    { "name": "Google Research", "url": "https://research.google/blog/rss/", "group": "company" },
+    { "name": "Meta AI", "url": "https://ai.meta.com/blog/", "type": "page", "group": "company" },
+    { "name": "Mistral AI", "url": "https://mistral.ai/rss.xml", "group": "company" },
+    { "name": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml", "group": "company" },
+    { "name": "Microsoft Research", "url": "https://www.microsoft.com/en-us/research/feed/", "group": "company" },
+    { "name": "NVIDIA", "url": "https://blogs.nvidia.com/feed/", "group": "company" },
+    { "name": "AWS Machine Learning", "url": "https://aws.amazon.com/blogs/machine-learning/feed/", "group": "company" },
+    { "name": "GitHub Blog", "url": "https://github.blog/ai-and-ml/feed/", "group": "company" },
+    { "name": "Apple ML Research", "url": "https://machinelearning.apple.com/rss.xml", "group": "company" },
+    { "name": "TechCrunch", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "group": "media" },
+    { "name": "The Verge", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "group": "media" },
+    { "name": "Ars Technica", "url": "https://arstechnica.com/ai/feed/", "group": "media" },
+    { "name": "MIT Technology Review", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed", "group": "media" },
+    { "name": "Wired", "url": "https://www.wired.com/feed/tag/ai/latest/rss", "group": "media" },
+    { "name": "The Decoder", "url": "https://the-decoder.com/feed/", "group": "media" },
+    { "name": "Hacker News", "type": "hn", "minPoints": 100, "group": "community" },
+    { "name": "HF Daily Papers", "type": "hf", "top": 10, "group": "community" },
+    { "name": "Lobsters", "url": "https://lobste.rs/t/ai.rss", "group": "community" },
+    { "name": "Simon Willison", "url": "https://simonwillison.net/atom/everything/", "group": "community" },
+    { "name": "Latent Space", "url": "https://www.latent.space/feed", "group": "community" },
+    { "name": "Import AI", "url": "https://importai.substack.com/feed", "group": "community" },
+    { "name": "Interconnects", "url": "https://www.interconnects.ai/feed", "group": "community" },
+    { "name": "Ahead of AI", "url": "https://magazine.sebastianraschka.com/feed", "group": "community" }
+  ]
+}

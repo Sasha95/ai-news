@@ -1,0 +1,26 @@
+// Search for the site and the MCP server. Query words are matched at word starts in an item's original text,
+// its translations and the search tags Claude writes during collection (keywords and synonyms).
+// fields(item) -> [strong, weak]: a hit in strong (title, tags) is 2 points, in weak (text) 1.
+// Ranked by query words matched, then points. Kept: items matching at least 2/3 of the words the best item matches,
+// so a short query needs all its words and a long one can miss some.
+const STOP = new Set('the and for with about how what'.split(' '))
+const norm = s => s.toLowerCase()
+
+export function search(items, q, fields) {
+  const words = norm(q).match(/[\p{L}\p{N}]+/gu)?.filter(w => w.length > 1 && !STOP.has(w)) ?? []
+  if (!words.length) return null
+  // ponytail: crude stemming (drop the last 2 letters of words over 5) instead of real morphology
+  const res = words.map(w => new RegExp(`(?:^|[^\\p{L}\\p{N}])${w.length > 5 ? w.slice(0, -2) : w}`, 'u'))
+  const hits = items.map(it => {
+    const [strong, weak] = fields(it).map(f => norm([f].flat(Infinity).filter(Boolean).join(' ')))
+    const pts = res.map(re => (re.test(strong) ? 2 : re.test(weak) ? 1 : 0))
+    return { it, n: pts.filter(Boolean).length, score: pts.reduce((a, b) => a + b) }
+  })
+  const best = Math.max(0, ...hits.map(x => x.n))
+  return hits.filter(x => x.n && x.n >= Math.ceil((best * 2) / 3)).sort((a, b) => b.n - a.n || b.score - a.score).map(x => x.it)
+}
+
+// What gets searched, as [strong, weak]: shared by the site and the MCP server so they find the same things.
+const trs = (it, field) => Object.values(it.tr ?? {}).map(t => t[field])
+export const newsFields = n => [[n.title, trs(n, 'title'), n.tags], [n.summary, trs(n, 'summary'), n.source]]
+export const repoFields = r => [[r.name, r.topics, r.tags], [r.desc, trs(r, 'desc'), r.language]]
