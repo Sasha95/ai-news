@@ -689,7 +689,28 @@
   "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645": "2026-12-05T15:48:36.797Z",
   "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/": "2026-12-05T15:48:36.797Z",
   "https://github.com/needlestack/lest-c64": "2026-12-05T15:48:36.797Z",
-  "https://rust.facepunch.com/news/skin-deep": "2026-12-05T15:48:36.797Z"
+  "https://rust.facepunch.com/news/skin-deep": "2026-12-05T15:48:36.797Z",
+  "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-05T22:27:48.251Z",
+  "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals": "2026-12-05T22:27:48.251Z",
+  "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/": "2026-12-05T22:27:48.251Z",
+  "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/": "2026-12-05T22:27:48.251Z",
+  "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/": "2026-12-05T22:27:48.251Z",
+  "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": "2026-12-05T22:27:48.251Z",
+  "https://dreamstation.systems/personal/dkimdebian.html": "2026-12-05T22:27:48.251Z",
+  "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/": "2026-12-05T22:27:48.251Z",
+  "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/": "2026-12-05T22:27:48.251Z",
+  "https://www.int08h.com/post/how-cooked-are-your-keys/": "2026-12-05T22:27:48.251Z",
+  "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote": "2026-12-05T22:27:48.251Z",
+  "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/": "2026-12-05T22:27:48.251Z",
+  "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/": "2026-12-05T22:27:48.251Z",
+  "https://mistral.ai/products/vibe/": "2026-12-05T22:27:48.251Z",
+  "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1": "2026-12-05T22:27:48.251Z",
+  "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/": "2026-12-05T22:27:48.251Z",
+  "https://www.catpassword.com/": "2026-12-05T22:27:48.251Z",
+  "https://github.com/eslint/eslint/discussions/21626": "2026-12-05T22:27:48.251Z",
+  "https://github.com/openai/mcpfs": "2026-12-05T22:27:48.251Z",
+  "https://www.vulncheck.com/blog/openemr-under-siege": "2026-12-05T22:27:48.251Z",
+  "https://openai.com/index/joint-statement-recent-advances-cryptography": "2026-12-05T22:27:48.251Z"
  },
  "pages": {
   "Anthropic": [
@@ -703,6 +724,7 @@
    "https://www.anthropic.com/features/making-of-claude-code",
    "https://www.anthropic.com/features/project-deal",
    "https://www.anthropic.com/features/claude-on-mars",
+   "https://www.anthropic.com/news/joint-statement-cryptography",
    "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
    "https://www.anthropic.com/news/ipo-close",
    "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
@@ -721,8 +743,7 @@
    "https://www.anthropic.com/news/genesis-mission-commitment",
    "https://www.anthropic.com/news/cyber-verification-program",
    "https://www.anthropic.com/news/claude-frontier-academy",
-   "https://www.anthropic.com/news/barclays-scales-claude",
-   "https://www.anthropic.com/claude-sonnet-5-5"
+   "https://www.anthropic.com/news/barclays-scales-claude"
   ],
   "Meta AI": [
    "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
