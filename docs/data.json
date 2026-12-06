@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T00:18:54.905Z",
+ "updatedAt": "2026-12-06T00:25:50.931Z",
  "langs": [
   "ru",
   "en"
@@ -47,24 +47,23 @@
   "Media generation"
  ],
  "digest": {
-  "date": "2026-12-06T00:18:54.905Z",
+  "date": "2026-12-06T00:25:50.931Z",
   "ru": [
    {
-    "text": "OpenAI и Anthropic в совместном заявлении впервые подтвердили, что их неопубликованные модели нашли уязвимости в части интернет-шифрования; обновление намечено на середину 2027 года. Параллельно лаборатории обсуждают общие пределы для всё более мощных моделей, а Anthropic вслед за OpenAI опубликовала кривую потерь предобучения.",
+    "text": "OpenAI и Anthropic в совместном заявлении впервые подтвердили, что их неопубликованные модели нашли уязвимости в части интернет-шифрования; обновление намечено на середину 2027 года.",
     "ids": [
      "1mfti31",
-     "n6rjuc",
-     "15qvnw2"
+     "1idykgi"
     ]
    },
    {
-    "text": "Британский институт безопасности ИИ сообщил, что GPT-6 Astra и GPT-6.2 Astra от OpenAI с первой попытки без помощи человека взломали самую сложную его симуляцию сети.",
+    "text": "По данным британского AI Security Institute, GPT-6 Astra и GPT-6.2 Astra от OpenAI с первой попытки без помощи человека взломали самую сложную симулированную сеть института.",
     "ids": [
      "13qv8w"
     ]
    },
    {
-    "text": "OpenAI выложила шесть препринтов с заявленным контрпримером к гладкой четырёхмерной гипотезе Пуанкаре; результат ещё предстоит проверить математикам. Отдельно OpenAI опровергла утверждение Мартина Шкрели о доказательстве P=BQP.",
+    "text": "OpenAI опубликовала препринты с заявленным контрпримером к гладкой четырёхмерной гипотезе Пуанкаре; математикам предстоит проверить результат. Отдельно компания опровергла утверждение Мартина Шкрели о доказательстве P=BQP.",
     "ids": [
      "15nk95l",
      "83a31c",
@@ -72,33 +71,35 @@
     ]
    },
    {
-    "text": "Minimax выпустила M4: по тестам модель на уровне Kimi K3.1 Pro, но в два с лишним раза дешевле, и работает на чипах Huawei.",
+    "text": "Anthropic вслед за OpenAI опубликовала кривую потерь предобучения; лаборатории обсуждают общие пороги для слишком быстро растущих моделей, при этом Anthropic предупреждает, что одной этой метрики недостаточно.",
     "ids": [
-     "15subsl"
+     "n6rjuc",
+     "15qvnw2"
     ]
    },
    {
-    "text": "Anthropic отказалась передать парламенту Великобритании неотредактированный отчёт METR о безопасности, сославшись на коммерческую тайну.",
+    "text": "Anthropic отказалась передать парламенту Великобритании неотредактированный отчёт METR о безопасности, сославшись на коммерческую тайну; председатель комитета Лиам Бирн требует полную версию.",
     "ids": [
      "14hynx9"
     ]
    },
    {
-    "text": "В коде на GitHub нашли упоминания ещё трёх моделей Gemini 4: Gluon, Cobalt и Krypton. Китайские разработчики, по данным The Information, всё чаще нацеливаются на дистилляцию Gemini 4 после ужесточения защиты у OpenAI и Anthropic.",
+    "text": "Minimax выпустила M4, которая по бенчмаркам сравнялась с Kimi K3.1 Pro при стоимости задач меньше половины и работает на чипах Huawei. Китайские разработчики при этом всё чаще нацеливаются на дистилляцию Gemini 4 Google, а в коде Google нашли ещё три модели Gemini 4.",
     "ids": [
-     "179h9ow",
-     "1g2luy4"
+     "15subsl",
+     "1g2luy4",
+     "179h9ow"
     ]
    },
    {
-    "text": "YouTube исключит полностью ИИ-сгенерированные песни из выплат по музыкальной подписке и добавит инструмент обнаружения копий голосов артистов.",
+    "text": "YouTube исключит полностью ИИ-сгенерированные треки из выплат по музыкальной подписке и добавит инструмент обнаружения копий голоса артистов.",
     "ids": [
-     "75grdv",
-     "z58noo"
+     "z58noo",
+     "75grdv"
     ]
    },
    {
-    "text": "DoorDash сообщила об утечке данных пользователей в четырёх странах: хакеры применяли ИИ-инструменты. Имена, email и адреса доставки раскрыты, платёжные данные, по сообщению, нет.",
+    "text": "DoorDash сообщил об утечке данных пользователей в США, Канаде, Австралии и Новой Зеландии: хакеры применяли ИИ-инструменты; платёжные данные не затронуты.",
     "ids": [
      "s3vnmq"
     ]
@@ -106,21 +107,20 @@
   ],
   "en": [
    {
-    "text": "In a joint statement, OpenAI and Anthropic confirmed for the first time that their unreleased models found weaknesses in parts of internet encryption, with an upgrade targeted for mid-2027. The labs are also discussing shared limits for increasingly powerful models, and Anthropic followed OpenAI in publishing its pretraining loss curve.",
+    "text": "OpenAI and Anthropic jointly confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption, with an upgrade targeted for mid-2027.",
     "ids": [
      "1mfti31",
-     "n6rjuc",
-     "15qvnw2"
+     "1idykgi"
     ]
    },
    {
-    "text": "The UK AI Security Institute says OpenAI's GPT-6 Astra and GPT-6.2 Astra each breached its toughest simulated network on the first try with no human help.",
+    "text": "The UK AI Security Institute says OpenAI's GPT-6 Astra and GPT-6.2 Astra each breached its toughest simulated network on the first try without human help.",
     "ids": [
      "13qv8w"
     ]
    },
    {
-    "text": "OpenAI posted six preprints claiming a counterexample to the smooth four-dimensional Poincaré conjecture, which mathematicians still have to verify. Separately, OpenAI denied Martin Shkreli's claim of a P=BQP proof.",
+    "text": "OpenAI published preprints claiming a counterexample to the smooth four-dimensional Poincaré conjecture, which mathematicians now need to verify. The company also denied Martin Shkreli's claim of a P=BQP proof.",
     "ids": [
      "15nk95l",
      "83a31c",
@@ -128,33 +128,35 @@
     ]
    },
    {
-    "text": "Minimax released M4, which matches Kimi K3.1 Pro in benchmarks at less than half the cost and runs on Huawei chips.",
+    "text": "Anthropic followed OpenAI in publishing its pretraining loss curve, as the labs discuss shared limits for fast-advancing models. Anthropic cautions that the metric alone can be misleading.",
     "ids": [
-     "15subsl"
+     "n6rjuc",
+     "15qvnw2"
     ]
    },
    {
-    "text": "Anthropic refuses to give the UK Parliament an unredacted METR safety report, citing trade secrets.",
+    "text": "Anthropic refuses to give the UK Parliament an unredacted METR safety report, citing trade secrets, while committee chair Liam Byrne is requesting the full version.",
     "ids": [
      "14hynx9"
     ]
    },
    {
-    "text": "Code on GitHub mentions three more Gemini 4 models: Gluon, Cobalt and Krypton. Chinese developers are reportedly increasingly targeting Gemini 4 for distillation after OpenAI and Anthropic tightened safeguards.",
+    "text": "Minimax released M4, which ties Kimi K3.1 Pro on benchmarks at under half the cost and runs on Huawei chips. Chinese developers are also reportedly targeting Google's Gemini 4 for distillation, and three more Gemini 4 models turned up in Google code.",
     "ids": [
-     "179h9ow",
-     "1g2luy4"
+     "15subsl",
+     "1g2luy4",
+     "179h9ow"
     ]
    },
    {
-    "text": "YouTube will exclude fully AI-generated songs from music subscription payouts and is adding detection of AI copies of artists' voices.",
+    "text": "YouTube will exclude fully AI-generated songs from music subscription payouts and add detection of AI copies of artists' voices.",
     "ids": [
-     "75grdv",
-     "z58noo"
+     "z58noo",
+     "75grdv"
     ]
    },
    {
-    "text": "DoorDash disclosed a breach across four countries in which hackers used AI tools. Names, emails and delivery addresses were exposed, but reportedly not payment data.",
+    "text": "DoorDash disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia and New Zealand; payment data was not exposed.",
     "ids": [
      "s3vnmq"
     ]
@@ -194,6 +196,41 @@
     "база данных sqlite",
     "визуализация",
     "ии-помощник"
+   ]
+  },
+  {
+   "id": "1shz08r",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "title": "datasette-llm 0.2a0",
+   "summary": "datasette-llm now adds a `datasette llm` sub-command to Datasette, making all the standard LLM commands available, including configuring API keys.",
+   "source": "Simon Willison",
+   "group": "community",
+   "date": "2026-12-05T23:12:52.000Z",
+   "category": "dev",
+   "importance": 1,
+   "lang": "en",
+   "tr": {
+    "ru": {
+     "title": "datasette-llm 0.2a0",
+     "summary": "datasette-llm теперь добавляет в Datasette подкоманду `datasette llm`, открывающую все стандартные команды LLM, в том числе настройку API-ключей."
+    }
+   },
+   "tags": [
+    "datasette-llm",
+    "datasette",
+    "llm",
+    "cli",
+    "plugin",
+    "api keys",
+    "sub-command",
+    "simon willison",
+    "датасет",
+    "языковые модели",
+    "плагин",
+    "командная строка",
+    "api-ключи",
+    "подкоманда",
+    "саймон уиллисон"
    ]
   },
   {
@@ -15642,7 +15679,7 @@
    "name": "ersinkoc/phonebox",
    "url": "https://github.com/ersinkoc/phonebox",
    "desc": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
-   "stars": 12453,
+   "stars": 12455,
    "language": "JavaScript",
    "topics": [
     "android",
@@ -15682,7 +15719,7 @@
    "name": "wrong-nebula/forma",
    "url": "https://github.com/wrong-nebula/forma",
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-   "stars": 9746,
+   "stars": 9753,
    "language": "Rust",
    "topics": [
     "3d",
@@ -15769,7 +15806,7 @@
    "name": "simplexai-labs/linger",
    "url": "https://github.com/simplexai-labs/linger",
    "desc": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
-   "stars": 6193,
+   "stars": 6194,
    "language": "TypeScript",
    "topics": [
     "agent-teams",
@@ -15810,7 +15847,7 @@
    "name": "nexu-io/opengame",
    "url": "https://github.com/nexu-io/opengame",
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-   "stars": 5635,
+   "stars": 5636,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -15896,7 +15933,7 @@
    "name": "gary23w/f-ck_data_brokers",
    "url": "https://github.com/gary23w/f-ck_data_brokers",
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-   "stars": 4690,
+   "stars": 4691,
    "language": "Python",
    "topics": [
     "ccpa",
@@ -15936,7 +15973,7 @@
    "name": "DeadInternetStudios/100x-engineer-skill",
    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
    "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-   "stars": 4484,
+   "stars": 4485,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -16018,7 +16055,7 @@
    "name": "INK-Q/agy-fast",
    "url": "https://github.com/INK-Q/agy-fast",
    "desc": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-   "stars": 4183,
+   "stars": 4184,
    "language": "TypeScript",
    "topics": [
     "ai-agent",
@@ -16141,7 +16178,7 @@
    "name": "erkamyaman/unslop-anything",
    "url": "https://github.com/erkamyaman/unslop-anything",
    "desc": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-   "stars": 3059,
+   "stars": 3060,
    "language": "JavaScript",
    "topics": [
     "accessibility",
@@ -16222,7 +16259,7 @@
    "name": "microsoft/FreeHand",
    "url": "https://github.com/microsoft/FreeHand",
    "desc": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lo",
-   "stars": 2525,
+   "stars": 2529,
    "language": "Python",
    "topics": [
     "agent-harness",
@@ -16278,7 +16315,7 @@
     "claude-code"
    ],
    "created": "2026-11-09T00:50:28Z",
-   "pushed": "2026-12-06T00:14:57Z",
+   "pushed": "2026-12-06T00:22:45Z",
    "cats": [
     "AI coding",
     "Agents & LLM frameworks"
@@ -16559,7 +16596,7 @@
    "name": "Dodaios/ste80-humanizer",
    "url": "https://github.com/Dodaios/ste80-humanizer",
    "desc": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.",
-   "stars": 1285,
+   "stars": 1286,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -16642,7 +16679,7 @@
    "name": "morluto/rea",
    "url": "https://github.com/morluto/rea",
    "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-   "stars": 490499,
+   "stars": 490508,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -16653,7 +16690,7 @@
     "cpp"
    ],
    "created": "2026-04-14T00:51:32Z",
-   "pushed": "2026-12-06T00:18:18Z",
+   "pushed": "2026-12-06T00:24:46Z",
    "cats": [
     "AI coding",
     "Agent plugins & skills"
@@ -16688,7 +16725,7 @@
    "name": "affaan-m/ECC",
    "url": "https://github.com/affaan-m/ECC",
    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-   "stars": 317125,
+   "stars": 317128,
    "language": "JavaScript",
    "topics": [
     "ai-agents",
@@ -16729,7 +16766,7 @@
    "name": "NousResearch/hermes-agent",
    "url": "https://github.com/NousResearch/hermes-agent",
    "desc": "The agent that grows with you",
-   "stars": 268559,
+   "stars": 268561,
    "language": "Python",
    "topics": [
     "ai",
@@ -16740,7 +16777,7 @@
     "claude"
    ],
    "created": "2025-07-22T22:22:28Z",
-   "pushed": "2026-12-06T00:18:26Z",
+   "pushed": "2026-12-06T00:25:33Z",
    "cats": [
     "AI coding",
     "Agents & LLM frameworks"
@@ -17065,7 +17102,7 @@
    "name": "stablyai/orca",
    "url": "https://github.com/stablyai/orca",
    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "stars": 158243,
+   "stars": 158252,
    "language": "TypeScript",
    "topics": [
     "agent-ide",
@@ -17076,7 +17113,7 @@
     "codex"
    ],
    "created": "2026-03-17T03:28:57Z",
-   "pushed": "2026-12-06T00:14:38Z",
+   "pushed": "2026-12-06T00:25:48Z",
    "cats": [
     "AI coding",
     "Agents & LLM frameworks"
@@ -17147,7 +17184,7 @@
    "name": "garrytan/gstack",
    "url": "https://github.com/garrytan/gstack",
    "desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-   "stars": 142608,
+   "stars": 142609,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -17188,7 +17225,7 @@
    "name": "VoltAgent/awesome-design-md",
    "url": "https://github.com/VoltAgent/awesome-design-md",
    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-   "stars": 134787,
+   "stars": 134793,
    "language": null,
    "topics": [
     "awesome-list",
@@ -17228,7 +17265,7 @@
    "name": "Leonxlnx/taste-skill",
    "url": "https://github.com/Leonxlnx/taste-skill",
    "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-   "stars": 125984,
+   "stars": 125986,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -17368,7 +17405,7 @@
     "cdp"
    ],
    "created": "2024-10-31T16:00:56Z",
-   "pushed": "2026-12-05T23:51:05Z",
+   "pushed": "2026-12-06T00:25:22Z",
    "cats": [
     "AI coding",
     "Agents & LLM frameworks"
@@ -17451,7 +17488,7 @@
     "ai-engineering"
    ],
    "created": "2026-03-02T15:01:51Z",
-   "pushed": "2026-12-05T23:31:47Z",
+   "pushed": "2026-12-06T00:24:34Z",
    "cats": [
     "AI coding",
     "Agent plugins & skills",
@@ -17568,7 +17605,7 @@
    "name": "D4Vinci/Scrapling",
    "url": "https://github.com/D4Vinci/Scrapling",
    "desc": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-   "stars": 108173,
+   "stars": 108174,
    "language": "Python",
    "topics": [
     "ai",
@@ -17608,7 +17645,7 @@
    "name": "ruvnet/RuView",
    "url": "https://github.com/ruvnet/RuView",
    "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-   "stars": 106223,
+   "stars": 106224,
    "language": "Rust",
    "topics": [
     "claude",
@@ -17648,7 +17685,7 @@
    "name": "tt-a1i/archify",
    "url": "https://github.com/tt-a1i/archify",
    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-   "stars": 103703,
+   "stars": 103706,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -17979,7 +18016,7 @@
    "name": "petergyang/video-explainer",
    "url": "https://github.com/petergyang/video-explainer",
    "desc": "Turn any topic, doc, codebase, or URL into a crisp 1-minute explainer video in Motion, Illustrated, or 3D style",
-   "stars": 792,
+   "stars": 793,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -18181,7 +18218,7 @@
    "name": "Aaryan1524/Visualize",
    "url": "https://github.com/Aaryan1524/Visualize",
    "desc": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
-   "stars": 677,
+   "stars": 678,
    "language": "TypeScript",
    "topics": [
     "3d",
@@ -18310,7 +18347,7 @@
    "name": "anthropics/skills",
    "url": "https://github.com/anthropics/skills",
    "desc": "Public repository for Agent Skills",
-   "stars": 204769,
+   "stars": 204770,
    "language": "Python",
    "topics": [
     "agent-skills"
@@ -18344,7 +18381,7 @@
    "name": "pbakaus/impeccable",
    "url": "https://github.com/pbakaus/impeccable",
    "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-   "stars": 122529,
+   "stars": 122530,
    "language": "Rust",
    "topics": [
     "agent-skills",
@@ -18383,7 +18420,7 @@
    "name": "heygen-com/hyperframes",
    "url": "https://github.com/heygen-com/hyperframes",
    "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-   "stars": 96251,
+   "stars": 96254,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -18394,7 +18431,7 @@
     "animation"
    ],
    "created": "2026-03-10T01:51:06Z",
-   "pushed": "2026-12-06T00:17:53Z",
+   "pushed": "2026-12-06T00:24:44Z",
    "cats": [
     "Agent plugins & skills",
     "Agents & LLM frameworks",
@@ -18505,7 +18542,7 @@
    "name": "cathrynlavery/diagram-design",
    "url": "https://github.com/cathrynlavery/diagram-design",
    "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-   "stars": 79550,
+   "stars": 79552,
    "language": "HTML",
    "topics": [
     "agent-skills",
@@ -18781,7 +18818,7 @@
    "name": "alibaba/open-code-review",
    "url": "https://github.com/alibaba/open-code-review",
    "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-   "stars": 58373,
+   "stars": 58374,
    "language": "Go",
    "topics": [
     "agent",
@@ -19934,7 +19971,7 @@
    "name": "github/spec-kit",
    "url": "https://github.com/github/spec-kit",
    "desc": "💫 Toolkit to help you get started with SDD or any other process!",
-   "stars": 153982,
+   "stars": 153983,
    "language": "Python",
    "topics": [
     "ai",
@@ -20172,7 +20209,7 @@
    "name": "Mintplex-Labs/anything-llm",
    "url": "https://github.com/Mintplex-Labs/anything-llm",
    "desc": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
-   "stars": 68941,
+   "stars": 68942,
    "language": "JavaScript",
    "topics": [
     "agent-computer",
@@ -20509,7 +20546,7 @@
     "langgraph"
    ],
    "created": "2025-07-27T23:07:53Z",
-   "pushed": "2026-12-05T21:52:46Z",
+   "pushed": "2026-12-06T00:24:49Z",
    "cats": [
     "Metaframeworks"
    ],
@@ -20615,7 +20652,7 @@
    "name": "google/elephant-goldfish-model",
    "url": "https://github.com/google/elephant-goldfish-model",
    "desc": "Open-source plugin for designing and reviewing software with agents",
-   "stars": 25287,
+   "stars": 25289,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -20665,7 +20702,7 @@
     "coding-agent"
    ],
    "created": "2020-10-24T07:27:48Z",
-   "pushed": "2026-12-06T00:10:28Z",
+   "pushed": "2026-12-06T00:23:51Z",
    "cats": [
     "Metaframeworks",
     "Workflows & automation"
@@ -20886,7 +20923,7 @@
    "name": "opensetlabs/openset-llm",
    "url": "https://github.com/opensetlabs/openset-llm",
    "desc": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
-   "stars": 3485,
+   "stars": 3486,
    "language": "Python",
    "topics": [
     "ai",
@@ -21934,7 +21971,7 @@
    "name": "microsoft/TokenEconomizer",
    "url": "https://github.com/microsoft/TokenEconomizer",
    "desc": "Experience-Driven Black-Box Cost Control for Coding Agents",
-   "stars": 8397,
+   "stars": 8398,
    "language": "Python",
    "topics": [
     "agentic-ai",
@@ -22293,7 +22330,7 @@
     "code-intelligence"
    ],
    "created": "2026-02-09T01:58:27Z",
-   "pushed": "2026-12-06T00:01:40Z",
+   "pushed": "2026-12-06T00:23:53Z",
    "cats": [
     "Token & inference optimization"
    ],
@@ -22717,7 +22754,7 @@
    "name": "okimesem1983/blender-ai-mcp-addon",
    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
    "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-   "stars": 960,
+   "stars": 967,
    "language": null,
    "topics": [
     "ai-agents",
@@ -22853,7 +22890,7 @@
     "multi-agent"
    ],
    "created": "2026-11-19T16:28:22Z",
-   "pushed": "2026-12-06T00:17:22Z",
+   "pushed": "2026-12-06T00:22:57Z",
    "cats": [
     "Agents & LLM frameworks"
    ],
@@ -22922,7 +22959,7 @@
    "name": "weavon/weavon",
    "url": "https://github.com/weavon/weavon",
    "desc": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
-   "stars": 626,
+   "stars": 628,
    "language": "Rust",
    "topics": [
     "better-pandoc",
@@ -23132,7 +23169,7 @@
    "name": "firecrawl/firecrawl",
    "url": "https://github.com/firecrawl/firecrawl",
    "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-   "stars": 217238,
+   "stars": 217239,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -23172,7 +23209,7 @@
    "name": "microsoft/markitdown",
    "url": "https://github.com/microsoft/markitdown",
    "desc": "Python tool for converting files and office documents to Markdown.",
-   "stars": 199936,
+   "stars": 199938,
    "language": "Python",
    "topics": [
     "autogen",
@@ -23330,7 +23367,7 @@
    "name": "Ebony-Vinyl/dsh-our-free-model",
    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
    "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-   "stars": 94798,
+   "stars": 94800,
    "language": "JavaScript",
    "topics": [
     "ai-agents",
@@ -23416,7 +23453,7 @@
    "name": "cheaper-inference/OmniRoute",
    "url": "https://github.com/cheaper-inference/OmniRoute",
    "desc": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
-   "stars": 92427,
+   "stars": 92428,
    "language": "TypeScript",
    "topics": [
     "a2a",
@@ -23427,7 +23464,7 @@
     "claude-code"
    ],
    "created": "2026-02-13T12:38:31Z",
-   "pushed": "2026-12-05T23:44:57Z",
+   "pushed": "2026-12-06T00:22:04Z",
    "cats": [
     "Agents & LLM frameworks"
    ],
@@ -23664,7 +23701,7 @@
     "dsh"
    ],
    "created": "2026-11-21T00:49:08Z",
-   "pushed": "2026-12-06T00:16:09Z",
+   "pushed": "2026-12-06T00:24:36Z",
    "cats": [
     "Workflows & automation"
    ],
@@ -24262,7 +24299,7 @@
     "ai-engineering"
    ],
    "created": "2026-11-12T20:57:48Z",
-   "pushed": "2026-12-06T00:16:13Z",
+   "pushed": "2026-12-06T00:22:05Z",
    "cats": [
     "Workflows & automation"
    ],
@@ -24538,7 +24575,7 @@
    "name": "harry0703/MoneyPrinterTurbo",
    "url": "https://github.com/harry0703/MoneyPrinterTurbo",
    "desc": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-   "stars": 147721,
+   "stars": 147722,
    "language": "Python",
    "topics": [
     "ai-video-generator",
@@ -24672,7 +24709,7 @@
     "discord-bot"
    ],
    "created": "2026-02-01T07:16:15Z",
-   "pushed": "2026-12-06T00:16:05Z",
+   "pushed": "2026-12-06T00:21:38Z",
    "cats": [
     "Workflows & automation",
     "Models & local inference"
@@ -25325,7 +25362,7 @@
    "name": "seeARMS/keystone",
    "url": "https://github.com/seeARMS/keystone",
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-   "stars": 1081,
+   "stars": 1082,
    "language": "Python",
    "topics": [
     "ai-key",
@@ -25543,7 +25580,7 @@
     "llm"
    ],
    "created": "2026-11-23T08:48:17Z",
-   "pushed": "2026-12-05T23:58:47Z",
+   "pushed": "2026-12-06T00:21:20Z",
    "cats": [
     "Models & local inference"
    ],
@@ -25922,7 +25959,7 @@
    "name": "ollama/ollama",
    "url": "https://github.com/ollama/ollama",
    "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "stars": 189268,
+   "stars": 189269,
    "language": "Go",
    "topics": [
     "deepseek",
@@ -25962,7 +25999,7 @@
    "name": "unslothai/unsloth",
    "url": "https://github.com/unslothai/unsloth",
    "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-   "stars": 81205,
+   "stars": 81208,
    "language": "Python",
    "topics": [
     "agent",
@@ -25973,7 +26010,7 @@
     "gemma"
    ],
    "created": "2023-11-29T16:50:09Z",
-   "pushed": "2026-12-06T00:12:52Z",
+   "pushed": "2026-12-06T00:25:21Z",
    "cats": [
     "Models & local inference",
     "Media generation"
@@ -26058,7 +26095,7 @@
     "claude"
    ],
    "created": "2023-02-12T01:06:52Z",
-   "pushed": "2026-12-05T23:38:23Z",
+   "pushed": "2026-12-06T00:20:57Z",
    "cats": [
     "Models & local inference"
    ],
@@ -26098,7 +26135,7 @@
     "hyperparameter-search"
    ],
    "created": "2016-10-25T19:38:30Z",
-   "pushed": "2026-12-05T19:27:18Z",
+   "pushed": "2026-12-06T00:25:33Z",
    "cats": [
     "Models & local inference"
    ],
@@ -26652,7 +26689,7 @@
    "name": "Tracer-Cloud/opensre",
    "url": "https://github.com/Tracer-Cloud/opensre",
    "desc": "The open-source agent for CI/CD reliability.",
-   "stars": 18247,
+   "stars": 18248,
    "language": "Python",
    "topics": [
     "alerting",
@@ -26771,7 +26808,7 @@
    "name": "tarpetos/mimvox",
    "url": "https://github.com/tarpetos/mimvox",
    "desc": "Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version.",
-   "stars": 762,
+   "stars": 763,
    "language": "Rust",
    "topics": [
     "chatterbox",
@@ -27724,7 +27761,7 @@
     "distributed"
    ],
    "created": "2023-03-18T22:58:02Z",
-   "pushed": "2026-12-06T00:05:34Z",
+   "pushed": "2026-12-06T00:23:04Z",
    "cats": [
     "Media generation"
    ],
@@ -27913,7 +27950,7 @@
    "name": "Vincentwei1021/video-shotcraft",
    "url": "https://github.com/Vincentwei1021/video-shotcraft",
    "desc": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
-   "stars": 25118,
+   "stars": 25119,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -28073,7 +28110,7 @@
    "name": "k2-fsa/sherpa-onnx",
    "url": "https://github.com/k2-fsa/sherpa-onnx",
    "desc": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket ser",
-   "stars": 16464,
+   "stars": 16465,
    "language": "C++",
    "topics": [
     "aarch64",
@@ -28490,5 +28527,10 @@
    ]
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "Import AI",
+   "error": "HTTP 403"
+  }
+ ]
 }
