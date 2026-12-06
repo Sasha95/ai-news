@@ -7,22 +7,19 @@ on:
     - cron: '23 */6 * * *' # UTC
   workflow_dispatch:
 
-permissions:
-  contents: write # commit docs/data.json and state.json
-  pages: write
-  id-token: write
-
 concurrency: collect
 
 jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    permissions:
+      contents: write # commit docs/data.json and state.json
     steps:
+      # The branch tip, not the commit the run started on: a re-run of an old run builds on the latest data.
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
 
       - name: Install Claude Code
         run: |
@@ -49,6 +46,17 @@ jobs:
         with:
           path: docs
 
+  # Its own job: deploy-pages run right after the upload, in the same job, sometimes found no artifact yet.
+  deploy:
+    needs: collect
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - uses: actions/deploy-pages@v5
         id: deploy
-        if: ${{ !cancelled() }}
