@@ -3,7 +3,7 @@
 An aggregator of AI news and trending AI repositories on GitHub, in English and Russian. 30 sources: AI company blogs, tech media, developer communities and Habr. The site is static and lives on GitHub Pages. It is filled by an agent running on **Claude Code with your subscription**, no Anthropic API key needed.
 
 ```
-GitHub Actions cron (every 6 h) → node collect.mjs → claude -p (subscription) → docs/data.json → GitHub Pages
+GitHub Actions cron (daily) → node collect.mjs → claude -p (subscription) → docs/data.json → GitHub Pages
 ```
 
 ## How it works
@@ -28,7 +28,7 @@ node collect.mjs
 python3 -m http.server -d docs 8000
 ```
 
-The site opens at http://localhost:8000. Claude processes up to 160 new items per run; the rest arrive in the next runs. Parser and search self-check: `node collect.mjs --test`.
+The site opens at http://localhost:8000. Claude processes up to 300 new items per run; the rest arrive in the next runs. Parser and search self-check: `node collect.mjs --test`.
 
 Without `GITHUB_TOKEN`, GitHub search allows 10 requests a minute and each category needs two, so the collector pauses between them. With a token it is faster: `GITHUB_TOKEN=$(gh auth token) node collect.mjs`.
 
@@ -59,7 +59,7 @@ Self-check: `node mcp.mjs --test`.
    ```
 3. Settings → Secrets and variables → Actions → **New repository secret**, named `CLAUDE_CODE_OAUTH_TOKEN`.
 4. Settings → Pages → Source: **GitHub Actions**.
-5. Actions → collect → **Run workflow**. After that, collection and deployment run by themselves every 6 hours.
+5. Actions → collect → **Run workflow**. After that, collection and deployment run by themselves once a day.
 
 Your account's default model is used. Set another one with the repository variable `CLAUDE_MODEL`, for example `sonnet`.
 
@@ -78,7 +78,7 @@ Everything is in `config.json`:
 
 - `langs` — languages of translations, the digest and search tags. The site's interface strings for each language are in `UI` in `docs/index.html`.
 - `sources` — news sources. `group`: `company`, `media`, `community` or `ru`. Types:
-  - no `type` — RSS or Atom at `url`;
+  - no `type` — RSS or Atom at `url`. With `"pages": N` a WordPress feed is also read at `?paged=2..N`: for feeds whose first page holds less than a day of posts. A feed should cover more than a day, since runs are daily and GitHub may start them hours late;
   - `"type": "page"` — a page without RSS. On the first run the links on it are remembered; after that every new link counts as news. Works only if the links are in the page's HTML (no JS rendering);
   - `"type": "hn"` with `minPoints` — Hacker News; `"type": "hf"` with `top` — Hugging Face Daily Papers.
 - `repoCategories` — repository categories: name → GitHub topics joined with `OR`. GitHub search allows at most 5 `OR`s, that is up to 6 topics.

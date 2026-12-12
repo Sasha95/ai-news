@@ -9,7 +9,7 @@ import { tmpdir } from 'node:os'
 
 const DAY = 864e5
 const WINDOW = 7 * DAY // how long news stay on the site
-const MAX_NEW = 160 // ponytail: cap on items sent to Claude per run; the backlog waits for the next run
+const MAX_NEW = 300 // ponytail: cap on items sent to Claude per run; the backlog waits for the next run
 const CHUNK = 40 // items per `claude -p` call; calls run in parallel
 const CATS = ['models', 'products', 'dev', 'research', 'business', 'policy']
 const UA = 'Mozilla/5.0 (compatible; ai-news-collector)'
@@ -85,7 +85,15 @@ async function get(url, headers = {}) {
 
 const pageLinks = {} // page source name -> article links on the page right now
 const fetchers = {
-  rss: async s => parseFeed(await (await get(s.url)).text()),
+  // pages: N also reads ?paged=2..N of a WordPress feed whose first page holds less than a day of posts.
+  rss: async s => {
+    const urls = Array.from({ length: s.pages ?? 1 }, (_, i) => {
+      const url = new URL(s.url)
+      if (i) url.searchParams.set('paged', i + 1)
+      return url.href
+    })
+    return (await Promise.all(urls.map(async u => parseFeed(await (await get(u)).text())))).flat()
+  },
 
   hn: async s => {
     const since = Math.floor((now - 2 * DAY) / 1e3)

@@ -86,7 +86,7 @@ const UI = {
     found: n => `Found: ${n}`,
     searchNews: 'Search news in any language', allSources: 'All sources', allTopics: 'All topics',
     searchRepos: 'Search repositories in any language', allCats: 'All categories',
-    created: ago => `created ${ago}`, pushed: ago => `pushed ${ago}`,
+    created: ago => `created ${ago}`,
     noData: 'No data yet: run node collect.mjs',
     updated: ago => `updated ${ago}`,
     sources: list => `Sources (${list.length}): ${list.join(', ')}.`,
@@ -107,7 +107,7 @@ const UI = {
     found: n => `Найдено: ${n}`,
     searchNews: 'Поиск по новостям на любом языке', allSources: 'Все источники', allTopics: 'Все темы',
     searchRepos: 'Поиск по репозиториям на любом языке', allCats: 'Все категории',
-    created: ago => `создан ${ago}`, pushed: ago => `коммит ${ago}`,
+    created: ago => `создан ${ago}`,
     noData: 'Данных пока нет: запустите node collect.mjs',
     updated: ago => `обновлено ${ago}`,
     sources: list => `Источники (${list.length}): ${list.join(', ')}.`,
@@ -131,7 +131,9 @@ function ago(d) {
   const min = (Date.parse(d) - Date.now()) / 6e4
   if (min > -60) return f.format(Math.round(min), 'minute')
   if (min > -1440) return f.format(Math.round(min / 60), 'hour')
-  return f.format(Math.round(min / 1440), 'day')
+  if (min > -43200) return f.format(Math.round(min / 1440), 'day')
+  if (min > -525600) return f.format(Math.round(min / 43200), 'month')
+  return f.format(Math.round(min / 525600), 'year')
 }
 function dayName(d) {
   const day = new Date(d).toDateString()
@@ -167,13 +169,13 @@ function newsView() {
   const list = h('div')
   const draw = () => {
     const since = Date.now() - S.days * 864e5
-    const items = data.news.filter(n => Date.parse(n.date) >= since && (!S.group || n.group === S.group) && (!S.cat || n.category === S.cat))
+    const items = data.news.filter(n => Date.parse(n.date) >= since && (!S.group || n.group === S.group) && (!S.cat || n.category === S.cat)).sort((a, b) => Date.parse(b.date) - Date.parse(a.date))
     const found = search(items, S.q, newsFields)
     if (found) return list.replaceChildren(found.length ? h('h2', {}, T.found(found.length)) : nothing(), ...found.map(newsCard))
     const days = new Map()
     for (const n of items) days.set(dayName(n.date), [...(days.get(dayName(n.date)) ?? []), n])
     list.replaceChildren(...(items.length
-      ? [...days].flatMap(([day, ns]) => [h('h2', {}, day), ...ns.sort((a, b) => b.importance - a.importance).map(newsCard)])
+      ? [...days].flatMap(([day, ns]) => [h('h2', {}, day), ...ns.map(newsCard)])
       : [nothing()]))
   }
   draw()
@@ -193,13 +195,13 @@ const repoCard = r => h('article', { class: 'card' },
   h('div', { class: 'meta' },
     h('span', {}, `★ ${short(r.stars)}`),
     r.language ? h('span', {}, r.language) : null,
-    h('span', {}, S.view === 'new' ? T.created(ago(r.created)) : T.pushed(ago(r.pushed))),
+    h('span', {}, T.created(ago(r.created))),
     r.topics.map(t => h('span', { class: 'tag' }, t))))
 
 function reposView() {
   const list = h('div')
   const draw = () => {
-    const items = data.repos.filter(r => r.views.includes(S.view) && (!S.cats.size || r.cats.some(c => S.cats.has(c)))).sort((a, b) => b.stars - a.stars)
+    const items = data.repos.filter(r => r.views.includes(S.view) && (!S.cats.size || r.cats.some(c => S.cats.has(c)))).sort((a, b) => Date.parse(b.created) - Date.parse(a.created))
     const found = search(items, S.q, repoFields) ?? items
     list.replaceChildren(...(found.length ? found.map(repoCard) : [nothing()]))
   }

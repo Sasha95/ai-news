@@ -1,10 +1,10 @@
-# Every 6 hours: collect news with Claude Code on your subscription, commit the data, deploy docs/ to GitHub Pages.
+# Every day: collect news with Claude Code on your subscription, commit the data, deploy docs/ to GitHub Pages.
 # Setup: README.md, section "Publishing to GitHub Pages".
 name: collect
 
 on:
   schedule:
-    - cron: '23 */6 * * *' # UTC
+    - cron: '23 3 * * *' # 03:23 UTC daily; GitHub may start it a few hours late
   workflow_dispatch:
 
 concurrency: collect
