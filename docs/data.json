@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T17:05:44.886Z",
+ "updatedAt": "2026-12-12T17:09:20.340Z",
  "langs": [
   "ru",
   "en"
@@ -21512,7 +21512,7 @@
    "name": "wrong-nebula/sculta",
    "url": "https://github.com/wrong-nebula/sculta",
    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-   "stars": 19059,
+   "stars": 19063,
    "language": "Rust",
    "topics": [
     "3d",
@@ -21566,7 +21566,7 @@
     "ffi"
    ],
    "created": "2026-11-16T12:10:36Z",
-   "pushed": "2026-12-12T17:05:25Z",
+   "pushed": "2026-12-12T17:08:43Z",
    "cats": [
     "AI coding",
     "Agent plugins & skills"
@@ -21807,7 +21807,7 @@
    "name": "pierridotite/mobile-agent-testers",
    "url": "https://github.com/pierridotite/mobile-agent-testers",
    "desc": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
-   "stars": 4389,
+   "stars": 4390,
    "language": "Python",
    "topics": [
     "accessibility-testing",
@@ -22007,8 +22007,8 @@
   {
    "name": "mrnote-ai/MRNote",
    "url": "https://github.com/mrnote-ai/MRNote",
-   "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on G",
-   "stars": 2389,
+   "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on…",
+   "stars": 2391,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -22028,22 +22028,26 @@
    ],
    "tr": {
     "ru": {
-     "desc": "Мир не ограничивается Notion, Miro и Microsoft Office. MRNote — AI-рабочее пространство нового поколения, объединяющее письмо, рисование, планирование и полноценное редактирование Word, Excel, PowerPoint и PDF. Построено на open-source редакторах, поддерживает совместную работу и готово к использованию. MRNote вырос из MR Office (5k+ звёзд на G"
+     "desc": "Мир может предложить больше, чем Notion, Miro и Microsoft Office. MRNote — AI-пространство нового поколения, объединяющее письмо, рисование, планирование и полноценное редактирование Word, Excel, PowerPoint и PDF. Построено на открытых редакторах, поддерживает совместную работу и готово к использованию. MRNote вырос из MR Office (5k+ звёзд на…"
     }
    },
    "tags": [
     "mrnote",
-    "ии-воркспейс",
-    "заметки",
-    "notion",
-    "miro",
-    "office",
-    "редактор",
     "ai workspace",
-    "word",
+    "office suite",
+    "notion alternative",
+    "docs editor",
+    "pdf",
     "excel",
-    "powerpoint",
-    "pdf editor"
+    "word",
+    "ворк��пейс",
+    "офис",
+    "заметки",
+    "редактор документов",
+    "альтернатива notion",
+    "ии",
+    "таблицы",
+    "pdf редактор"
    ]
   },
   {
@@ -22102,7 +22106,7 @@
     "claude-design"
    ],
    "created": "2026-11-17T02:25:25Z",
-   "pushed": "2026-12-12T15:53:23Z",
+   "pushed": "2026-12-12T17:09:03Z",
    "cats": [
     "AI coding",
     "Agent plugins & skills",
@@ -22364,7 +22368,7 @@
     "devsecops"
    ],
    "created": "2026-11-22T16:44:10Z",
-   "pushed": "2026-12-12T16:51:10Z",
+   "pushed": "2026-12-12T17:08:42Z",
    "cats": [
     "AI coding",
     "Agent plugins & skills",
@@ -22437,7 +22441,7 @@
    "name": "erkamyaman/sleepytoken",
    "url": "https://github.com/erkamyaman/sleepytoken",
    "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-   "stars": 1036,
+   "stars": 1038,
    "language": "Rust",
    "topics": [
     "ai",
@@ -22448,7 +22452,7 @@
     "codex"
    ],
    "created": "2026-12-08T11:07:44Z",
-   "pushed": "2026-12-12T17:05:17Z",
+   "pushed": "2026-12-12T17:06:16Z",
    "cats": [
     "AI coding",
     "Agents & LLM frameworks"
@@ -22563,7 +22567,7 @@
    "name": "morluto/rea",
    "url": "https://github.com/morluto/rea",
    "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-   "stars": 497240,
+   "stars": 497242,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -22609,7 +22613,7 @@
    "name": "affaan-m/ECC",
    "url": "https://github.com/affaan-m/ECC",
    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-   "stars": 321685,
+   "stars": 321686,
    "language": "JavaScript",
    "topics": [
     "ai-agents",
@@ -22650,7 +22654,7 @@
    "name": "NousResearch/hermes-agent",
    "url": "https://github.com/NousResearch/hermes-agent",
    "desc": "The agent that grows with you",
-   "stars": 270970,
+   "stars": 270971,
    "language": "Python",
    "topics": [
     "ai",
@@ -22732,7 +22736,7 @@
    "name": "DietrichGebert/ponytail",
    "url": "https://github.com/DietrichGebert/ponytail",
    "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-   "stars": 210236,
+   "stars": 210239,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -22817,7 +22821,7 @@
    "name": "stablyai/orca",
    "url": "https://github.com/stablyai/orca",
    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "stars": 177380,
+   "stars": 177383,
    "language": "TypeScript",
    "topics": [
     "agent-ide",
@@ -23021,7 +23025,7 @@
    "name": "Graphify-Labs/graphify",
    "url": "https://github.com/Graphify-Labs/graphify",
    "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-   "stars": 160169,
+   "stars": 160171,
    "language": "Python",
    "topics": [
     "ai-agents",
@@ -23118,7 +23122,7 @@
     "codex"
    ],
    "created": "2026-03-11T21:22:45Z",
-   "pushed": "2026-12-12T17:02:53Z",
+   "pushed": "2026-12-12T17:08:35Z",
    "cats": [
     "AI coding",
     "Agent plugins & skills",
@@ -23149,7 +23153,7 @@
    "name": "VoltAgent/awesome-design-md",
    "url": "https://github.com/VoltAgent/awesome-design-md",
    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-   "stars": 139529,
+   "stars": 139530,
    "language": null,
    "topics": [
     "awesome-list",
@@ -23235,7 +23239,7 @@
    "name": "JuliusBrussee/caveman",
    "url": "https://github.com/JuliusBrussee/caveman",
    "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-   "stars": 126340,
+   "stars": 126341,
    "language": "Go",
    "topics": [
     "ai",
@@ -23360,7 +23364,7 @@
    "name": "paperclipai/paperclip",
    "url": "https://github.com/paperclipai/paperclip",
    "desc": "The open-source app everyone uses to manage agents at work",
-   "stars": 121280,
+   "stars": 121281,
    "language": "TypeScript",
    "topics": [
     "acpx",
@@ -23371,7 +23375,7 @@
     "ai-engineering"
    ],
    "created": "2026-03-02T15:01:51Z",
-   "pushed": "2026-12-12T17:01:15Z",
+   "pushed": "2026-12-12T17:08:21Z",
    "cats": [
     "AI coding",
     "Agent plugins & skills",
@@ -23489,7 +23493,7 @@
    "name": "D4Vinci/Scrapling",
    "url": "https://github.com/D4Vinci/Scrapling",
    "desc": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-   "stars": 109151,
+   "stars": 109152,
    "language": "Python",
    "topics": [
     "ai",
@@ -23529,7 +23533,7 @@
    "name": "tt-a1i/archify",
    "url": "https://github.com/tt-a1i/archify",
    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-   "stars": 108607,
+   "stars": 108609,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -23540,7 +23544,7 @@
     "code-analysis"
    ],
    "created": "2026-04-15T05:27:37Z",
-   "pushed": "2026-12-12T17:03:57Z",
+   "pushed": "2026-12-12T17:08:05Z",
    "cats": [
     "AI coding",
     "Agent plugins & skills",
@@ -23571,7 +23575,7 @@
    "name": "ruvnet/RuView",
    "url": "https://github.com/ruvnet/RuView",
    "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-   "stars": 107131,
+   "stars": 107132,
    "language": "Rust",
    "topics": [
     "claude",
@@ -23611,7 +23615,7 @@
    "name": "DeadInternetStudios/100x-engineer-skill",
    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
    "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-   "stars": 6395,
+   "stars": 6396,
    "language": "JavaScript",
    "topics": [
     "agent-skill",
@@ -23622,7 +23626,7 @@
     "ai-coding-agent"
    ],
    "created": "2026-11-23T11:06:07Z",
-   "pushed": "2026-12-12T17:05:25Z",
+   "pushed": "2026-12-12T17:06:41Z",
    "cats": [
     "Agent plugins & skills"
    ],
@@ -23746,7 +23750,7 @@
     "clean-room"
    ],
    "created": "2026-11-25T06:44:20Z",
-   "pushed": "2026-12-12T16:56:20Z",
+   "pushed": "2026-12-12T17:09:13Z",
    "cats": [
     "Agent plugins & skills"
    ],
@@ -23913,7 +23917,7 @@
     "video"
    ],
    "created": "2026-11-16T13:45:47Z",
-   "pushed": "2026-12-12T16:24:01Z",
+   "pushed": "2026-12-12T17:08:33Z",
    "cats": [
     "Agent plugins & skills"
    ],
@@ -24025,7 +24029,7 @@
    "name": "papapitufo/atlas",
    "url": "https://github.com/papapitufo/atlas",
    "desc": "Claude Code plugin: see a codebase as nested boxes, and what changed",
-   "stars": 664,
+   "stars": 665,
    "language": "JavaScript",
    "topics": [
     "architecture",
@@ -24195,7 +24199,7 @@
    "name": "pbakaus/impeccable",
    "url": "https://github.com/pbakaus/impeccable",
    "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-   "stars": 125707,
+   "stars": 125709,
    "language": "Rust",
    "topics": [
     "agent-skills",
@@ -24234,7 +24238,7 @@
    "name": "heygen-com/hyperframes",
    "url": "https://github.com/heygen-com/hyperframes",
    "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-   "stars": 99007,
+   "stars": 99008,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -24245,7 +24249,7 @@
     "animation"
    ],
    "created": "2026-03-10T01:51:06Z",
-   "pushed": "2026-12-12T17:02:42Z",
+   "pushed": "2026-12-12T17:07:42Z",
    "cats": [
     "Agent plugins & skills",
     "Agents & LLM frameworks",
@@ -24317,8 +24321,8 @@
   {
    "name": "career-ops-hq/career-ops",
    "url": "https://github.com/career-ops-hq/career-ops",
-   "desc": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCod",
-   "stars": 88079,
+   "desc": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex,…",
+   "stars": 88080,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -24338,20 +24342,25 @@
    ],
    "tr": {
     "ru": {
-     "desc": "Open-source ИИ-агент для поиска работы: сканирует сайты вакансий, оценивает каждую вакансию по шкале 1–5 относительно вашего CV до отклика, адаптирует ATS-совместимое резюме и сопроводительное письмо, помогает подготовиться к собеседованию и отслеживать отклики. Он помогает заполнить каждую заявку, а Submit нажимаете вы. Работает локально в Codex, OpenCod"
+     "desc": "AI-агент с открытым исходным кодом для поиска работы: сканирует площадки с вакансиями, оценивает каждую вакансию от 1 до 5 на соответствие вашему резюме до подачи заявки, адаптирует ATS-дружественное резюме и сопроводительное письмо, готовит к собеседованию и ведёт трекер откликов. Помогает заполнить каждую заявку, а кнопку Submit нажимаете вы. Работает локально в Codex,…"
     }
    },
    "tags": [
+    "career-ops",
     "job search",
+    "ai agent",
     "resume",
     "cover letter",
-    "career",
-    "ai agent",
+    "ats",
+    "interview prep",
+    "job finder",
     "поиск работы",
     "резюме",
-    "карьера",
+    "сопроводительное письмо",
     "собеседование",
-    "ии агент"
+    "ии агент",
+    "вакансии",
+    "карьера"
    ]
   },
   {
@@ -24398,7 +24407,7 @@
    "name": "cathrynlavery/diagram-design",
    "url": "https://github.com/cathrynlavery/diagram-design",
    "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-   "stars": 81686,
+   "stars": 81687,
    "language": "HTML",
    "topics": [
     "agent-skills",
@@ -24409,7 +24418,7 @@
     "drawio"
    ],
    "created": "2026-04-16T18:01:16Z",
-   "pushed": "2026-12-12T17:00:04Z",
+   "pushed": "2026-12-12T17:08:50Z",
    "cats": [
     "Agent plugins & skills"
    ],
@@ -24594,7 +24603,7 @@
   {
    "name": "K-Dense-AI/scientific-agent-skills",
    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-   "desc": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigrav",
+   "desc": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi,…",
    "stars": 60354,
    "language": "Python",
    "topics": [
@@ -24615,7 +24624,7 @@
    ],
    "tr": {
     "ru": {
-     "desc": "Превратите любого AI-агента в AI Scientist. Библиотека Agent Skills №1 для науки, которой пользуются более 250 000 учёных по всему миру. 177 готовых проверенных навыков и более 100 научных баз данных по биологии, химии, медицине и разработке лекарств. Совместима с Cursor, Claude Code, Codex, Pi, Antigrav"
+     "desc": "Превратите любого AI-агента в AI Scientist. Библиотека Agent Skills №1 для науки, которой пользуются более 250 000 учёных по всему миру. 177 готовых проверенных навыков и более 100 научных баз данных по биологии, химии, медицине и разработке лекарств. Совместима с Cursor, Claude Code, Codex, Pi,…"
     }
    },
    "tags": [
@@ -24623,23 +24632,24 @@
     "k-dense",
     "ai scientist",
     "agent skills",
-    "claude code",
-    "codex",
-    "cursor",
+    "biology",
+    "chemistry",
     "drug discovery",
-    "навыки агентов",
-    "ии учёный",
-    "наука",
+    "science databases",
+    "научный агент",
+    "навыки агента",
     "биология",
     "химия",
     "разработка лекарств",
-    "научные базы данных"
+    "наука",
+    "базы данных",
+    "ии учёный"
    ]
   },
   {
    "name": "hesreallyhim/awesome-claude-code",
    "url": "https://github.com/hesreallyhim/awesome-claude-code",
-   "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top n",
+   "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top…",
    "stars": 59906,
    "language": "Python",
    "topics": [
@@ -24660,19 +24670,25 @@
    ],
    "tr": {
     "ru": {
-     "desc": "Тщательно отобранная коллекция лучших ресурсов для самого потрясающего из агентов — Claude Code, бесспорного чемпиона среди помощников программиста, от неудержимой команды Anthropic PBC (не аффилировано). Восхитительная витрина первоклассных skills, разносторонних агентов, блистательных status lines, топ"
+     "desc": "Тщательно отобранная коллекция лучших ресурсов для самого потрясающего из агентов — Claude Code, безусловного чемпиона среди помощников по программированию от неудержимой команды Anthropic PBC (без аффилиации). Изысканная витрина первоклассных skills, универсальных агентов, блестящих status lines, лучших…"
     }
    },
    "tags": [
+    "awesome-claude-code",
     "claude code",
-    "awesome list",
     "anthropic",
-    "resources",
+    "awesome list",
     "coding agent",
+    "skills",
+    "resources",
+    "curated list",
+    "список ресурсов",
+    "кодинг агент",
+    "антропик",
     "подборка",
-    "ресурсы",
-    "кодинг ассистент",
-    "агенты"
+    "навыки",
+    "агенты",
+    "ресурсы"
    ]
   },
   {
@@ -24768,7 +24784,7 @@
     "ai-productivity"
    ],
    "created": "2024-05-24T01:56:26Z",
-   "pushed": "2026-12-12T17:00:28Z",
+   "pushed": "2026-12-12T17:06:26Z",
    "cats": [
     "Agent plugins & skills",
     "Models & local inference"
@@ -25037,7 +25053,7 @@
   {
    "name": "Domush/antigravity-plugin-context-mode",
    "url": "https://github.com/Domush/antigravity-plugin-context-mode",
-   "desc": "Reduce context size by 90%+ *and* make your agent smarter. Antigravity Context Mode is a local-first plugin built specifically for the Google Antigravity App. It prevents terminal commands, build logs, and multi-megabyte files from flooding your conversation history, saving thousands of tokens per t",
+   "desc": "Reduce context size by 90%+ *and* make your agent smarter. Antigravity Context Mode is a local-first plugin built specifically for the Google Antigravity App. It prevents terminal commands, build logs, and multi-megabyte files from flooding your conversation history, saving thousands of tokens per…",
    "stars": 209,
    "language": "JavaScript",
    "topics": [
@@ -25058,19 +25074,24 @@
    ],
    "tr": {
     "ru": {
-     "desc": "Сократите контекст на 90%+ *и* сделайте агента умнее. Antigravity Context Mode — local-first плагин, созданный специально для Google Antigravity App. Он не даёт терминальным командам, логам сборки и многомегабайтным файлам засорять историю диалога, экономя тысячи токенов на"
+     "desc": "Сократите размер контекста на 90%+ *и* сделайте агента умнее. Antigravity Context Mode — local-first плагин, созданный специально для приложения Google Antigravity. Он не позволяет командам терминала, логам сборки и многомегабайтным файлам засорять историю диалога, экономя тысячи токенов на…"
     }
    },
    "tags": [
     "antigravity",
-    "google",
-    "context",
-    "tokens",
+    "google antigravity",
+    "context mode",
     "plugin",
-    "контекст",
-    "экономия токенов",
+    "token saving",
+    "context reduction",
+    "coding agent",
     "плагин",
-    "гугл"
+    "экономия токенов",
+    "сжатие контекста",
+    "контекст",
+    "агент",
+    "гугл",
+    "логи сборки"
    ]
   },
   {
@@ -25115,7 +25136,7 @@
   {
    "name": "novaspivack/eos",
    "url": "https://github.com/novaspivack/eos",
-   "desc": "EOS is the agentic nervous system — a breakthrough cross-platform, Git-native coordination layer for AI agents & swarms across chats, IDEs & repos. Zero collisions for Claude Code, Codex, Cursor, Antigravity, Gemini CLI, OpenClaw & MCP: persistent memory, worktree locks, Autopilot, Dashboard & Lean ",
+   "desc": "EOS is the agentic nervous system — a breakthrough cross-platform, Git-native coordination layer for AI agents & swarms across chats, IDEs & repos. Zero collisions for Claude Code, Codex, Cursor, Antigravity, Gemini CLI, OpenClaw & MCP: persistent memory, worktree locks, Autopilot, Dashboard & Lean…",
    "stars": 173,
    "language": "Python",
    "topics": [
@@ -25136,25 +25157,25 @@
    ],
    "tr": {
     "ru": {
-     "desc": "EOS — это агентная нервная система: революционный кроссплатформенный координационный слой на базе Git для ИИ-агентов и роёв в чатах, IDE и репозиториях. Ноль конфликтов для Claude Code, Codex, Cursor, Antigravity, Gemini CLI, OpenClaw и MCP: постоянная память, блокировки worktree, Autopilot, Dashboard и Lean"
+     "desc": "EOS — агентная нервная система: кроссплатформенный Git-native слой координации для AI-агентов и роев в чатах, IDE и репозиториях. Ноль конфликтов для Claude Code, Codex, Cursor, Antigravity, Gemini CLI, OpenClaw и MCP: постоянная память, worktree-блокировки, Autopilot, Dashboard и Lean…"
     }
    },
    "tags": [
     "eos",
-    "агенты",
-    "координация",
-    "claude code",
-    "cursor",
-    "gemini cli",
-    "mcp",
-    "память",
-    "роевые агенты",
-    "agent coordination",
+    "agentic",
+    "multi-agent",
     "swarm",
-    "git",
-    "memory",
-    "worktree",
-    "codex"
+    "git-native",
+    "claude code",
+    "mcp",
+    "agent memory",
+    "мультиагент",
+    "рой агентов",
+    "координация агентов",
+    "память агента",
+    "мцп",
+    "гит",
+    "агенты"
    ]
   },
   {
@@ -25364,7 +25385,7 @@
   {
    "name": "aws-samples/sample-reverse-spec-flow",
    "url": "https://github.com/aws-samples/sample-reverse-spec-flow",
-   "desc": "A workflow that uses an AI coding agent (Claude Code or Kiro) to turn existing source code into AI-friendly specifications. Every statement cites its evidence (path:line) and is checked by a separate verifier agent. Use the specs to reimagine the app through spec-driven development, or to maintain t",
+   "desc": "A workflow that uses an AI coding agent (Claude Code or Kiro) to turn existing source code into AI-friendly specifications. Every statement cites its evidence (path:line) and is checked by a separate verifier agent. Use the specs to reimagine the app through spec-driven development, or to maintain…",
    "stars": 90,
    "language": "Shell",
    "topics": [
@@ -25385,19 +25406,25 @@
    ],
    "tr": {
     "ru": {
-     "desc": "Workflow, в котором ИИ-агент программирования (Claude Code или Kiro) превращает существующий исходный код в спецификации, удобные для ИИ. Каждое утверждение ссылается на доказательство (path:line) и проверяется отдельным агентом-верификатором. Используйте спецификации, чтобы переосмыслить приложение через spec-driven development, или чтобы поддерживать"
+     "desc": "Рабочий процесс, в котором AI-агент для кодинга (Claude Code или Kiro) превращает существующий исходный код в спецификации, удобные для AI. Каждое утверждение подкреплено ссылкой на источник (path:line) и проверяется отдельным агентом-верификатором. Используйте спецификации, чтобы заново переосмыслить приложение через spec-driven разработку или поддерживать…"
     }
    },
    "tags": [
-    "aws",
     "reverse spec",
-    "spec-driven development",
+    "aws",
     "kiro",
     "claude code",
+    "spec-driven development",
+    "specification",
+    "code to spec",
+    "verifier agent",
     "спецификации",
-    "документация кода",
-    "реверс",
-    "амазон"
+    "aws samples",
+    "разработка по спецификации",
+    "исходный код",
+    "ии агент",
+    "реверс-инжиниринг",
+    "верификация"
    ]
   },
   {
@@ -25558,7 +25585,7 @@
   {
    "name": "0xTaoZ/brain-recall",
    "url": "https://github.com/0xTaoZ/brain-recall",
-   "desc": "Raw-RAG memory framework for coding agents. Your agents forget; brain-recall remembers for all of them: Claude Code, Codex, Gemini CLI, OpenCode, Cursor. Any past answer in <1 ms with ~2k tokens instead of 56k; 17 → 28 of 29 past-work questions. CLI + MCP server, local, zero LLM calls: a lightweight",
+   "desc": "Raw-RAG memory framework for coding agents. Your agents forget; brain-recall remembers for all of them: Claude Code, Codex, Gemini CLI, OpenCode, Cursor. Any past answer in <1 ms with ~2k tokens instead of 56k; 17 → 28 of 29 past-work questions. CLI + MCP server, local, zero LLM calls: a…",
    "stars": 39,
    "language": "Python",
    "topics": [
@@ -25579,23 +25606,25 @@
    ],
    "tr": {
     "ru": {
-     "desc": "Raw-RAG фреймворк памяти для coding-агентов. Ваши агенты забывают, а brain-recall помнит за всех: Claude Code, Codex, Gemini CLI, OpenCode, Cursor. Любой прошлый ответ менее чем за 1 мс и ~2k токенов вместо 56k; 17 → 28 из 29 вопросов о прошлой работе. CLI + MCP-сервер, локально, ноль вызовов LLM: легковесный"
+     "desc": "Raw-RAG фреймворк памяти для кодинг-агентов. Ваши агенты забывают, а brain-recall помнит — для всех: Claude Code, Codex, Gemini CLI, OpenCode, Cursor. Любой прошлый ответ за <1 мс и ~2k токенов вместо 56k; с 17 до 28 из 29 вопросов о прошлой работе. CLI + MCP-сервер, локально, ноль вызовов LLM: a…"
     }
    },
    "tags": [
     "brain-recall",
     "rag",
     "agent memory",
-    "mcp",
+    "mcp server",
     "claude code",
     "codex",
     "gemini cli",
     "cursor",
-    "память агентов",
+    "память агента",
+    "рага",
+    "мцп сервер",
     "кодинг агенты",
-    "mcp сервер",
-    "поиск",
-    "локальный"
+    "токены",
+    "локальный",
+    "поиск по памяти"
    ]
   },
   {
@@ -25855,7 +25884,7 @@
    "name": "github/spec-kit",
    "url": "https://github.com/github/spec-kit",
    "desc": "💫 Toolkit to help you get started with SDD or any other process!",
-   "stars": 155319,
+   "stars": 155321,
    "language": "Python",
    "topics": [
     "ai",
@@ -25946,7 +25975,7 @@
     "personal-assistant"
    ],
    "created": "2023-05-21T07:19:12Z",
-   "pushed": "2026-12-12T17:05:27Z",
+   "pushed": "2026-12-12T17:08:58Z",
    "cats": [
     "Metaframeworks"
    ],
@@ -26093,7 +26122,7 @@
    "name": "Mintplex-Labs/anything-llm",
    "url": "https://github.com/Mintplex-Labs/anything-llm",
    "desc": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
-   "stars": 69145,
+   "stars": 69147,
    "language": "JavaScript",
    "topics": [
     "agent-computer",
@@ -26219,7 +26248,7 @@
    "name": "VectifyAI/PageIndex",
    "url": "https://github.com/VectifyAI/PageIndex",
    "desc": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
-   "stars": 40980,
+   "stars": 40981,
    "language": "Python",
    "topics": [
     "agentic-ai",
@@ -26504,7 +26533,7 @@
   {
    "name": "deepset-ai/haystack",
    "url": "https://github.com/deepset-ai/haystack",
-   "desc": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and",
+   "desc": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search,…",
    "stars": 27213,
    "language": "Python",
    "topics": [
@@ -26525,7 +26554,7 @@
    ],
    "tr": {
     "ru": {
-     "desc": "Open-source фреймворк AI-оркестрации для создания LLM-приложений с продуманным контекстом, готовых к продакшену. Проектируйте модульные пайплайны и workflows агентов с явным контролем над retrieval, маршрутизацией, памятью и генерацией. Создан для масштабируемых агентов, RAG, мультимодальных приложений, семантического поиска и"
+     "desc": "Фреймворк оркестрации AI с открытым исходным кодом для создания контекстно-инженерных LLM-приложений production-уровня. Проектируйте модульные пайплайны и агентные воркфлоу с явным контролем над поиском, маршрутизацией, памятью и генерацией. Создан для масштабируемых агентов, RAG, мультимодальных приложений, семантического поиска,…"
     }
    },
    "tags": [
@@ -26534,10 +26563,16 @@
     "rag",
     "llm framework",
     "orchestration",
-    "раг",
-    "оркестрация",
+    "pipelines",
+    "semantic search",
+    "agents",
     "фреймворк",
-    "семантический поиск"
+    "оркестрация",
+    "семантический поиск",
+    "пайплайны",
+    "llm приложения",
+    "агенты",
+    "рага"
    ]
   },
   {
@@ -26594,7 +26629,7 @@
     "coding-agent"
    ],
    "created": "2020-10-24T07:27:48Z",
-   "pushed": "2026-12-12T17:04:49Z",
+   "pushed": "2026-12-12T17:07:43Z",
    "cats": [
     "Metaframeworks",
     "Workflows & automation"
@@ -27724,7 +27759,7 @@
    "name": "rtk-ai/rtk",
    "url": "https://github.com/rtk-ai/rtk",
    "desc": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-   "stars": 89655,
+   "stars": 89656,
    "language": "Rust",
    "topics": [
     "agentic-coding",
@@ -27955,7 +27990,7 @@
   {
    "name": "mw00/project-maya",
    "url": "https://github.com/mw00/project-maya",
-   "desc": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Ant",
+   "desc": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and…",
    "stars": 3887,
    "language": "C++",
    "topics": [
@@ -27976,22 +28011,26 @@
    ],
    "tr": {
     "ru": {
-     "desc": "Запускайте GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) и Inkling 2 Mini (26B) на собственных GPU — от 8 ГБ VRAM, NVIDIA, AMD и Intel Arc, один дашборд, OpenAI- и Ant"
+     "desc": "Запускайте GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) и Inkling 2 Mini (26B) на собственных GPU — от 8 ГБ VRAM, NVIDIA, AMD и Intel Arc, один дашборд, совместимость с OpenAI- и…"
     }
    },
    "tags": [
     "project maya",
-    "glm-5.3",
-    "deepseek-v4.1",
-    "inkling 2",
-    "minimax-m3.1",
-    "qwen4",
     "local llm",
+    "glm-5.3",
+    "deepseek",
+    "qwen4",
+    "minimax",
+    "vram",
+    "self-hosted",
+    "локальные модели",
+    "запуск llm",
+    "видеокарта",
     "gpu",
-    "запуск моделей",
-    "локально",
-    "dashboard",
-    "openai-compatible"
+    "openai api",
+    "дашборд",
+    "свой сервер",
+    "нейросети"
    ]
   },
   {
@@ -28115,7 +28154,7 @@
   {
    "name": "jgravelle/jcodemunch-mcp",
    "url": "https://github.com/jgravelle/jcodemunch-mcp",
-   "desc": "Symbol-level code retrieval for AI agents: fetch the function you need, not the whole file. Runs locally. 96.2% fewer tokens per lookup on average than grep-and-read on our 15-lookup benchmark. Works with Claude Code, Cursor, Codex and any MCP client. Free for non-commercial use; commercial use need",
+   "desc": "Symbol-level code retrieval for AI agents: fetch the function you need, not the whole file. Runs locally. 96.2% fewer tokens per lookup on average than grep-and-read on our 15-lookup benchmark. Works with Claude Code, Cursor, Codex and any MCP client. Free for non-commercial use; commercial use…",
    "stars": 2900,
    "language": "Python",
    "topics": [
@@ -28136,19 +28175,25 @@
    ],
    "tr": {
     "ru": {
-     "desc": "Поиск кода на уровне символов для ИИ-агентов: получайте нужную функцию, а не весь файл. Работает локально. В среднем на 96,2% меньше токенов на запрос, чем grep с чтением файлов, в нашем бенчмарке из 15 запросов. Работает с Claude Code, Cursor, Codex и любым MCP-клиентом. Бесплатно для некоммерческого использования; для коммерческого нужн"
+     "desc": "Извлечение кода на уровне символов для AI-агентов: получайте нужную функцию, а не весь файл. Работает локально. В среднем на 96,2% меньше токенов на запрос, чем при grep-and-read, на нашем бенчмарке из 15 запросов. Работает с Claude Code, Cursor, Codex и любым MCP-клиентом. Бесплатно для некоммерческого использования; коммерческое использование…"
     }
    },
    "tags": [
     "jcodemunch",
     "mcp",
     "code retrieval",
+    "symbol search",
+    "token saving",
     "claude code",
-    "token savings",
-    "поиск кода",
+    "cursor",
+    "codex",
+    "поиск по коду",
     "экономия токенов",
-    "ии агенты",
-    "мсп сервер"
+    "мцп",
+    "символы",
+    "ии агент",
+    "индексация кода",
+    "бенчмарк"
    ]
   },
   {
@@ -28359,7 +28404,7 @@
   {
    "name": "redhat-et/ripwire",
    "url": "https://github.com/redhat-et/ripwire",
-   "desc": "The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then keep large codebases off the complexity wall: blast radius, tests to run, quality deltas as you write. Every guess labelled, every loss publishe",
+   "desc": "The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then keep large codebases off the complexity wall: blast radius, tests to run, quality deltas as you write. Every guess labelled, every loss…",
    "stars": 2607,
    "language": "C++",
    "topics": [
@@ -28371,7 +28416,7 @@
     "code-review"
    ],
    "created": "2026-07-29T15:58:33Z",
-   "pushed": "2026-12-12T14:40:05Z",
+   "pushed": "2026-12-12T17:07:36Z",
    "cats": [
     "Token & inference optimization"
    ],
@@ -28380,19 +28425,25 @@
    ],
    "tr": {
     "ru": {
-     "desc": "ripgrep для контекста ИИ: CLI на C++23 без зависимостей + MCP-сервер для coding-агентов. Снижает затраты агентов на токены, находя код без чтения репозитория, и не даёт большим кодовым базам упереться в стену сложности: радиус поражения изменений, какие тесты запускать, дельты качества по мере написания кода. Каждая догадка помечена, каждая потеря опубликова"
+     "desc": "ripgrep для AI-контекста: CLI на C++23 без зависимостей + MCP-сервер для кодинг-агентов. Сокращайте расходы токенов агента, находя код без чтения всего репозитория, и не давайте большим кодовым базам упереться в стену сложности: зона влияния изменений, нужные тесты, изменения качества по ходу написания кода. Каждое предположение помечено, каждая потеря…"
     }
    },
    "tags": [
     "ripwire",
-    "red hat",
-    "mcp",
-    "code search",
+    "redhat",
+    "ripgrep",
+    "mcp server",
+    "c++",
     "coding agents",
-    "поиск кода",
-    "экономия токенов",
-    "ии агенты",
-    "cli"
+    "token costs",
+    "code search",
+    "поиск по коду",
+    "cli",
+    "мцп сервер",
+    "токены",
+    "кодинг агенты",
+    "ред хат",
+    "анализ кода"
    ]
   },
   {
@@ -28600,7 +28651,7 @@
    "name": "HKUDS/Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
    "desc": "Game-Anything: Play Games. Learn Anything",
-   "stars": 6439,
+   "stars": 6440,
    "language": "JavaScript",
    "topics": [
     "agentic-ai",
@@ -28642,7 +28693,7 @@
    "name": "warpdotdev/open-factory-spec",
    "url": "https://github.com/warpdotdev/open-factory-spec",
    "desc": "Open Factory Spec is an open, declarative specification for building software factories.",
-   "stars": 981,
+   "stars": 982,
    "language": null,
    "topics": [
     "agentic-ai",
@@ -29171,7 +29222,7 @@
    "name": "Ebony-Vinyl/dsh-our-free-model",
    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
    "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-   "stars": 97608,
+   "stars": 97609,
    "language": "JavaScript",
    "topics": [
     "ai-agents",
@@ -29339,7 +29390,7 @@
    "name": "ruvnet/ruflo",
    "url": "https://github.com/ruvnet/ruflo",
    "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-   "stars": 84156,
+   "stars": 84157,
    "language": "TypeScript",
    "topics": [
     "agent-memory",
@@ -29663,7 +29714,7 @@
   {
    "name": "zou172866/Antigravity-agy-cmd",
    "url": "https://github.com/zou172866/Antigravity-agy-cmd",
-   "desc": "Google Antigravity Desktop/IDE plugin: task-based command and multi-agent routing, auto Boost for approved plans and hard debugging, read-only stuck recovery, anti-bypass plan guard, Stop-hook auto-retry, and right-hand panel | Google Antigravity 桌面端/IDE 插件：按任务自动路由内置指令与多智能体，对已批准计划与疑难排查自动派工 Boost 、卡壳",
+   "desc": "Google Antigravity Desktop/IDE plugin: task-based command and multi-agent routing, auto Boost for approved plans and hard debugging, read-only stuck recovery, anti-bypass plan guard, Stop-hook auto-retry, and right-hand panel | Google Antigravity 桌面端/IDE 插件：按任务自动路由内置指令与多智能体，对已批准计划与疑难排查自动派工 Boost…",
    "stars": 95,
    "language": "JavaScript",
    "topics": [
@@ -29684,19 +29735,29 @@
    ],
    "tr": {
     "ru": {
-     "desc": "Плагин для Google Antigravity Desktop/IDE: маршрутизация команд и мультиагентов по задачам, автоматический Boost для одобренных планов и сложной отладки, восстановление из зависаний в режиме только чтения, защита плана от обхода, авто-повтор через Stop-hook и правая панель"
+     "desc": "Плагин для Google Antigravity Desktop/IDE: маршрутизация команд и мультиагентов по задачам, автоматический Boost для утверждённых планов и сложной отладки, восстановление при зависании в режиме только чтения, защита плана от обхода, автоповтор через Stop-hook и правая панель | Плагин для десктопа/IDE Google Antigravity: автоматическая маршрутизация встроенных команд и мультиагентов по задачам, автоматическое назначение Boost для утверждённых планов и сложной диагностики…",
+     "desc_note": ""
+    },
+    "en": {
+     "desc": "Google Antigravity Desktop/IDE plugin: task-based command and multi-agent routing, auto Boost for approved plans and hard debugging, read-only stuck recovery, anti-bypass plan guard, Stop-hook auto-retry, and right-hand panel | Google Antigravity desktop/IDE plugin: automatically routes built-in commands and multi-agents by task, and auto-dispatches Boost for approved plans and difficult troubleshooting…"
     }
    },
    "tags": [
+    "antigravity",
+    "agy-cmd",
     "google antigravity",
     "plugin",
-    "ide",
-    "multi-agent",
-    "routing",
+    "multi-agent routing",
+    "ide plugin",
+    "auto retry",
+    "debugging",
     "плагин",
-    "антигравити",
-    "ии агенты",
-    "ide"
+    "мультиагент",
+    "маршрутизация",
+    "отладка",
+    "ide",
+    "гугл",
+    "агенты"
    ]
   },
   {
@@ -29786,7 +29847,7 @@
   {
    "name": "Hazrat-Ali9/AI-Integration-Workflow-Automation",
    "url": "https://github.com/Hazrat-Ali9/AI-Integration-Workflow-Automation",
-   "desc": "🚀 AI ✈ Integration 🛩 Workflow 🛬 Automation 🪂 can 🚁 be 🚟 integrated 🚠 applications ☔ APIs 🛸 business 🛰 platforms 🛼 digital 🚤 services 🛢 to 🚛 create 🚧 intelligent ⛵ automated 🚝 interconnected 🏬 systems 🏯 organizations 🏨 multiple 🏟 tools 🏜 platforms 🕌 to ⛺ manage 🛥 their 🏐 operat",
+   "desc": "🚀 AI ✈ Integration 🛩 Workflow 🛬 Automation 🪂 can 🚁 be 🚟 integrated 🚠 applications ☔ APIs 🛸 business 🛰 platforms 🛼 digital 🚤 services 🛢 to 🚛 create 🚧 intelligent ⛵ automated 🚝 interconnected 🏬 systems 🏯 organizations 🏨 multiple 🏟 tools 🏜 platforms 🕌 to ⛺ manage 🛥 their 🏐…",
    "stars": 56,
    "language": null,
    "topics": [
@@ -29806,22 +29867,25 @@
    ],
    "tr": {
     "ru": {
-     "desc": "🚀 AI ✈ Integration 🛩 Workflow 🛬 Automation 🪂 can 🚁 be 🚟 integrated 🚠 applications ☔ APIs 🛸 business 🛰 platforms 🛼 digital 🚤 services 🛢 to 🚛 create 🚧 intelligent ⛵ automated 🚝 interconnected 🏬 systems 🏯 organizations 🏨 multiple 🏟 tools 🏜 platforms 🕌 to ⛺ manage 🛥 their 🏐 operat"
+     "desc": "🚀 AI ✈ Интеграция 🛩 Воркфлоу 🛬 Автоматизация 🪂 может 🚁 быть 🚟 интегрирована 🚠 приложения ☔ API 🛸 бизнес 🛰 платформы 🛼 цифровые 🚤 сервисы 🛢 чтобы 🚛 создавать 🚧 интеллектуальные ⛵ автоматизированные 🚝 взаимосвязанные 🏬 системы 🏯 организации 🏨 несколько 🏟 инструментов 🏜 платформ 🕌 чтобы ⛺ управлять 🛥 своими 🏐…"
     }
    },
    "tags": [
-    "ии-интеграция",
-    "автоматизация",
-    "workflow",
-    "api",
-    "бизнес-платформы",
-    "интеграции",
-    "системы",
     "ai integration",
     "workflow automation",
     "apis",
-    "business platforms",
-    "intelligent systems"
+    "business automation",
+    "integration",
+    "ai tools",
+    "automation platform",
+    "интеграция ии",
+    "автоматизация",
+    "рабочие процессы",
+    "api",
+    "бизнес",
+    "платформы",
+    "ии инструменты",
+    "сервисы"
    ]
   },
   {
@@ -30167,7 +30231,7 @@
     "self-hosted"
    ],
    "created": "2026-11-21T17:29:40Z",
-   "pushed": "2026-12-12T17:05:32Z",
+   "pushed": "2026-12-12T17:08:12Z",
    "cats": [
     "Workflows & automation"
    ],
@@ -30196,7 +30260,7 @@
   {
    "name": "The-Anthropocene/ade",
    "url": "https://github.com/The-Anthropocene/ade",
-   "desc": "Atlas ADE, the meta-harness for your agentic workflows: a scripted loop, work ordering, a repo generated graph, git, hooks, opposite engine review, usage observability, persistent memory and easily customisable. View via terminal or via Orca/Herdr. Works with: Claude Code, Codex, OpenCode, Pi, Grok ",
+   "desc": "Atlas ADE, the meta-harness for your agentic workflows: a scripted loop, work ordering, a repo generated graph, git, hooks, opposite engine review, usage observability, persistent memory and easily customisable. View via terminal or via Orca/Herdr. Works with: Claude Code, Codex, OpenCode, Pi, Grok…",
    "stars": 23,
    "language": "Python",
    "topics": [
@@ -30217,22 +30281,25 @@
    ],
    "tr": {
     "ru": {
-     "desc": "Atlas ADE — мета-обвязка (meta-harness) для ваших агентных рабочих процессов: скриптовый цикл, упорядочивание задач, граф репозитория, git, хуки, ревью другим движком, наблюдаемость использования, постоянная память и простая настройка. Работа через терминал или Orca/Herdr. Совместим с Claude Code, Codex, OpenCode, Pi, Grok"
+     "desc": "Atlas ADE — мета-обвязка для ваших агентных воркфлоу: скриптовый цикл, упорядочивание задач, граф репозитория, git, хуки, ревью противоположным движком, наблюдаемость использования, постоянная память и лёгкая кастомизация. Просмотр через терминал или Orca/Herdr. Работает с: Claude Code, Codex, OpenCode, Pi, Grok…"
     }
    },
    "tags": [
     "atlas ade",
     "meta-harness",
-    "агентные процессы",
+    "agentic workflows",
     "claude code",
     "codex",
     "opencode",
-    "память",
-    "agent workflow",
-    "orchestration",
+    "persistent memory",
     "code review",
-    "hooks",
-    "observability"
+    "агентные воркфлоу",
+    "мета-обвязка",
+    "память",
+    "ревью кода",
+    "агенты",
+    "терминал",
+    "наблюдаемость"
    ]
   },
   {
@@ -30835,7 +30902,7 @@
   {
    "name": "HBAI-Ltd/Toonflow-app",
    "url": "https://github.com/HBAI-Ltd/Toonflow-app",
-   "desc": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-base",
+   "desc": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a…",
    "stars": 24283,
    "language": "TypeScript",
    "topics": [
@@ -30856,33 +30923,37 @@
     "top"
    ],
    "tr": {
-    "en": {
-     "desc": "Toonflow, a tool for making short dramas and motion comics: an open-source AI video creation platform integrating script writing, smart storyboarding, character and scene asset management, image generation and video generation. Combines an infinite canvas, AI agents and visual workflows, with local deployment, model of your choice, cross-platform clients, MCP and plugin extensions. Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-base"
-    },
     "ru": {
-     "desc": "Toonflow — инструмент для создания коротких драм и моушн-комиксов: открытая платформа для создания видео с ИИ, объединяющая написание сценария, умную раскадровку, управление ассетами персонажей и сцен, генерацию изображений и видео. Сочетает бесконечный холст, ИИ-агентов и визуальные рабочие процессы; поддерживает локальное развёртывание, выбор модели, кроссплатформенные клиенты, MCP и плагины. Инструмент с открытым исходным кодом для создания коротких ИИ-драм и моушн-комиксов с бесконечным холстом, ИИ-агентами, раскадровкой, генерацией изображений и видео. Self-hosted и расширяемый, с canvas-base"
+     "desc": "Toonflow — инструмент для создания коротких драм и анимированных комиксов: AI-платформа для видеотворчества с открытым исходным кодом, объединяющая написание сценариев, умную раскадровку, управление ассетами персонажей и сцен, генерацию изображений и видео. Сочетает бесконечный холст, AI-агентов и визуальные воркфлоу, поддерживает локальное развёртывание, выбор моделей, кроссплатформенные клиенты, MCP и плагины. Инструмент с открытым исходным кодом для создания AI-коротких драм и motion comic с бесконечным холстом, AI-агентами, раскадровкой, генерацией изображений и видео. Self-hosted и расширяемый, с…"
+    },
+    "en": {
+     "desc": "Toonflow, a short drama and motion comic creation tool: an open-source AI video creation platform integrating scriptwriting, smart storyboarding, character and scene asset management, image generation and video generation. Combines an infinite canvas, AI agents and visual workflows, supporting local deployment, your choice of models, cross-platform clients, MCP and plugin extensions. Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a…"
     }
    },
    "tags": [
     "toonflow",
-    "короткие драмы",
-    "комиксы",
-    "генерация видео",
-    "раскадровка",
-    "mcp",
-    "ии-видео",
+    "ai video",
     "short drama",
     "motion comic",
     "storyboard",
     "video generation",
-    "infinite canvas"
+    "infinite canvas",
+    "open source",
+    "ии видео",
+    "короткая драма",
+    "сториборд",
+    "генерация видео",
+    "комикс",
+    "сценарий",
+    "холст",
+    "генерация изображений"
    ]
   },
   {
    "name": "langbot-app/LangBot",
    "url": "https://github.com/langbot-app/LangBot",
-   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, K",
-   "stars": 23725,
+   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow,…",
+   "stars": 23726,
    "language": "Python",
    "topics": [
     "agent",
@@ -30903,28 +30974,29 @@
    ],
    "tr": {
     "ru": {
-     "desc": "ИИ-агенты, работающие в ваших чатах — 让 AI 在对话里干活 / Workflow, Agent, оркестрация баз знаний, система плагинов / Боты для Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix, например с интеграцией ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, K"
+     "desc": "AI-агенты, которые работают в ваших чатах — пусть AI делает дело в диалогах / Workflow, Agent, оркестрация баз знаний, система плагинов / Боты для Discord / Slack / LINE / Telegram / WeChat (корпоративный WeChat, умный бот WeCom, официальные аккаунты) / Feishu / DingTalk / QQ / WhatsApp / Matrix, например с интеграцией ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow,…"
     },
     "en": {
-     "desc": "AI agents that work in your chats - Let AI do the work in your conversations / Workflow, Agent, knowledge base orchestration, plugin system / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, K"
+     "desc": "AI agents that work in your chats - let AI get things done in conversations / Workflow, Agent, knowledge base orchestration, plugin system / Bots for Discord / Slack / LINE / Telegram / WeChat (WeCom, WeCom smart bot, official accounts) / Feishu / DingTalk / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow,…"
     }
    },
    "tags": [
     "langbot",
-    "чат-боты",
-    "боты",
-    "telegram",
-    "discord",
-    "wechat",
-    "dify",
-    "n8n",
-    "ollama",
     "chatbot",
     "bots",
-    "agents",
-    "knowledge base",
-    "plugins",
-    "workflow"
+    "discord",
+    "telegram",
+    "wechat",
+    "slack",
+    "rag",
+    "чат-бот",
+    "боты",
+    "телеграм",
+    "агенты",
+    "база знаний",
+    "плагины",
+    "мессенджеры",
+    "интеграции"
    ]
   },
   {
@@ -31082,7 +31154,7 @@
    "name": "51bodila/all-uncensored-ai",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-   "stars": 5587,
+   "stars": 5588,
    "language": "Python",
    "topics": [
     "abliterated",
@@ -31285,7 +31357,7 @@
    "name": "ACE-Music/ACE-Music-V1-Flash",
    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
    "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-   "stars": 1064,
+   "stars": 1065,
    "language": "Python",
    "topics": [
     "llama-cpp",
@@ -31628,7 +31700,7 @@
    "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
    "desc": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
    "stars": 223,
-   "language": null,
+   "language": "HTML",
    "topics": [
     "ai",
     "artificial-intelligence",
@@ -31638,7 +31710,7 @@
     "ggml"
    ],
    "created": "2026-12-11T19:20:08Z",
-   "pushed": "2026-12-12T17:05:22Z",
+   "pushed": "2026-12-12T17:08:18Z",
    "cats": [
     "Models & local inference"
    ],
@@ -31883,7 +31955,7 @@
    "name": "ollama/ollama",
    "url": "https://github.com/ollama/ollama",
    "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "stars": 189961,
+   "stars": 189962,
    "language": "Go",
    "topics": [
     "deepseek",
@@ -31923,7 +31995,7 @@
    "name": "unslothai/unsloth",
    "url": "https://github.com/unslothai/unsloth",
    "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-   "stars": 83597,
+   "stars": 83598,
    "language": "Python",
    "topics": [
     "agent",
@@ -31934,7 +32006,7 @@
     "gemma"
    ],
    "created": "2023-11-29T16:50:09Z",
-   "pushed": "2026-12-12T17:00:54Z",
+   "pushed": "2026-12-12T17:09:28Z",
    "cats": [
     "Models & local inference",
     "Media generation"
@@ -32007,7 +32079,7 @@
   {
    "name": "LibreChat-AI/LibreChat",
    "url": "https://github.com/LibreChat-AI/LibreChat",
-   "desc": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secur",
+   "desc": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and…",
    "stars": 48130,
    "language": "TypeScript",
    "topics": [
@@ -32028,20 +32100,26 @@
    ],
    "tr": {
     "ru": {
-     "desc": "Открытая self-hosted ИИ-платформа. Единый доступ к OpenAI, Claude, Gemini, DeepSeek, локальным моделям и другим. Возможности: Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, веб-поиск, память, проекты, запланированные чаты, Agent Channels, мультимодальный чат, генерация голоса и изображений, а также безопасн"
+     "desc": "Open-source, self-hosted AI-платформа. Единый доступ к OpenAI, Claude, Gemini, DeepSeek, локальным моделям и не только. Возможности: Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, мультимодальный чат, голос и генерация изображений, и…"
     }
    },
    "tags": [
     "librechat",
     "chatgpt alternative",
     "self-hosted",
-    "chat ui",
+    "open source",
     "mcp",
-    "чат",
-    "аналог chatgpt",
-    "свой сервер",
-    "интерфейс",
-    "агенты"
+    "agents",
+    "code interpreter",
+    "multimodal",
+    "чат платформа",
+    "самохостинг",
+    "агенты",
+    "интерпретатор кода",
+    "веб-поиск",
+    "мультимодальный",
+    "открытый код",
+    "чатгпт альтернатива"
    ]
   },
   {
@@ -32415,7 +32493,7 @@
    "name": "QwenAudio/CosyVoice",
    "url": "https://github.com/QwenAudio/CosyVoice",
    "desc": "Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability.",
-   "stars": 24725,
+   "stars": 24726,
    "language": "Python",
    "topics": [
     "audio-generation",
@@ -33644,7 +33722,7 @@
    "name": "Comfy-Org/ComfyUI",
    "url": "https://github.com/Comfy-Org/ComfyUI",
    "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-   "stars": 151021,
+   "stars": 151022,
    "language": "Python",
    "topics": [
     "ai",
@@ -33684,7 +33762,7 @@
    "name": "debpalash/VoiceStudio",
    "url": "https://github.com/debpalash/VoiceStudio",
    "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-   "stars": 126369,
+   "stars": 126371,
    "language": "Python",
    "topics": [
     "ai",
@@ -33726,7 +33804,7 @@
    "name": "OpenMontageInc/OpenMontage",
    "url": "https://github.com/OpenMontageInc/OpenMontage",
    "desc": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
-   "stars": 87171,
+   "stars": 87173,
    "language": "Python",
    "topics": [
     "agent",
@@ -33888,7 +33966,7 @@
    "name": "hypit-ai/hypit",
    "url": "https://github.com/hypit-ai/hypit",
    "desc": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
-   "stars": 33126,
+   "stars": 33127,
    "language": "TypeScript",
    "topics": [
     "agentic-ai",
@@ -33927,7 +34005,7 @@
   {
    "name": "invoke-ai/InvokeAI",
    "url": "https://github.com/invoke-ai/InvokeAI",
-   "desc": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation ",
+   "desc": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation…",
    "stars": 29330,
    "language": "TypeScript",
    "topics": [
@@ -33948,20 +34026,25 @@
    ],
    "tr": {
     "ru": {
-     "desc": "Invoke — ведущий креативный движок, использующий модели генерации изображений и видео, чтобы профессионалы, художники и энтузиасты могли создавать визуальный контент с помощью новейших ИИ-технологий. Решение предлагает лучший в отрасли интерфейс приложения и служит основой "
+     "desc": "Invoke — ведущий творческий движок, использующий модели генерации изображений и видео, чтобы помочь профессионалам, художникам и энтузиастам создавать визуальный контент с помощью новейших AI-технологий. Решение предлагает лучший в отрасли интерфейс приложения и служит основой…"
     }
    },
    "tags": [
     "invokeai",
     "image generation",
-    "stable diffusion",
-    "creative",
     "video generation",
+    "stable diffusion",
+    "creative engine",
+    "diffusion",
+    "ai art",
+    "generative",
     "генерация изображений",
-    "креатив",
-    "стейбл диффьюжн",
-    "нейросеть",
-    "художники"
+    "генерация видео",
+    "нейроарт",
+    "стабильная диффузия",
+    "творчество",
+    "художники",
+    "генеративный ии"
    ]
   },
   {
@@ -33979,7 +34062,7 @@
     "claude-skills"
    ],
    "created": "2026-07-19T11:44:41Z",
-   "pushed": "2026-12-12T16:56:24Z",
+   "pushed": "2026-12-12T17:06:19Z",
    "cats": [
     "Media generation"
    ],
@@ -34047,7 +34130,7 @@
   {
    "name": "nexu-io/openmotion",
    "url": "https://github.com/nexu-io/openmotion",
-   "desc": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude",
+   "desc": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including…",
    "stars": 19718,
    "language": "TypeScript",
    "topics": [
@@ -34068,27 +34151,32 @@
    ],
    "tr": {
     "ru": {
-     "desc": "Открытая альтернатива Claude Motion и CapCut. Превратите референсное видео в редактируемую моушн-графику с вашим брендбуком. Экспорт MP4 для YouTube, YouTube Shorts, Instagram Reels и TikTok. Полнофункциональная агентная видеостудия с 300+ руководствами Motion.md и поддержкой 22 агентов, включая Claude"
+     "desc": "Open-source альтернатива Claude Motion и CapCut. Превращайте референсное видео в редактируемую моушн-графику с вашим брендкитом. Экспортируйте MP4 для YouTube, YouTube Shorts, Instagram Reels и TikTok. Полноценная агентная видеостудия с 300+ руководствами Motion.md и поддержкой 22 агентов, включая…"
     }
    },
    "tags": [
     "openmotion",
     "motion graphics",
-    "capcut alternative",
     "video editor",
-    "ai video",
+    "capcut alternative",
+    "agentic video",
+    "reference video",
+    "tiktok",
+    "reels",
     "моушн-графика",
-    "аналог capcut",
     "видеоредактор",
-    "анимация",
-    "видео"
+    "альтернатива capcut",
+    "видеостудия",
+    "агенты",
+    "шортс",
+    "монтаж видео"
    ]
   },
   {
    "name": "JuneYaooo/rea-video",
    "url": "https://github.com/JuneYaooo/rea-video",
    "desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-   "stars": 18413,
+   "stars": 18414,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -34170,7 +34258,7 @@
   {
    "name": "k2-fsa/sherpa-onnx",
    "url": "https://github.com/k2-fsa/sherpa-onnx",
-   "desc": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket ser",
+   "desc": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket…",
    "stars": 16591,
    "language": "C++",
    "topics": [
@@ -34191,20 +34279,26 @@
    ],
    "tr": {
     "ru": {
-     "desc": "Распознавание речи, синтез речи, диаризация дикторов, улучшение речи, разделение источников и VAD на базе next-gen Kaldi с onnxruntime без подключения к Интернету. Поддержка встраиваемых систем, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, серверов x86_64, websocket-сер"
+     "desc": "Распознавание речи, синтез речи, диаризация дикторов, улучшение речи, разделение источников и VAD на базе next-gen Kaldi с onnxruntime без подключения к интернету. Поддержка встраиваемых систем, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, серверов x86_64, websocket…"
     }
    },
    "tags": [
     "sherpa-onnx",
-    "speech recognition",
+    "speech to text",
+    "text to speech",
     "tts",
-    "offline",
-    "kaldi",
+    "stt",
+    "asr",
+    "diarization",
+    "vad",
     "распознавание речи",
     "синтез речи",
-    "офлайн",
+    "озвучка",
     "голос",
-    "встраиваемые"
+    "диаризация",
+    "офлайн",
+    "kaldi",
+    "onnx"
    ]
   },
   {
@@ -34451,5 +34545,10 @@
    ]
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "Import AI",
+   "error": "HTTP 403"
+  }
+ ]
 }
