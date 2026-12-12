@@ -34,6 +34,9 @@
   .t { font-weight: 600; font-size: 15.5px; text-decoration: none }
   .t:hover { text-decoration: underline }
   .card p { margin: 4px 0 0; color: var(--muted); font-size: 14px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden }
+  .card p.cut { cursor: pointer }
+  .card p.open { display: block }
+  button.more { background: none; border-radius: 0; padding: 0; margin-top: 3px; font-size: 12.5px; color: var(--accent) }
   .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin-top: 7px; font-size: 12.5px; color: var(--muted) }
   .meta a { color: var(--muted) }
   .tag { background: var(--chip); border-radius: 6px; padding: 1px 7px; font-size: 12px }
@@ -80,7 +83,7 @@ const UI = {
     days: { 1: '24 hours', 3: '3 days', 7: 'Week' },
     views: { new: 'New in the last 30 days', top: 'Popular, pushed this week' },
     repoCats: {}, // config.json names are already in English
-    today: 'Today', yesterday: 'Yesterday', nothing: 'Nothing found', comments: 'comments',
+    today: 'Today', yesterday: 'Yesterday', nothing: 'Nothing found', comments: 'comments', more: 'Show more', less: 'Show less',
     noDigest: 'The digest will appear after the next collection run.',
     digest: when => `Top stories of the last 24 hours · ${when}`,
     found: n => `Found: ${n}`,
@@ -101,7 +104,7 @@ const UI = {
     views: { new: 'Новые за 30 дней', top: 'Популярные, обновлялись за неделю' },
     // config.json repoCategories names; a category missing here shows its English name
     repoCats: { 'AI coding': 'AI для разработки', 'Agent plugins & skills': 'Плагины и навыки агентов', Metaframeworks: 'Метафреймворки', 'Token & inference optimization': 'Оптимизация токенов и инференса', 'Agents & LLM frameworks': 'Агенты и LLM-фреймворки', 'Workflows & automation': 'Воркфлоу и автоматизация', 'Models & local inference': 'Модели и локальный запуск', 'Media generation': 'Генерация медиа' },
-    today: 'Сегодня', yesterday: 'Вчера', nothing: 'Ничего не найдено', comments: 'обсуждение',
+    today: 'Сегодня', yesterday: 'Вчера', nothing: 'Ничего не найдено', comments: 'обсуждение', more: 'Показать полностью', less: 'Свернуть',
     noDigest: 'Сводка появится после следующего сбора.',
     digest: when => `Главное за сутки · ${when}`,
     found: n => `Найдено: ${n}`,
@@ -123,7 +126,24 @@ let T = UI[S.lang]
 const set = patch => { Object.assign(S, patch); render() }
 const tr = (it, field) => it.tr?.[S.lang]?.[field] || it[field]
 const nothing = () => h('p', { class: 'muted' }, T.nothing)
-const searchBox = (placeholder, draw) => h('input', { type: 'search', placeholder, value: S.q, oninput: e => { S.q = e.target.value; draw() } })
+const searchBox = (placeholder, draw) => h('input', { type: 'search', placeholder, value: S.q, oninput: e => { S.q = e.target.value; draw(); markCut($('main')) } })
+
+// Descriptions are clamped to 3 lines. A clamped one gets a button (and the text itself) that shows it whole.
+function markCut(root) {
+  // measure every paragraph first, then change the DOM: one layout instead of one per card
+  const cut = [...root.querySelectorAll('.card p:not(.cut)')].filter(p => p.scrollHeight > p.clientHeight + 1)
+  for (const p of cut) {
+    const toggle = () => {
+      const open = p.classList.toggle('open')
+      btn.textContent = open ? T.less : T.more
+      btn.setAttribute('aria-expanded', open)
+    }
+    const btn = h('button', { class: 'more', 'aria-expanded': 'false', onclick: toggle }, T.more)
+    p.classList.add('cut')
+    p.addEventListener('click', toggle)
+    p.after(btn)
+  }
+}
 
 const rtf = {}
 function ago(d) {
@@ -225,6 +245,7 @@ function render() {
   $('#lang').replaceChildren(seg(Object.fromEntries(Object.keys(UI).map(l => [l, l.toUpperCase()])), S.lang, lang => { localStorage.setItem('lang', lang); set({ lang }) }))
   $('#tabs').replaceChildren(...TABS.map(tab => h('button', { 'aria-pressed': String(tab === S.tab), onclick: () => { location.hash = tab } }, T.tabs[tab])))
   $('main').replaceChildren(...[{ digest: digestView, news: newsView, repos: reposView }[S.tab]()].flat(Infinity))
+  markCut($('main'))
   $('footer').replaceChildren(...[
     h('p', {}, T.sources(data.sources)),
     data.errors.length ? h('p', {}, T.failed(data.errors.map(e => `${e.source} (${e.error})`).join('; '))) : null,

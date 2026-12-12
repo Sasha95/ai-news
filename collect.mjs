@@ -34,6 +34,8 @@ const decode = s =>
     return cp > 0 && cp <= 0x10ffff ? String.fromCodePoint(cp) : m
   })
 const strip = s => s.replace(/<[^>]*>/g, ' ')
+// Cut at a word boundary and mark the cut, so an expanded card on the site does not end mid-word.
+const clip = (s, n) => (s.length > n ? `${s.slice(0, n).replace(/\s+\S*$/, '')}…` : s)
 // Plain text from XML/HTML: unwrap CDATA, drop tags, decode entities, then once more for escaped HTML.
 const text = s =>
   decode(strip(decode(strip(String(s ?? '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')))))
@@ -148,7 +150,7 @@ async function collectNews() {
     const t = Date.parse(String(it.date).trim())
     const date = Math.min(Number.isNaN(t) ? now : t, now)
     if (!it.url || !title || now - date > WINDOW || state.seen[it.url] || fresh.has(it.url)) continue
-    fresh.set(it.url, { id: hash(it.url), url: it.url, title: title.slice(0, 300), summary: text(it.summary).slice(0, 400), source: it.source, group: it.group, date: iso(date), score: it.score, discuss: it.discuss })
+    fresh.set(it.url, { id: hash(it.url), url: it.url, title: title.slice(0, 300), summary: clip(text(it.summary), 400), source: it.source, group: it.group, date: iso(date), score: it.score, discuss: it.discuss })
   }
   return [...fresh.values()].sort((a, b) => b.date.localeCompare(a.date))
 }
@@ -166,7 +168,7 @@ async function fetchRepos() {
       const q = encodeURIComponent(`${topics} in:topics ${filter}`)
       const { items } = await (await get(`https://api.github.com/search/repositories?q=${q}&sort=stars&per_page=25`, headers)).json()
       for (const r of items) {
-        const repo = repos.get(r.full_name) ?? { name: r.full_name, url: r.html_url, desc: (r.description ?? '').slice(0, 300), stars: r.stargazers_count, language: r.language, topics: (r.topics ?? []).slice(0, 6), created: r.created_at, pushed: r.pushed_at, cats: [], views: [] }
+        const repo = repos.get(r.full_name) ?? { name: r.full_name, url: r.html_url, desc: clip(r.description ?? '', 300), stars: r.stargazers_count, language: r.language, topics: (r.topics ?? []).slice(0, 6), created: r.created_at, pushed: r.pushed_at, cats: [], views: [] }
         if (!repo.cats.includes(cat)) repo.cats.push(cat)
         if (!repo.views.includes(view)) repo.views.push(view)
         repos.set(r.full_name, repo)
@@ -290,6 +292,8 @@ if (process.argv.includes('--test')) {
   assert.deepEqual(find('агентов в браузере'), [1])
   assert.deepEqual(find('browser agents'), [2]) // a short query needs all its words
   assert.deepEqual(find('browser agent framework'), [2, 3]) // a longer one can miss one, ranked by words matched
+  assert.equal(clip('one two three', 9), 'one two…')
+  assert.equal(clip('short', 9), 'short')
   console.log('self-check ok')
   process.exit()
 }
