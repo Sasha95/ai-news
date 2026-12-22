@@ -8,7 +8,7 @@ GitHub Actions cron (daily) → node collect.mjs → claude -p (subscription) �
 
 ## How it works
 
-1. `collect.mjs` (Node 20+, no dependencies) fetches the sources in `config.json`: RSS/Atom, Hacker News, HF Daily Papers and pages without RSS (Anthropic, Meta AI). It also searches GitHub for AI repositories in eight categories (AI coding, agent plugins and skills, metaframeworks, token and inference optimization, agents, workflows, models, media generation): new in the last 30 days and popular.
+1. `collect.mjs` (Node 20+, no dependencies) fetches the sources in `config.json`: RSS/Atom, Hacker News, HF Daily Papers and pages without RSS (Anthropic, Meta AI). It also searches GitHub for AI repositories in eight categories (AI coding, agent plugins and skills, metaframeworks, token and inference optimization, agents, workflows, models, media generation): new in the last 30 days and popular. Repositories with 100+ stars and no forks (usually fake installers with bought stars) and adult content are left out.
 2. New items go to `claude -p`. Claude keeps what is about AI, sets the topic and importance, translates into Russian and English, and writes the daily digest and search tags: keywords and synonyms in both languages.
 3. The result is written to `docs/data.json`, which the site reads. `state.json` keeps track of what has been processed.
 4. `docs/index.html` is the site: the digest; news with filters by source, topic and period; repositories with a category filter; search by meaning in either language (`docs/search.js`): a query for "voiceover" also finds an article about text-to-speech, and a Russian query finds English articles; an EN / RU switch for the interface and the content together, which starts in the browser's language.
