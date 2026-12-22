@@ -155,11 +155,6 @@ async function collectNews() {
   return [...fresh.values()].sort((a, b) => b.date.localeCompare(a.date))
 }
 
-// Repos that must not be on the site: fake ones (bait installers of paid software get hundreds of bought stars
-// but no forks) and adult content. Gets a repo as the GitHub API returns it.
-const ADULT = /\b(nsfw|porn|hentai|18\+|adult[- ](ai|video|content))/i
-const isJunk = r => (r.stargazers_count >= 100 && r.forks_count === 0) || ADULT.test([r.name, r.description, ...(r.topics ?? [])].join(' '))
-
 async function fetchRepos() {
   const since = days => iso(now - days * DAY).slice(0, 10)
   const views = { new: `created:>${since(30)}`, top: `stars:>500 pushed:>${since(7)}` }
@@ -173,7 +168,6 @@ async function fetchRepos() {
       const q = encodeURIComponent(`${topics} in:topics ${filter}`)
       const { items } = await (await get(`https://api.github.com/search/repositories?q=${q}&sort=stars&per_page=25`, headers)).json()
       for (const r of items) {
-        if (isJunk(r)) continue
         const repo = repos.get(r.full_name) ?? { name: r.full_name, url: r.html_url, desc: clip(r.description ?? '', 300), stars: r.stargazers_count, language: r.language, topics: (r.topics ?? []).slice(0, 6), created: r.created_at, pushed: r.pushed_at, cats: [], views: [] }
         if (!repo.cats.includes(cat)) repo.cats.push(cat)
         if (!repo.views.includes(view)) repo.views.push(view)
@@ -303,12 +297,6 @@ if (process.argv.includes('--test')) {
   assert.deepEqual(say('voiceover'), [0, 2]) // synonyms: neither item has the word itself
   assert.deepEqual(say('озвучку'), [0, 2])
   assert.deepEqual(say('voice'), [1]) // a shorter word is not a synonym
-  const gh = more => ({ name: 'x', description: '', topics: [], stargazers_count: 395, forks_count: 12, ...more })
-  assert.equal(isJunk(gh()), false)
-  assert.equal(isJunk(gh({ forks_count: 0 })), true) // bought stars
-  assert.equal(isJunk(gh({ stargazers_count: 43, forks_count: 0 })), false) // a small new repo
-  assert.equal(isJunk(gh({ topics: ['image-to-video', 'nsfw-api'] })), true)
-  assert.equal(isJunk(gh({ description: 'Run uncensored local LLMs' })), false)
   assert.equal(clip('one two three', 9), 'one two…')
   assert.equal(clip('short', 9), 'short')
   console.log('self-check ok')
