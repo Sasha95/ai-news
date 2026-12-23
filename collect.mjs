@@ -248,7 +248,7 @@ ${JSON.stringify(repos.map((r, i) => ({ id: String(i), desc: r.desc })))}`,
 async function tag(items) {
   const input = items.map((it, i) => ({ id: String(i), title: it.title ?? it.name, text: (it.summary ?? [it.desc, ...it.topics].join(' ')).slice(0, 300) }))
   const { items: out } = await claude(
-    `Below are AI news items and GitHub repositories. For each one return tags for the site search: 5-8 short lowercase keywords in each of these languages: ${langs}. Include names (companies, products, models, people), the topic, and synonyms and related terms people would type to find it, e.g. for a speech model: tts, text-to-speech, voice, озвучка, синтез речи, голос.
+    `Below are AI news items and GitHub repositories. For each one return tags for the site search: 5-8 short lowercase keywords in each of these languages: ${langs}. Include names (companies, products, models, people), the topic, and synonyms and related terms people would type to find it, e.g. for a speech model: tts, text-to-speech, voice, voiceover, озвучка, синтез речи, голос.
 
 ${JSON.stringify(input)}`,
     list({ type: 'object', required: ['id', 'tags'], properties: { id: { type: 'string' }, tags: { type: 'array', items: { type: 'string' } } } }),
@@ -292,6 +292,11 @@ if (process.argv.includes('--test')) {
   assert.deepEqual(find('агентов в браузере'), [1])
   assert.deepEqual(find('browser agents'), [2]) // a short query needs all its words
   assert.deepEqual(find('browser agent framework'), [2, 3]) // a longer one can miss one, ranked by words matched
+  const speech = [{ title: 'Gradium', tags: ['tts', 'озвучка'] }, { title: 'Voice assistant' }, { title: 'Synthesis', tags: ['text-to-speech'] }]
+  const say = q => search(speech, q, d => [[d.title, d.tags], []]).map(d => speech.indexOf(d))
+  assert.deepEqual(say('voiceover'), [0, 2]) // synonyms: neither item has the word itself
+  assert.deepEqual(say('озвучку'), [0, 2])
+  assert.deepEqual(say('voice'), [1]) // a shorter word is not a synonym
   assert.equal(clip('one two three', 9), 'one two…')
   assert.equal(clip('short', 9), 'short')
   console.log('self-check ok')

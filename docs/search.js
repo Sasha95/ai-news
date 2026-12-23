@@ -4,13 +4,17 @@
 // Ranked by query words matched, then points. Kept: items matching at least 2/3 of the words the best item matches,
 // so a short query needs all its words and a long one can miss some.
 const STOP = new Set('для про как что это или все the and for with about how what'.split(' '))
+// Terms people use for the same thing: a query for one also finds the others, even when the tags lack it.
+const SYNONYMS = [['voiceover', 'озвучка', 'tts', 'text-to-speech', 'speech synthesis', 'синтез речи']]
+// ponytail: crude stemming (drop the last 2 letters of words over 5) instead of real morphology
+const stem = w => (w.length > 5 ? w.slice(0, -2) : w)
+const variants = w => [stem(w), ...(SYNONYMS.find(g => g.some(t => /^[\p{L}\p{N}]+$/u.test(t) && w.startsWith(stem(t)))) ?? []).map(stem)]
 const norm = s => s.toLowerCase().replaceAll('ё', 'е')
 
 export function search(items, q, fields) {
   const words = norm(q).match(/[\p{L}\p{N}]+/gu)?.filter(w => w.length > 1 && !STOP.has(w)) ?? []
   if (!words.length) return null
-  // ponytail: crude stemming (drop the last 2 letters of words over 5) instead of real morphology
-  const res = words.map(w => new RegExp(`(?:^|[^\\p{L}\\p{N}])${w.length > 5 ? w.slice(0, -2) : w}`, 'u'))
+  const res = words.map(w => new RegExp(`(?:^|[^\\p{L}\\p{N}])(?:${variants(w).join('|')})`, 'u'))
   const hits = items.map(it => {
     const [strong, weak] = fields(it).map(f => norm([f].flat(Infinity).filter(Boolean).join(' ')))
     const pts = res.map(re => (re.test(strong) ? 2 : re.test(weak) ? 1 : 0))
