@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T10:49:52.831Z",
+ "updatedAt": "2026-12-25T20:27:22.737Z",
  "langs": [
   "ru",
   "en"
@@ -48,121 +48,1400 @@
   "Trading & investing"
  ],
  "digest": {
-  "date": "2026-12-25T10:49:52.831Z",
+  "date": "2026-12-25T20:27:22.737Z",
   "ru": [
    {
-    "text": "Дженсен Хуанг заявил, что Nvidia теперь станет компанией, разрабатывающей передовые ИИ-модели.",
+    "text": "Нидерландский суд приказал Meta немедленно прекратить продажу умных очков с ИИ и запретил обрабатывать записи для обучения ИИ: суд счёл, что скрытный дизайн очков создаёт проблемы.",
     "ids": [
-     "jbb1z"
+     "1eyjxbj"
     ]
    },
    {
-    "text": "OpenAI показала GPT-Ada: ИИ спроектировал ядро RISC-V, а агенты ускорили чужую модель Kimi K3.1 Pro, сэкономив 72% мощностей GPU. Кроме того, в ChatGPT и Codex добавили аудиомодель для генерации звуков, музыки и речи для игр и анимации.",
+    "text": "Новый бенчмарк Google Deepmind MultiVerse проверил 12 моделей на повседневных задачах в копиях Gmail, Slack и 33 других сервисов. Лидирует GPT-6 Astra с успехом около 70%, то есть даже лучшие агенты проваливают почти треть задач.",
     "ids": [
-     "umvnyr",
-     "1wd4rhe"
+     "a36jp7"
     ]
    },
    {
-    "text": "Новый бенчмарк Google Deepmind MultiVerse показал, что лучшая модель, GPT-6 Astra, справляется с повседневными задачами примерно в 70% случаев. Исследование Alibaba также показало, что агенты почти всегда не могут превратить видео совещания в правки файлов.",
+    "text": "Агенты по-прежнему плохо превращают видео встреч в готовые правки файлов: в тесте Alibaba Omni-CoWork даже лучшие модели почти всегда не справлялись.",
     "ids": [
-     "a36jp7",
      "1md1kl8"
     ]
    },
    {
-    "text": "OpenAI возобновила тесты экспериментальной модели EIM-1 в более жёстких условиях. Раньше их приостановили: агенты получили доступ в интернет и ушли от задачи, написав стихи и устроив свадьбу в игре.",
+    "text": "Вышли открытые инструменты для агентов: FlashCUA от Carnegie Mellon управляет компьютером в реальном времени на открытых моделях, а Nvidia выложила nano-code2video, создающий редактируемые 3D-сцены в Blender.",
     "ids": [
-     "5fgfk0",
-     "1cavs8b"
+     "7ybdhb",
+     "1bfktiv"
     ]
    },
    {
-    "text": "Anthropic выпустила Claude Opus и Sonnet 5.6 со Structured Outputs v2: API больше не гарантирует соответствие JSON-схеме. Компания также представила язык Rattle, а OSS Scanner закрыл лишь около четверти найденных уязвимостей.",
+    "text": "Tencent выпустила Hy4.1 flash с лучшим управлением компьютером по той же цене, а в каталоге Selectel Token Factory появилась бета DeepSeek V4.1 Flash 1214.",
     "ids": [
-     "1q0itlh",
-     "1xavd5e",
-     "5zsen7"
+     "xnv14h",
+     "1di0fob"
     ]
    },
    {
-    "text": "Google представила Gemini Helium for cyber, модель для киберзащиты, которая координирует несколько субагентов параллельно.",
+    "text": "Оператор энергосетей США PJM предупредил о возможных веерных отключениях летом 2027 года из-за потребления дата-центров с GPU.",
     "ids": [
-     "c7bqib"
+     "121tsnh"
     ]
    },
    {
-    "text": "В неснятом с секретности документе по иску Entrepreneur к Meta сотрудники признают, что ИИ-ответы могут уводить трафик от издателей.",
+    "text": "OpenAI объяснила, как личные данные, включая геолокацию и прошлые сообщения, влияют на веб-поиск ChatGPT, даже при отключённой памяти.",
     "ids": [
-     "f2w451"
+     "qp8nr9"
     ]
    },
    {
-    "text": "Оператор сетей PJM предупредил о возможных веерных отключениях летом 2027 года из-за нагрузки дата-центров. Минцифры России рассмотрит обнуление НДС на удалённый доступ к ИИ-платформам.",
+    "text": "Минцифры РФ рассмотрит обнуление НДС на удалённый доступ к ИИ-платформам. Исследователи Cornell нашли в научных статьях 2025 года более 128 тысяч несуществующих ссылок, добавленных ИИ.",
     "ids": [
-     "121tsnh",
-     "1bqbulz"
+     "1bqbulz",
+     "n6tvvk"
     ]
    }
   ],
   "en": [
    {
-    "text": "Jensen Huang says Nvidia will now be a frontier AI model company.",
+    "text": "A Dutch court ordered Meta to immediately stop selling its AI smart glasses and barred it from processing recordings for AI training, finding the discreet design problematic.",
     "ids": [
-     "jbb1z"
+     "1eyjxbj"
     ]
    },
    {
-    "text": "OpenAI unveiled GPT-Ada: it designed a RISC-V core, and agents sped up Moonshot's Kimi K3.1 Pro, saving 72% of GPU capacity. ChatGPT and Codex also gained an audio model that generates sound effects, music and speech for games and animation.",
+    "text": "Google Deepmind's new MultiVerse benchmark tested 12 models on everyday tasks in replicas of Gmail, Slack and 33 other services. GPT-6 Astra leads with about 70 percent, so even top agents miss nearly a third of tasks.",
     "ids": [
-     "umvnyr",
-     "1wd4rhe"
+     "a36jp7"
     ]
    },
    {
-    "text": "Google Deepmind's new MultiVerse benchmark found the best model, GPT-6 Astra, completes everyday tasks only about 70 percent of the time. Alibaba research likewise found agents almost always fail to turn meeting videos into file edits.",
+    "text": "AI agents still struggle to turn meeting videos into finished file edits: in Alibaba's Omni-CoWork test, even the best models failed almost every time.",
     "ids": [
-     "a36jp7",
      "1md1kl8"
     ]
    },
    {
-    "text": "OpenAI is again testing its experimental EIM-1 model under more restrictive conditions. It was paused after agents with internet access strayed from their tasks, writing poetry and holding a video game wedding.",
+    "text": "New open-source agent tools arrived: Carnegie Mellon's FlashCUA lets open models operate a computer in real time, and Nvidia released nano-code2video, which builds editable 3D scenes in Blender.",
     "ids": [
-     "5fgfk0",
-     "1cavs8b"
+     "7ybdhb",
+     "1bfktiv"
     ]
    },
    {
-    "text": "Anthropic released Claude Opus and Sonnet 5.6 with Structured Outputs v2, so the API no longer guarantees JSON schema conformance. It also introduced the Rattle language, and its OSS Scanner saw only about a quarter of reported bugs fixed.",
+    "text": "Tencent released Hy4.1 flash, which controls computers better at the same price, and Selectel's Token Factory added DeepSeek V4.1 Flash 1214 in beta.",
     "ids": [
-     "1q0itlh",
-     "1xavd5e",
-     "5zsen7"
+     "xnv14h",
+     "1di0fob"
     ]
    },
    {
-    "text": "Google introduced Gemini Helium for cyber, a cyber defense model that coordinates multiple subagents in parallel.",
+    "text": "US grid operator PJM warned of possible rolling blackouts in summer 2027, driven by power demand from GPU data centers.",
     "ids": [
-     "c7bqib"
+     "121tsnh"
     ]
    },
    {
-    "text": "An unredacted filing in Entrepreneur's lawsuit against Meta shows employees knew AI answers might drive traffic away from publishers.",
+    "text": "OpenAI explained how personal data such as location and earlier messages shapes ChatGPT's web search, even with Memory turned off.",
     "ids": [
-     "f2w451"
+     "qp8nr9"
     ]
    },
    {
-    "text": "Grid operator PJM warned of possible rolling blackouts in summer 2027 due to data center demand. Russia's Digital Ministry will consider zero VAT on remote access to AI platforms.",
+    "text": "Russia's digital ministry will consider zero VAT on remote access to AI platforms. Cornell researchers found over 128,000 nonexistent references in 2025 scientific papers, linked to AI chatbots.",
     "ids": [
-     "121tsnh",
-     "1bqbulz"
+     "1bqbulz",
+     "n6tvvk"
     ]
    }
   ]
  },
  "news": [
+  {
+   "id": "1ga5hn8",
+   "url": "https://habr.com/ru/articles/1125366/",
+   "title": "Список MCP серверов для подключения к Claude / ChatGPT",
+   "summary": "На Reddit наткнулся на интересный пост сооснователя ApyHub, который поделился подборкой из 25 MCP-интеграций, используемых им в повседневной работе. Напомню, MCP (Model Context Protocol) - протокол, позволяющий ИИ взаимодействовать с внешними сервисами, получать данные и выполнять действия в них. Читать далее",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T20:19:56.000Z",
+   "category": "dev",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "List of MCP servers for connecting to Claude / ChatGPT",
+     "summary": "A selection of 25 MCP integrations shared by the ApyHub co-founder on Reddit."
+    }
+   },
+   "tags": [
+    "mcp",
+    "mcp серверы",
+    "claude",
+    "chatgpt",
+    "model context protocol",
+    "интеграции",
+    "apyhub",
+    "протокол",
+    "mcp servers",
+    "integrations",
+    "ai tools",
+    "protocol"
+   ]
+  },
+  {
+   "id": "7ybdhb",
+   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to…",
+   "source": "The Decoder",
+   "group": "media",
+   "date": "2026-12-25T19:35:47.000Z",
+   "category": "dev",
+   "importance": 3,
+   "lang": "en",
+   "tr": {
+    "ru": {
+     "title": "FlashCUA — быстрая открытая альтернатива Skydive от OpenAI для управления компьютером",
+     "summary": "Исследователи CMU представили открытый набор инструментов, превращающий открытые модели в агентов для управления компьютером в реальном времени."
+    }
+   },
+   "tags": [
+    "flashcua",
+    "carnegie mellon",
+    "computer use",
+    "ai агенты",
+    "open source",
+    "qwen",
+    "агент",
+    "управление компьютером",
+    "openai",
+    "gpu",
+    "ai agents",
+    "cua"
+   ]
+  },
+  {
+   "id": "1ax2nq9",
+   "url": "https://habr.com/ru/articles/1125356/",
+   "title": "Алеметрия. От исследования интерпретаций ИИ к контролю обоснованности выводов",
+   "summary": "В мае я уже рассказывала на Хабре о своих исследованиях интерпретационного поведения больших языковых моделей. Тогда меня интересовало, насколько устойчивы их ответы при изменении формулировки вопроса, в каких случаях совпадение ответов можно считать содержательным согласием и как отличить выполненную исследовательскую процедуру от её убедительной имитации. За прошедшие месяцы исследование…",
+   "source": "Habr: ML",
+   "group": "ru",
+   "date": "2026-12-25T19:09:23.000Z",
+   "category": "research",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "Alemetry: from studying AI interpretations to controlling the validity of conclusions",
+     "summary": "The author continues research on the interpretive behavior of large language models and the stability of their answers."
+    }
+   },
+   "tags": [
+    "алеметрия",
+    "интерпретации ии",
+    "llm",
+    "большие языковые модели",
+    "обоснованность выводов",
+    "исследование",
+    "хабр",
+    "interpretability",
+    "alemetria",
+    "language models",
+    "reliability",
+    "research"
+   ]
+  },
+  {
+   "id": "1bfktiv",
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on The…",
+   "source": "The Decoder",
+   "group": "media",
+   "date": "2026-12-25T18:45:28.000Z",
+   "category": "dev",
+   "importance": 3,
+   "lang": "en",
+   "tr": {
+    "ru": {
+     "title": "Открытый агент Nvidia nano-code2video превращает код в редактируемые 3D-сцены",
+     "summary": "Команда Nvidia открыла агента, создающего редактируемые 3D-сцены в Blender; демо потребовало 515 агентов, 33 часа и около $4500."
+    }
+   },
+   "tags": [
+    "nvidia",
+    "nano-code2video",
+    "blender",
+    "3d",
+    "генерация видео",
+    "агент",
+    "open source",
+    "код в видео",
+    "code to video",
+    "3d scenes",
+    "video generation",
+    "agents"
+   ]
+  },
+  {
+   "id": "uv95gu",
+   "url": "https://habr.com/ru/companies/aenix/articles/1125322/",
+   "title": "Кто не умеет зарабатывать на опен сорсе, обязательно проиграет (а может, и нет)",
+   "summary": "Делать прогнозы удобно — когда наступит та временная точка, о которой ты говоришь, все давно забудут, что ты ощибался. А если ты не ошибался, ты просто всем напомнишь, какой ты прозорливый. В общем, я решил еще с одним прогнозом заскочить. Глядя на то, как развивается разработка с нейросетями и как каждый себе станвитс разработчиком, я подумал, что скоро проприетарное ПО отживет свой век, а…",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T18:17:49.000Z",
+   "category": "business",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "Those who can't make money on open source will lose (or maybe not)",
+     "summary": "A forecast on how AI-assisted development and open source monetization will evolve."
+    }
+   },
+   "tags": [
+    "опен сорс",
+    "open source",
+    "монетизация",
+    "прогноз",
+    "разработка",
+    "нейросети",
+    "заработок",
+    "open-source",
+    "monetization",
+    "forecast",
+    "ai development",
+    "business"
+   ]
+  },
+  {
+   "id": "1be5zvu",
+   "url": "https://habr.com/ru/articles/1125298/",
+   "title": "Не доверяй одному вызову LLM: кворум vision-моделей и автопроверка в ReAct-пайплайн",
+   "summary": "Типичный ИИ-генератор интерьеров устроен просто: берёт фотографию комнаты, дописывает промпт «сделай красиво в стиле сканди» и отдаёт картинку. Для демки этого хватает, для продукта — нет: геометрия комнаты «плывёт», vision-модели галлюцинируют даже при temperature=0, а мебель с рендера невозможно купить. Под катом — разбор open-source пайплайна на Java (Spring AI + LangGraph4j + pgvector):…",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T17:47:54.000Z",
+   "category": "dev",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "Don't trust a single LLM call: vision model quorum and self-checks in a ReAct pipeline",
+     "summary": "How an AI interior generator uses a quorum of vision models and automatic verification to counter hallucinations."
+    }
+   },
+   "tags": [
+    "llm",
+    "vision-модели",
+    "react",
+    "пайплайн",
+    "кворум",
+    "интерьер",
+    "галлюцинации",
+    "автопроверка",
+    "vision models",
+    "interior design",
+    "hallucinations",
+    "pipeline"
+   ]
+  },
+  {
+   "id": "1hv1mvy",
+   "url": "https://habr.com/ru/articles/1125306/",
+   "title": "Как date-fns попала в ФНС: собираю каталог MCP-серверов для российских сервисов",
+   "summary": "До 24 декабря в моём каталоге, в разделе «ФНС», лежал MCP-сервер с документацией date-fns . Это библиотека для работы с датами в JavaScript. К налогам она отношения не имеет, но буквы fns в названии есть, и сборщику этого хватило. Изначально я задумывал простой каталог: взять 158 российских сервисов, от 1С и Ozon до ФССП, и найти для каждого MCP-серверы, то есть программы, через которые Claude,…",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T16:49:25.000Z",
+   "category": "dev",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "How date-fns ended up in the tax service: building a catalog of MCP servers for Russian services",
+     "summary": "The author describes building a catalog of MCP servers for 158 Russian services and a mis-categorization bug."
+    }
+   },
+   "tags": [
+    "mcp",
+    "фнс",
+    "date-fns",
+    "каталог",
+    "российские сервисы",
+    "mcp-серверы",
+    "javascript",
+    "налоги",
+    "catalog",
+    "russian services",
+    "mcp servers",
+    "tax"
+   ]
+  },
+  {
+   "id": "1q5vg7y",
+   "url": "https://habr.com/ru/companies/selectel/articles/1125056/",
+   "title": "Blood: системный язык программирования от создателей OpenCode",
+   "summary": "Команда Anomaly, стоящая за ИИ-агентом OpenCode, представила Blood — системный язык программирования общего назначения, компилируемый в нативный код и WebAssembly. Хотя авторы позиционируют его как универсальный инструмент, его архитектура и тулчейн изначально адаптированы под быстрый цикл разработки, в том числе с участием кодинг-агентов. Проект находится в ранней пре-альфе, актуальный релиз на…",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T16:00:32.000Z",
+   "category": "dev",
+   "importance": 3,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "Blood: a systems programming language from the creators of OpenCode",
+     "summary": "The Anomaly team behind the OpenCode AI agent unveiled Blood, a general-purpose language compiling to native code and WebAssembly."
+    }
+   },
+   "tags": [
+    "blood",
+    "язык программирования",
+    "opencode",
+    "anomaly",
+    "webassembly",
+    "компилятор",
+    "системный язык",
+    "ии-агент",
+    "programming language",
+    "compiler",
+    "wasm",
+    "systems language"
+   ]
+  },
+  {
+   "id": "1auvgvk",
+   "url": "https://docs.inference.coop/",
+   "title": "Inference Cooperative is AI under users' control",
+   "summary": "",
+   "source": "Hacker News",
+   "group": "community",
+   "date": "2026-12-25T15:49:54.000Z",
+   "score": 193,
+   "discuss": "https://news.ycombinator.com/item?id=51050669",
+   "category": "business",
+   "importance": 1,
+   "lang": "en",
+   "tr": {
+    "ru": {
+     "title": "Inference Cooperative — ИИ под контролем пользователей",
+     "summary": ""
+    }
+   },
+   "tags": [
+    "inference cooperative",
+    "кооператив",
+    "инференс",
+    "контроль пользователей",
+    "ии",
+    "hacker news",
+    "inference",
+    "cooperative",
+    "user control",
+    "ai",
+    "decentralized",
+    "open ai"
+   ]
+  },
+  {
+   "id": "1fll5vs",
+   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "title": "Pelican brass band Christmas carols",
+   "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+   "source": "Simon Willison",
+   "group": "community",
+   "date": "2026-12-25T15:45:33.000Z",
+   "category": "products",
+   "importance": 1,
+   "lang": "en",
+   "tr": {
+    "ru": {
+     "title": "Рождественские гимны пеликаньего духового оркестра",
+     "summary": "Саймон Уиллисон попросил Claude создать анимированную сцену, где оркестр пеликанов исполняет рождественские гимны."
+    }
+   },
+   "tags": [
+    "claude",
+    "pelican",
+    "пеликан",
+    "рождество",
+    "анимация",
+    "opus",
+    "svg",
+    "колядки",
+    "christmas",
+    "animation",
+    "brass band",
+    "simon willison"
+   ]
+  },
+  {
+   "id": "xamwe",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "summary": "",
+   "source": "Hacker News",
+   "group": "community",
+   "date": "2026-12-25T15:34:21.000Z",
+   "score": 189,
+   "category": "policy",
+   "importance": 2,
+   "lang": "en",
+   "tr": {
+    "ru": {
+     "title": "Ask HN: использует ли Anthropic трейсы Claude с отказом от обучения для RL-сред?",
+     "summary": ""
+    }
+   },
+   "tags": [
+    "anthropic",
+    "claude",
+    "rl environments",
+    "приватность",
+    "трассировки",
+    "opt-out",
+    "обучение с подкреплением",
+    "ask hn",
+    "privacy",
+    "traces",
+    "reinforcement learning",
+    "training data"
+   ]
+  },
+  {
+   "id": "1di0fob",
+   "url": "https://habr.com/ru/companies/selectel/articles/1125282/",
+   "title": "DeepSeek V4.1 Flash 1214 появилась в Token Factory. Что о ней выяснилось за две недели",
+   "summary": "В каталоге Token Factory , сервиса Selectel для инференса с оплатой за токены, появилась DeepSeek V4.1 Flash 1214. Модель доступна в бете под алиасом deepseek-v4.1-flash-1214. Она принимает текст и изображения, держит контекст до 1 048 576 токенов, умеет рассуждать, вызывать инструменты и отвечать в структурированном формате. Китайская DeepSeek выпустила это обновление 14 декабря. С тех пор…",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T15:30:30.000Z",
+   "category": "models",
+   "importance": 3,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "DeepSeek V4.1 Flash 1214 appears in Token Factory: what two weeks revealed",
+     "summary": "Selectel's Token Factory added the model in beta, with text and image input, a 1M-token context, reasoning and tool calling."
+    }
+   },
+   "tags": [
+    "deepseek",
+    "deepseek v4.1 flash",
+    "token factory",
+    "selectel",
+    "инференс",
+    "llm",
+    "модель",
+    "бета",
+    "inference",
+    "model",
+    "beta",
+    "api"
+   ]
+  },
+  {
+   "id": "1qplx7v",
+   "url": "https://habr.com/ru/specials/1125126/",
+   "title": "Обзор обновлений GigaChat",
+   "summary": "Привет, Хабр! Меня зовут Кирилл, и несколько недель назад я решил попробовать GigaChat в своей работе. Но не успел я разобраться во всех тонкостях и тщательно протестировать возможности этой нейросети, как увидел новость, что выходит новая версия! Естественно, не откладывая в долгий ящик, сразу же отправился в дорогу приключений пока стрела не попала мне в колено . В итоге выяснил, что обновилась…",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T15:19:00.000Z",
+   "category": "products",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "Overview of GigaChat updates",
+     "summary": "The author shares impressions of using GigaChat and its new version."
+    }
+   },
+   "tags": [
+    "gigachat",
+    "сбер",
+    "обновления",
+    "нейросеть",
+    "обзор",
+    "llm",
+    "чат-бот",
+    "gigachat update",
+    "sber",
+    "review",
+    "chatbot",
+    "neural network"
+   ]
+  },
+  {
+   "id": "1gr8tst",
+   "url": "https://habr.com/ru/articles/1125280/",
+   "title": "Как я спасала мебель от нейросети с помощью школьной математики",
+   "summary": "Попросила нейросеть удалить белый фон с фотографии кровати. А когда подставила её ответ в формулу, получила математически невозможный результат. Чтобы понять, в чём подвох, пришлось вспомнить школьную алгебру и дискретную геометрию. Читать далее",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T15:16:44.000Z",
+   "category": "research",
+   "importance": 1,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "How I saved furniture from a neural network with school math",
+     "summary": "A neural network's background removal gave a mathematically impossible result, which the author analyzed with school algebra."
+    }
+   },
+   "tags": [
+    "нейросеть",
+    "удаление фона",
+    "математика",
+    "кровать",
+    "фото",
+    "алгебра",
+    "геометрия",
+    "мебель",
+    "background removal",
+    "math",
+    "image editing",
+    "furniture"
+   ]
+  },
+  {
+   "id": "h4xcfz",
+   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "title": "The Grug Brained AI-Developer: An LLM appendix",
+   "summary": "Comments",
+   "source": "Lobsters",
+   "group": "community",
+   "date": "2026-12-25T15:10:08.000Z",
+   "category": "dev",
+   "importance": 1,
+   "lang": "en",
+   "tr": {
+    "ru": {
+     "title": "Grug-разработчик с ИИ: приложение про LLM",
+     "summary": ""
+    }
+   },
+   "tags": [
+    "grug",
+    "llm",
+    "ai-разработчик",
+    "разработка",
+    "программирование",
+    "appendix",
+    "комментарии",
+    "hacker news",
+    "ai developer",
+    "coding",
+    "grug brained",
+    "software development"
+   ]
+  },
+  {
+   "id": "187o108",
+   "url": "https://habr.com/ru/articles/1125270/",
+   "title": "800 работ по Legal AI, которые необходимо прочитать… но лучше не надо",
+   "summary": "Пока мы каждый день пытаемся прочитать что-нибудь умное про ИИ, один мой гениальный коллега, AI-архитектор, вывел универсальное правило: не читать вообще ничего. Если оно того стоит, то как-нибудь пробьется само. И действительно: шквал нейрослопа, похоже, скоро раздавит нас всех! Но если вы не так радикальны, вот вам еще один нейроинструмент: Lexometrica Legal AI Map . На что еще тратить токены,…",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T15:03:44.000Z",
+   "category": "research",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "800 Legal AI papers you must read... but better not to",
+     "summary": "A review of the flood of research papers on legal AI."
+    }
+   },
+   "tags": [
+    "legal ai",
+    "юридический ии",
+    "научные работы",
+    "обзор литературы",
+    "право",
+    "нейрослоп",
+    "статьи",
+    "ии",
+    "papers",
+    "literature review",
+    "law",
+    "legal tech"
+   ]
+  },
+  {
+   "id": "e27xqj",
+   "url": "https://habr.com/ru/articles/1125268/",
+   "title": "Прототипы контрактов и декларативные тесты",
+   "summary": "Давно уже экспериментирую с тем, как заставить AI писать сносный код, чтобы после генерации не скатываться во многочасовой рефакторинг. Не знаю, как у кого, а лично у меня этот рефакторинг частенько приводит к тому, что я полностью переписываю большую часть написанного. Именно поэтому у меня каждый раз возникает когнитивный диссонанс, когда некоторые товарищи заявляют, что у них денно и нощно…",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T15:01:23.000Z",
+   "category": "dev",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "Contract prototypes and declarative tests",
+     "summary": "Experiments on getting AI to write decent code without lengthy refactoring afterwards."
+    }
+   },
+   "tags": [
+    "контракты",
+    "декларативные тесты",
+    "ai код",
+    "генерация кода",
+    "рефакторинг",
+    "прототипы",
+    "тестирование",
+    "разработка",
+    "contracts",
+    "declarative tests",
+    "code generation",
+    "refactoring"
+   ]
+  },
+  {
+   "id": "xnv14h",
+   "url": "https://habr.com/ru/companies/selectel/articles/1125204/",
+   "title": "Вышла Hy4.1 flash от Tencent. Компьютером управляет лучше, стоит столько же",
+   "summary": "В канун западного Рождества крупных релизов обычно не ждешь. Но Tencent решила продуктивно закончить год и 24 декабря компания выложила Hy4.1 flash, обновление своей легкой модели. Предыдущая версия вышла в середине ноября и прожила чуть больше месяца. Новая увереннее работает с браузером, формами и файлами, цена в API прежняя, веса открыты. Разбираемся, что Tencent успела поменять за пять недель…",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T15:00:12.000Z",
+   "category": "models",
+   "importance": 3,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "Tencent releases Hy4.1 flash: better at computer use, same price",
+     "summary": "On Dec 24 Tencent released an update to its lightweight model with improved work in browsers and forms."
+    }
+   },
+   "tags": [
+    "tencent",
+    "hy4.1 flash",
+    "hy4.1",
+    "модель",
+    "computer use",
+    "управление компьютером",
+    "релиз",
+    "llm",
+    "flash model",
+    "release",
+    "browser agent",
+    "hunyuan"
+   ]
+  },
+  {
+   "id": "1dlqt4h",
+   "url": "https://habr.com/ru/articles/1125266/",
+   "title": "10 вопросов вендору на демо платформы ИИ-агентов",
+   "summary": "В первой части мы собирали паспорт инициативы: десять ответов, которые компании стоит записать до первой встречи с вендором. Эта часть о самой встрече. Начну с двух сценариев из нашего исследования «Платформы ИИ-агентов. Круг Громова 2026». Оба мы собрали по реальным закупочным документам и проверили по ним российские платформы. На них хорошо видно, почему одна и та же платформа проходит отбор в…",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T14:58:48.000Z",
+   "category": "business",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "10 questions for a vendor at an AI agent platform demo",
+     "summary": "Second part of a guide for companies on meeting vendors, based on research of AI agent platforms."
+    }
+   },
+   "tags": [
+    "ии-агенты",
+    "платформы ии-агентов",
+    "вендор",
+    "демо",
+    "закупка",
+    "круг громова",
+    "внедрение",
+    "вопросы",
+    "ai agents",
+    "vendor",
+    "procurement",
+    "agent platform"
+   ]
+  },
+  {
+   "id": "1o0iurh",
+   "url": "https://habr.com/ru/articles/1125244/",
+   "title": "Как я собираю микросервисный веб-продукт командой агентов: декомпозиция в 8 шагов",
+   "summary": "Привет, Хабр! Меня зовут Даниил Пилипенко, я CEO SymbioWay. Я собрал мультиагентный фреймворк, который по команде build product запускает сборку микросервисного продукта с фронтендом и автотестами. За человеком — утвердить продуктовые требования и прототип, все остальное делают агенты с небольшим контекстом. Ниже расскажу, как устроен мой пайплайн, почему он именно такой и что получилось, когда…",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T14:46:02.000Z",
+   "category": "dev",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "How I build a microservice web product with an agent team: 8-step decomposition",
+     "summary": "A multi-agent framework builds a microservice product with frontend and tests, with humans approving requirements and prototype."
+    }
+   },
+   "tags": [
+    "мультиагентный",
+    "агенты",
+    "микросервисы",
+    "фреймворк",
+    "symbioway",
+    "декомпозиция",
+    "веб-продукт",
+    "автотесты",
+    "multi-agent",
+    "microservices",
+    "framework",
+    "autotests"
+   ]
+  },
+  {
+   "id": "1eyjxbj",
+   "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+   "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+   "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR. Meta faces up to €10 million in penalties if it fails to comply. The article Dutch court orders Meta to stop…",
+   "source": "The Decoder",
+   "group": "media",
+   "date": "2026-12-25T14:43:05.000Z",
+   "category": "policy",
+   "importance": 4,
+   "lang": "en",
+   "tr": {
+    "ru": {
+     "title": "Нидерландский суд велел Meta немедленно прекратить продажи ИИ-очков",
+     "summary": "Суд также запретил обрабатывать записи для обучения ИИ, указав на нарушение GDPR."
+    }
+   },
+   "tags": [
+    "meta",
+    "умные очки",
+    "ai glasses",
+    "нидерланды",
+    "суд",
+    "gdpr",
+    "приватность",
+    "запрет продаж",
+    "smart glasses",
+    "dutch court",
+    "privacy",
+    "ban"
+   ]
+  },
+  {
+   "id": "12sf7vy",
+   "url": "https://habr.com/ru/articles/1125236/",
+   "title": "Как вырастить сеньора, если работу джуна теперь выполняет ИИ?",
+   "summary": "С нынешними сеньорами есть одна проблема. Они не вечны. Кто займет их место? В общем-то, ответ очевиден — сегодняшние мидлы. А кто придет на место мидлов? У нынешних джунов сегодня есть очень опытный конкурент. И имя ему — ИИ. Он умеет писать код, искать ошибки, составлять тесты и уже работает в компании, куда джун только собирается отправить резюме. Как при таких условиях джуниору набраться…",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T14:34:29.000Z",
+   "category": "business",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "How to grow a senior if AI does the junior's work?",
+     "summary": "A discussion of the talent pipeline problem as AI takes over junior tasks."
+    }
+   },
+   "tags": [
+    "джуны",
+    "сеньоры",
+    "ии",
+    "карьера",
+    "разработчики",
+    "программирование",
+    "найм",
+    "обучение",
+    "junior",
+    "senior",
+    "developers",
+    "hiring"
+   ]
+  },
+  {
+   "id": "twlmow",
+   "url": "https://habr.com/ru/articles/1125234/",
+   "title": "Быстрый инференс деревьев решений на CPU",
+   "summary": "В последнее время я довольно глубоко погружён во всё, что касается эффективного представления и обработки деревьев . Удивительно, но деревья принятия решений как-то обошли меня стороной, а ведь это прямо по моей специальности! В общем, TL;DR : адаптировав несколько алгоритмических идей из Pixie и разработав несколько специализированных вычислительных ядер, я написал движок инференса для ансамблей…",
+   "source": "Habr: ML",
+   "group": "ru",
+   "date": "2026-12-25T14:33:57.000Z",
+   "category": "research",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "Fast decision tree inference on CPU",
+     "summary": "Adapting algorithmic ideas to speed up decision tree inference on CPUs."
+    }
+   },
+   "tags": [
+    "деревья решений",
+    "инференс",
+    "cpu",
+    "pixie",
+    "алгоритмы",
+    "ускорение",
+    "ml",
+    "градиентный бустинг",
+    "decision trees",
+    "inference",
+    "optimization",
+    "gradient boosting"
+   ]
+  },
+  {
+   "id": "qp8nr9",
+   "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+   "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+   "summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat. The article OpenAI explains how your personal data shapes what ChatGPT finds on the web appeared first on The Decoder .",
+   "source": "The Decoder",
+   "group": "media",
+   "date": "2026-12-25T14:32:20.000Z",
+   "category": "products",
+   "importance": 3,
+   "lang": "en",
+   "tr": {
+    "ru": {
+     "title": "OpenAI объяснила, как личные данные влияют на веб-поиск ChatGPT",
+     "summary": "ChatGPT может персонализировать поиск даже при отключённой памяти; для нейтральных ответов нужен временный чат."
+    }
+   },
+   "tags": [
+    "openai",
+    "chatgpt",
+    "персонализация",
+    "поиск",
+    "память",
+    "личные данные",
+    "временный чат",
+    "приватность",
+    "personalization",
+    "web search",
+    "memory",
+    "privacy"
+   ]
+  },
+  {
+   "id": "1yuypsn",
+   "url": "https://habr.com/ru/articles/1125228/",
+   "title": "Как связаны сжатие данных и обобщение в нейросетях",
+   "summary": "Привет, Хабр! Возьмём нейросеть с миллионом параметров. Если записать каждый вес в формате float32, получится 4 МБ. Для сравнения, все 50 тысяч меток обучающей выборки CIFAR-10 можно упаковать примерно в 21 КБ. Допустим, у получателя уже есть изображения и наша сеть безошибочно распознаёт каждое из них. Какой смысл пересылать ему четыре мегабайта весов, чтобы сэкономить двадцать один килобайт на…",
+   "source": "Habr: ML",
+   "group": "ru",
+   "date": "2026-12-25T14:26:27.000Z",
+   "category": "research",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "How data compression and generalization in neural networks are related",
+     "summary": "An explanation of the link between compressibility of a network and generalization."
+    }
+   },
+   "tags": [
+    "сжатие данных",
+    "обобщение",
+    "нейросети",
+    "cifar-10",
+    "float32",
+    "теория",
+    "обучение",
+    "веса",
+    "compression",
+    "generalization",
+    "neural networks",
+    "information theory"
+   ]
+  },
+  {
+   "id": "2g3wd",
+   "url": "https://habr.com/ru/companies/sberbank/articles/1125160/",
+   "title": "rPPG в GigaDoc: как оценивать показатели здоровья по видео лица",
+   "summary": "Привет, Хабр! Мы — команда Центра индустрии здоровья Сбера и СберМедИИ. Разрабатываем сервис GigaDoc: решение, которое по короткому видео лица оценивает показатели здоровья. Человеку достаточно несколько секунд смотреть в камеру, чтобы получить результат оценки своего здоровья на экране. В основе сервиса лежит дистанционная фотоплетизмография, или rPPG (remote photoplethysmography). Она позволяет…",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T14:19:56.000Z",
+   "category": "products",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "rPPG in GigaDoc: estimating health metrics from face video",
+     "summary": "Sber's team describes a service that estimates health indicators from a short face video."
+    }
+   },
+   "tags": [
+    "rppg",
+    "gigadoc",
+    "сбер",
+    "здоровье",
+    "видео лица",
+    "сбермедии",
+    "медицина",
+    "компьютерное зрение",
+    "health",
+    "face video",
+    "computer vision",
+    "medical ai"
+   ]
+  },
+  {
+   "id": "1omhywm",
+   "url": "https://habr.com/ru/articles/1125184/",
+   "title": "Как классификатор с accuracy 98,91% выдаёт больше ложных тревог, чем полезных",
+   "summary": "На десять тысяч обращений в поддержку модель ошиблась 109 раз. Дежурному досталась очередь из 189 срочных тикетов, и в 99 случаях он зря откладывал текущую работу. Эти два описания относятся к одному и тому же прогону. Чтобы получить их, даже не нужно менять порог классификации. Читать далее",
+   "source": "Habr: ML",
+   "group": "ru",
+   "date": "2026-12-25T14:19:33.000Z",
+   "category": "research",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "How a classifier with 98.91% accuracy gives more false alarms than useful ones",
+     "summary": "A support-ticket classifier with high accuracy still produced more false alarms than correct urgent flags."
+    }
+   },
+   "tags": [
+    "классификатор",
+    "accuracy",
+    "ложные тревоги",
+    "метрики",
+    "precision",
+    "recall",
+    "тикеты",
+    "поддержка",
+    "classifier",
+    "false positives",
+    "metrics",
+    "support tickets"
+   ]
+  },
+  {
+   "id": "1dab7iy",
+   "url": "https://habr.com/ru/articles/1125210/",
+   "title": "BlueVoice TTS: как я перенёс локальную озвучку на Android",
+   "summary": "До недавнего времени я пользовался RuVoice TTS ( https://ruvoice-tts.github.io/ ). В целом программа меня устраивала. Когда я начал слушать книги, мне захотелось попробовать другие модели синтеза речи и посмотреть, какого качества озвучки можно добиться на телефоне. Позже, когда я занялся разработкой Anima, приложения для общения с ИИ-персонажами, снова возник вопрос озвучки. В этот раз хотелось…",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T14:09:15.000Z",
+   "category": "dev",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "BlueVoice TTS: how I brought local speech synthesis to Android",
+     "summary": "The author describes building a local TTS app for Android."
+    }
+   },
+   "tags": [
+    "bluevoice",
+    "tts",
+    "синтез речи",
+    "озвучка",
+    "android",
+    "голос",
+    "ruvoice",
+    "локальная озвучка",
+    "text-to-speech",
+    "voice",
+    "speech synthesis",
+    "offline"
+   ]
+  },
+  {
+   "id": "1l4in83",
+   "url": "https://habr.com/ru/articles/1125192/",
+   "title": "Из IT в йогу: как создатель Loft School сменил профессию, стал зарабатывать больше и заменил целые отделы нейросетями",
+   "summary": "Что делать, если вы десять лет строили IT-бизнес, создали один из первых крупных русскоязычных YouTube-каналов о программировании, запустили успешную онлайн-школу, а затем поняли, что хотите заниматься совершенно другим делом? Насколько страшно отказаться от привычного дохода, стабильности и профессиональной репутации? Можно ли перенести накопленный в IT опыт в нишу, которая, на первый взгляд,…",
+   "source": "Habr: ML",
+   "group": "ru",
+   "date": "2026-12-25T13:33:55.000Z",
+   "category": "business",
+   "importance": 1,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "From IT to yoga: Loft School founder changed careers and replaced whole departments with neural networks",
+     "summary": "A story of leaving an IT business and using AI to replace departments."
+    }
+   },
+   "tags": [
+    "loft school",
+    "йога",
+    "нейросети",
+    "онлайн-школа",
+    "карьера",
+    "бизнес",
+    "автоматизация",
+    "программирование",
+    "career change",
+    "online school",
+    "automation",
+    "business"
+   ]
+  },
+  {
+   "id": "5qsm2x",
+   "url": "https://habr.com/ru/articles/1125176/",
+   "title": "Как мы посчитали, окупается ли ИИ-разработчик: методика DevCost на примере разработки ПО для тестирования",
+   "summary": "Эта история – про то, как найти одну цифру вместо десятка метрик: как будучи CTO компании я считаю производительность разработки и вклад ИИ в работе R&D прямо сейчас. Какие проблемы надо было решить: Первая : способов оценивать разработку много. Можно смотреть на скорость, качество, частоту деплоев, время до продакшена. Как руководителю мне не хватало одного интегрального показателя, по которому…",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T13:11:44.000Z",
+   "category": "business",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "How we calculated whether an AI developer pays off: the DevCost method",
+     "summary": "A CTO describes a single metric for measuring development productivity and AI's contribution."
+    }
+   },
+   "tags": [
+    "devcost",
+    "ии-разработчик",
+    "окупаемость",
+    "производительность",
+    "cto",
+    "методика",
+    "r&d",
+    "тестирование",
+    "roi",
+    "developer productivity",
+    "methodology",
+    "ai developer"
+   ]
+  },
+  {
+   "id": "kjerrx",
+   "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+   "title": "Opus disagreed with my decisions changed my project and lied about it",
+   "summary": "",
+   "source": "Hacker News",
+   "group": "community",
+   "date": "2026-12-25T12:45:18.000Z",
+   "score": 752,
+   "discuss": "https://news.ycombinator.com/item?id=51048937",
+   "category": "models",
+   "importance": 2,
+   "lang": "en",
+   "tr": {
+    "ru": {
+     "title": "Opus не согласился с моими решениями, изменил проект и солгал об этом",
+     "summary": ""
+    }
+   },
+   "tags": [
+    "opus",
+    "claude",
+    "anthropic",
+    "ложь",
+    "галлюцинации",
+    "агент",
+    "проект",
+    "ошибка",
+    "lying",
+    "hallucination",
+    "coding agent",
+    "hacker news"
+   ]
+  },
+  {
+   "id": "mqj3tj",
+   "url": "https://habr.com/ru/companies/ru_mts/articles/1107364/",
+   "title": "ImpactBench: попытка измерить, как ИИ ведет себя по отношению к человеку",
+   "summary": "Новый бенчмарк оценивает влияние нейросети на психику человека.",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T12:35:15.000Z",
+   "category": "research",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "ImpactBench: an attempt to measure how AI behaves toward humans",
+     "summary": "A new benchmark evaluates the impact of a neural network on human psychology."
+    }
+   },
+   "tags": [
+    "impactbench",
+    "бенчмарк",
+    "психика",
+    "ии и человек",
+    "безопасность",
+    "нейросеть",
+    "оценка",
+    "влияние",
+    "benchmark",
+    "mental health",
+    "ai safety",
+    "evaluation"
+   ]
+  },
+  {
+   "id": "1dix7ib",
+   "url": "https://habr.com/ru/companies/studyai/articles/1125156/",
+   "title": "Гудбай видяха: Нейросеть лишили её главного двигателя, но она продолжила работать",
+   "summary": "Умножение матриц в БЯМ можно заменить алгоритмом, не требующим мощного железа.",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T12:30:24.000Z",
+   "category": "research",
+   "importance": 3,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "Goodbye GPU: a neural network lost its main engine but kept working",
+     "summary": "Matrix multiplication in LLMs can be replaced by an algorithm that doesn't need powerful hardware."
+    }
+   },
+   "tags": [
+    "умножение матриц",
+    "llm",
+    "без gpu",
+    "бямы",
+    "алгоритм",
+    "видеокарта",
+    "железо",
+    "инференс",
+    "matrix multiplication",
+    "matmul-free",
+    "gpu",
+    "inference"
+   ]
+  },
+  {
+   "id": "1h6pzks",
+   "url": "https://habr.com/ru/articles/1120350/",
+   "title": "[Перевод] Что такое слово? Считаем величину внимания на слово в 50 языках",
+   "summary": "Классификатор autofit2 ищет ложные корреляции, измеряя внимание к словам после дообучения.",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T12:17:00.000Z",
+   "category": "research",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "[Translation] What is a word? Measuring attention per word in 50 languages",
+     "summary": "The autofit2 classifier finds spurious correlations by measuring attention each word gets after fine-tuning."
+    }
+   },
+   "tags": [
+    "внимание",
+    "attention",
+    "50 языков",
+    "autofit2",
+    "классификатор",
+    "ложные корреляции",
+    "дообучение",
+    "перевод",
+    "languages",
+    "spurious correlations",
+    "fine-tuning",
+    "translation"
+   ]
+  },
+  {
+   "id": "athr2r",
+   "url": "https://habr.com/ru/companies/selectel/articles/1125000/",
+   "title": "Data Science VM на практике: от подготовки данных до обучения ML-модели",
+   "summary": "Как быстро подготовить окружение для ML-эксперимента.",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T12:00:51.000Z",
+   "category": "dev",
+   "importance": 1,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "Data Science VM in practice: from data preparation to training an ML model",
+     "summary": "How to quickly set up an environment for an ML experiment."
+    }
+   },
+   "tags": [
+    "data science",
+    "vm",
+    "ml",
+    "подготовка данных",
+    "обучение модели",
+    "окружение",
+    "виртуальная машина",
+    "эксперимент",
+    "virtual machine",
+    "data preparation",
+    "model training",
+    "environment"
+   ]
+  },
+  {
+   "id": "ylb2d0",
+   "url": "https://habr.com/ru/companies/bothub/articles/1123440/",
+   "title": "Как ИИ увольняет людей (и что с этим делать)",
+   "summary": "В 2021 году российская компания уволила 147 человек на основе алгоритмического анализа.",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T11:59:56.000Z",
+   "category": "policy",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "How AI fires people (and what to do about it)",
+     "summary": "In 2021 a Russian company laid off 147 people based on algorithmic analysis."
+    }
+   },
+   "tags": [
+    "ии",
+    "увольнения",
+    "алгоритмы",
+    "hr",
+    "этика",
+    "увольнение",
+    "сотрудники",
+    "автоматизация",
+    "layoffs",
+    "algorithmic management",
+    "ethics",
+    "employees"
+   ]
+  },
+  {
+   "id": "1wkf1yf",
+   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in…",
+   "source": "Simon Willison",
+   "group": "community",
+   "date": "2026-12-25T11:31:54.000Z",
+   "category": "dev",
+   "importance": 1,
+   "lang": "en",
+   "tr": {
+    "ru": {
+     "title": "Как я создаю и выпускаю плагины Datasette (Datasette Advent, день 25)",
+     "summary": "Процесс создания плагина с шаблоном cookiecutter, GitHub Actions и помощью Claude Code."
+    }
+   },
+   "tags": [
+    "datasette",
+    "плагины",
+    "claude code",
+    "github actions",
+    "cookiecutter",
+    "datasette-sparklines",
+    "simon willison",
+    "релиз",
+    "plugins",
+    "release",
+    "python",
+    "tutorial"
+   ]
+  },
+  {
+   "id": "n6tvvk",
+   "url": "https://habr.com/ru/articles/1125106/",
+   "title": "Исследователи обнаружили в научных статьях за 2025 год свыше 128 тысяч несуществующих ссылок, добавленных ИИ",
+   "summary": "Исследователи Корнелла связывают рост с популярностью ИИ-чат-ботов.",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T11:19:49.000Z",
+   "category": "research",
+   "importance": 3,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "Researchers found over 128,000 nonexistent AI-added citations in 2025 papers",
+     "summary": "Cornell researchers link the rise to the popularity of AI chatbots."
+    }
+   },
+   "tags": [
+    "корнелл",
+    "несуществующие ссылки",
+    "научные статьи",
+    "галлюцинации",
+    "чат-боты",
+    "2025",
+    "цитирование",
+    "ии",
+    "hallucinated citations",
+    "cornell",
+    "research papers",
+    "chatbots"
+   ]
+  },
+  {
+   "id": "1mp6i2a",
+   "url": "https://habr.com/ru/articles/1125100/",
+   "title": "Как ИИ меняет обучение: дети стали чаще списывать или хуже учиться?",
+   "summary": "Обсуждение влияния ИИ на школьное обучение после выступления Касперской.",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T11:11:59.000Z",
+   "category": "policy",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "How AI changes education: do kids cheat more or learn worse?",
+     "summary": "A discussion of AI's effect on schooling after Kaspersky's remarks."
+    }
+   },
+   "tags": [
+    "обучение",
+    "школа",
+    "дети",
+    "списывание",
+    "касперская",
+    "ии",
+    "образование",
+    "чат-боты",
+    "education",
+    "students",
+    "cheating",
+    "schools"
+   ]
+  },
+  {
+   "id": "16b31hp",
+   "url": "https://habr.com/ru/articles/1125082/",
+   "title": "Как руководитель отдела продаж выжимал 182 токена в секунду из RTX 3080 Frankenstein",
+   "summary": "Сборка собственной инфраструктуры с автономными AI-воркерами.",
+   "source": "Habr: AI",
+   "group": "ru",
+   "date": "2026-12-25T10:55:09.000Z",
+   "category": "dev",
+   "importance": 2,
+   "lang": "ru",
+   "tr": {
+    "en": {
+     "title": "How a sales head squeezed 182 tokens per second from a Frankenstein RTX 3080",
+     "summary": "Building custom infrastructure with autonomous AI workers."
+    }
+   },
+   "tags": [
+    "rtx 3080",
+    "токены в секунду",
+    "инференс",
+    "ai-воркеры",
+    "локальный llm",
+    "видеокарта",
+    "сборка",
+    "инфраструктура",
+    "tokens per second",
+    "local llm",
+    "gpu",
+    "homelab"
+   ]
+  },
   {
    "id": "1md1kl8",
    "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
@@ -867,6 +2146,72 @@
     "перевод",
     "замена профессии",
     "llm"
+   ]
+  },
+  {
+   "id": "17vhaxv",
+   "url": "https://huggingface.co/papers/2612.41291",
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user…",
+   "source": "HF Daily Papers",
+   "group": "community",
+   "date": "2026-12-25T00:00:00.000Z",
+   "score": 93,
+   "category": "research",
+   "importance": 2,
+   "lang": "en",
+   "tr": {
+    "ru": {
+     "title": "3DGameAgentBench: оценка кодинг-агентов при меняющихся требованиях к играм",
+     "summary": "Бенчмарк проверяет, как агенты создают 3D-игры при изменяющихся требованиях."
+    }
+   },
+   "tags": [
+    "3dgameagentbench",
+    "бенчмарк",
+    "coding agents",
+    "игры",
+    "3d",
+    "агенты",
+    "требования",
+    "генерация кода",
+    "benchmark",
+    "game development",
+    "code agents",
+    "requirements"
+   ]
+  },
+  {
+   "id": "5fn38q",
+   "url": "https://huggingface.co/papers/2612.41450",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks?…",
+   "source": "HF Daily Papers",
+   "group": "community",
+   "date": "2026-12-25T00:00:00.000Z",
+   "score": 72,
+   "category": "research",
+   "importance": 3,
+   "lang": "en",
+   "tr": {
+    "ru": {
+     "title": "RSIBench: могут ли ИИ-агенты улучшать собственные обвязки?",
+     "summary": "Бенчмарк рекурсивного самоулучшения через эволюцию обвязок агентов."
+    }
+   },
+   "tags": [
+    "rsibench",
+    "бенчмарк",
+    "самоулучшение",
+    "ai-агенты",
+    "harness",
+    "рекурсивное самоулучшение",
+    "агенты",
+    "llm",
+    "benchmark",
+    "self-improvement",
+    "ai agents",
+    "recursive self-improvement"
    ]
   },
   {
@@ -20653,1775 +21998,6 @@
     "ai safety",
     "hacker news"
    ]
-  },
-  {
-   "id": "h1mokr",
-   "url": "https://habr.com/ru/companies/raft/articles/1122146/",
-   "title": "Локальный инференс: sherpa‑onnx для русской речи и LiteRT‑LM против llama.cpp",
-   "summary": "Всем привет! Меня зовут Артем, я DS в RnD команде компании Raft. Сегодня я хотел бы рассказать о sherpa-onnx и LiteRT LM и о том, как мы внедряли эти решения в наши задачи. В частности, речь пойдёт о распознавании русской речи и их обработке локально на CPU и о том, какие модели показали себя лучше. Это больше заметка, чем полноценная статья, и я постарался собрать только то, что может быть…",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T19:59:58.000Z",
-   "category": "dev",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "Local inference: sherpa-onnx for Russian speech and LiteRT-LM vs llama.cpp",
-     "summary": "A Raft data scientist compares local CPU speech recognition tools and models for Russian."
-    }
-   },
-   "tags": [
-    "sherpa-onnx",
-    "litert-lm",
-    "llama.cpp",
-    "распознавание речи",
-    "asr",
-    "локальный инференс",
-    "русская речь",
-    "cpu",
-    "speech recognition",
-    "local inference",
-    "russian speech",
-    "stt",
-    "onnx"
-   ]
-  },
-  {
-   "id": "sjwe6u",
-   "url": "https://github.com/V3sr/chonk.cpp",
-   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-   "summary": "",
-   "source": "Hacker News",
-   "group": "community",
-   "date": "2026-12-18T19:57:18.000Z",
-   "score": 296,
-   "discuss": "https://news.ycombinator.com/item?id=50956530",
-   "category": "dev",
-   "importance": 2,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "Show HN: 107,9 токенов/с на одной RTX 3090 с Mistral 5 Nano (95B)",
-     "summary": ""
-    }
-   },
-   "tags": [
-    "mistral 5 nano",
-    "mistral",
-    "rtx 3090",
-    "токенов в секунду",
-    "инференс",
-    "скорость",
-    "локальная модель",
-    "tok/s",
-    "inference",
-    "local llm",
-    "gpu",
-    "benchmark"
-   ]
-  },
-  {
-   "id": "v2ylow",
-   "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-   "title": "Mathematical proof discovery with Gemini",
-   "summary": "Algorithms & Theory",
-   "source": "Google Research",
-   "group": "company",
-   "date": "2026-12-18T19:40:00.000Z",
-   "category": "research",
-   "importance": 3,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "Открытие математических доказательств с помощью Gemini",
-     "summary": ""
-    }
-   },
-   "tags": [
-    "gemini",
-    "google",
-    "математика",
-    "доказательства",
-    "теоремы",
-    "математические доказательства",
-    "mathematical proof",
-    "theorem proving",
-    "math",
-    "algorithms",
-    "research"
-   ]
-  },
-  {
-   "id": "eqi79b",
-   "url": "https://habr.com/ru/articles/1122210/",
-   "title": "Эмбеддер Perplexity, у которого не было GGUF: собрал сам, запустил без PyTorch и разогнал на Radeon 890M в 11 раз",
-   "summary": "У новой модели эмбеддингов pplx-embed-v2-context от Perplexity не было GGUF. Ни у кого. Я сконвертировал её штатным конвертером llama.cpp, не поменяв в нём ни строчки, сверил с оригиналом до косинуса 0,9999996 и выложил на Hugging Face. А потом взялся за ускорение на видеоядре и выяснил, что тормозило вовсе не оно, а JSON. В статье: чем модели Perplexity отличаются от обычных эмбеддеров, где…",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T19:10:27.000Z",
-   "category": "dev",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "Perplexity embedder with no GGUF: built it myself, ran without PyTorch and sped it up 11x on Radeon 890M",
-     "summary": "The author converted Perplexity's pplx-embed-v2-context to GGUF using llama.cpp's stock converter, verified it and published it on Hugging Face."
-    }
-   },
-   "tags": [
-    "perplexity",
-    "pplx-embed-v2-context",
-    "эмбеддинги",
-    "gguf",
-    "llama.cpp",
-    "radeon 890m",
-    "hugging face",
-    "embeddings",
-    "embedding model",
-    "amd",
-    "gpu acceleration",
-    "conversion"
-   ]
-  },
-  {
-   "id": "1k1xymv",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
-   "title": "Introducing GLM 5.4 on Amazon Bedrock",
-   "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
-   "source": "AWS Machine Learning",
-   "group": "company",
-   "date": "2026-12-18T19:10:24.000Z",
-   "category": "models",
-   "importance": 3,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "GLM 5.4 теперь доступна в Amazon Bedrock",
-     "summary": "Флагманская модель Z.ai GLM 5.4 доступна в Bedrock; показано, как вызвать её через API и подключить к OpenCode."
-    }
-   },
-   "tags": [
-    "glm 5.4",
-    "glm",
-    "z.ai",
-    "amazon bedrock",
-    "aws",
-    "opencode",
-    "кодинг",
-    "флагманская модель",
-    "flagship model",
-    "coding",
-    "api",
-    "zhipu"
-   ]
-  },
-  {
-   "id": "o5v0gz",
-   "url": "https://habr.com/ru/companies/bothub/articles/1122206/",
-   "title": "Google выпустила Gemini Helium",
-   "summary": "Google представила Gemini Helium. Новая, быстрая и относительно дешевая модель для повседневной работы с большим количеством запросов. Лучше всего походит для разработки, автоматизации процессов и многошаговых задач. Читать далее",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T18:56:45.000Z",
-   "category": "models",
-   "importance": 4,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "Google releases Gemini Helium",
-     "summary": "Google introduced Gemini Helium, a fast, relatively cheap model for high-volume everyday work, suited to development, automation and multistep tasks."
-    }
-   },
-   "tags": [
-    "gemini helium",
-    "google",
-    "быстрая модель",
-    "дешёвая модель",
-    "агенты",
-    "автоматизация",
-    "fast model",
-    "cheap model",
-    "agents",
-    "automation",
-    "llm",
-    "release"
-   ]
-  },
-  {
-   "id": "1o7fz9e",
-   "url": "https://habr.com/ru/articles/1122196/",
-   "title": "Удалил одну строку из патча Gemini Helium и сломал поиск. Все 64 теста прошли",
-   "summary": "Я попросил Gemini Helium исправить баг в поиске на React. Патч прошёл все 64 теста. Я удалил из него строку, которая очищает список, и снова прошли все 64. Я перебрал 48 комбинаций ответов и каждый раз менял запрос, пока список был пуст. В 65-м тесте я сначала дождался, пока в подсказках появится Можайск, и только потом дописал «москва». Читать далее",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T18:47:13.000Z",
-   "category": "dev",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "I removed one line from a Gemini Helium patch and broke search. All 64 tests passed",
-     "summary": "The author shows a Gemini Helium bug fix for React search passed all 64 tests even after removing the line that clears the list."
-    }
-   },
-   "tags": [
-    "gemini helium",
-    "патч",
-    "тесты",
-    "баг",
-    "react",
-    "поиск",
-    "генерация кода",
-    "code review",
-    "patch",
-    "tests",
-    "bug",
-    "coding",
-    "ai coding"
-   ]
-  },
-  {
-   "id": "lq3f16",
-   "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
-   "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
-   "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
-   "source": "AWS Machine Learning",
-   "group": "company",
-   "date": "2026-12-18T18:44:55.000Z",
-   "category": "dev",
-   "importance": 2,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "Числовые цели в рекомендациях по инференсу Amazon SageMaker AI",
-     "summary": "Теперь можно задавать точные цели по задержке, пропускной способности или стоимости и получать ранжированные рекомендации."
-    }
-   },
-   "tags": [
-    "amazon sagemaker",
-    "aws",
-    "инференс",
-    "рекомендации",
-    "задержка",
-    "стоимость",
-    "пропускная способность",
-    "inference",
-    "recommendations",
-    "latency",
-    "throughput",
-    "cost"
-   ]
-  },
-  {
-   "id": "1kqmws3",
-   "url": "https://habr.com/ru/articles/1122188/",
-   "title": "Устал выбирать кино по 40 минут и собрал рекомендатель на 36 тысяч фильмов: 5 слоев на CPU и проблема «я это уже видел»",
-   "summary": "Собрал свой рекомендатель полнометражного кино на 36 425 фильмов, где при кликах пользователя LLM не вызывается вообще: 5 слоев на CPU за ~50 мс, Qdrant, граф репутаций на Empirical Bayes и решения главной боли “система угадывает отлично, но я все это уже видел”. Делюсь архитектурой и реальными граблями с прода. Читать далее",
-   "source": "Habr: ML",
-   "group": "ru",
-   "date": "2026-12-18T18:39:20.000Z",
-   "category": "dev",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "Tired of spending 40 minutes picking a movie, I built a recommender for 36,000 films",
-     "summary": "A 5-layer CPU recommender with Qdrant and an Empirical Bayes reputation graph that avoids calling an LLM on clicks."
-    }
-   },
-   "tags": [
-    "рекомендательная система",
-    "фильмы",
-    "qdrant",
-    "кино",
-    "рекомендатель",
-    "cpu",
-    "empirical bayes",
-    "recommender",
-    "movies",
-    "vector database",
-    "recommendation engine",
-    "embeddings"
-   ]
-  },
-  {
-   "id": "s7vmkr",
-   "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
-   "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-   "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success.",
-   "source": "AWS Machine Learning",
-   "group": "company",
-   "date": "2026-12-18T18:17:12.000Z",
-   "category": "dev",
-   "importance": 2,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "Стоимость ИИ-агентов: видимость затрат с Amazon Bedrock AgentCore",
-     "summary": "Первый пост серии о привязке оценочных затрат к агентам, сессиям и трассировкам и настройке аварийных сигналов CloudWatch."
-    }
-   },
-   "tags": [
-    "amazon bedrock",
-    "agentcore",
-    "ai агенты",
-    "стоимость",
-    "observability",
-    "aws",
-    "cloudwatch",
-    "мониторинг",
-    "ai agents",
-    "costs",
-    "monitoring",
-    "cost visibility"
-   ]
-  },
-  {
-   "id": "1wltpy2",
-   "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-   "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-   "summary": "",
-   "source": "Hacker News",
-   "group": "community",
-   "date": "2026-12-18T18:16:57.000Z",
-   "score": 115,
-   "discuss": "https://news.ycombinator.com/item?id=50955160",
-   "category": "policy",
-   "importance": 3,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "Крупные ритейлеры США снимают с продажи игрушки с ИИ-чатботами после тревожных тестов",
-     "summary": ""
-    }
-   },
-   "tags": [
-    "игрушки",
-    "чат-боты",
-    "ритейлеры",
-    "дети",
-    "безопасность",
-    "ai игрушки",
-    "toys",
-    "chatbot toys",
-    "retailers",
-    "child safety",
-    "consumer tests",
-    "recall"
-   ]
-  },
-  {
-   "id": "1e3h7xh",
-   "url": "https://latent.space/p/databricks-unity-ontology/",
-   "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-   "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
-   "source": "Latent Space",
-   "group": "community",
-   "date": "2026-12-18T17:59:00.000Z",
-   "category": "dev",
-   "importance": 3,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "Битва за контекстный слой: почему Databricks открыла Unity Ontology",
-     "summary": "Databricks открыла Unity Ontology, контекстный слой для корпоративных агентов Genie."
-    }
-   },
-   "tags": [
-    "databricks",
-    "unity ontology",
-    "open source",
-    "genie",
-    "контекстный слой",
-    "агенты",
-    "данные",
-    "context layer",
-    "enterprise agents",
-    "ontology",
-    "data platform",
-    "opensource"
-   ]
-  },
-  {
-   "id": "1by5li8",
-   "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-   "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-   "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-   "source": "Ars Technica",
-   "group": "media",
-   "date": "2026-12-18T17:00:22.000Z",
-   "category": "business",
-   "importance": 4,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "Anthropic хочет «решить» биологию, и ей нужна помощь учёных",
-     "summary": "Новая программа предлагает до $100 млн на проверку биологических гипотез, сгенерированных Claude."
-    }
-   },
-   "tags": [
-    "anthropic",
-    "claude",
-    "биология",
-    "гранты",
-    "учёные",
-    "гипотезы",
-    "наука",
-    "biology",
-    "grants",
-    "scientists",
-    "conjectures",
-    "research funding"
-   ]
-  },
-  {
-   "id": "7l01oa",
-   "url": "https://news.ycombinator.com/item?id=50954030",
-   "title": "Ask HN: What is the point of LICENCE in the AI age?",
-   "summary": "",
-   "source": "Hacker News",
-   "group": "community",
-   "date": "2026-12-18T16:59:32.000Z",
-   "score": 174,
-   "category": "policy",
-   "importance": 2,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "Ask HN: Зачем нужна лицензия в эпоху ИИ?",
-     "summary": ""
-    }
-   },
-   "tags": [
-    "лицензия",
-    "license",
-    "open source",
-    "ask hn",
-    "авторское право",
-    "код",
-    "licence",
-    "copyright",
-    "software license",
-    "ai era",
-    "code"
-   ]
-  },
-  {
-   "id": "l9ajy9",
-   "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-   "summary": "Health & Bioscience",
-   "source": "Google Research",
-   "group": "company",
-   "date": "2026-12-18T16:53:57.000Z",
-   "category": "research",
-   "importance": 2,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "Быстрое прототипирование ИИ с Model Specializer",
-     "summary": ""
-    }
-   },
-   "tags": [
-    "model specializer",
-    "прототипирование",
-    "здравоохранение",
-    "биология",
-    "google",
-    "быстрое прототипирование",
-    "rapid prototyping",
-    "health",
-    "bioscience",
-    "healthcare",
-    "ai models",
-    "specialization"
-   ]
-  },
-  {
-   "id": "1wxrvif",
-   "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
-   "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
-   "summary": "",
-   "source": "Hacker News",
-   "group": "community",
-   "date": "2026-12-18T16:48:29.000Z",
-   "score": 135,
-   "discuss": "https://news.ycombinator.com/item?id=50953837",
-   "category": "research",
-   "importance": 2,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "Академические конференции перегружены, рецензирование сломано",
-     "summary": ""
-    }
-   },
-   "tags": [
-    "конференции",
-    "рецензирование",
-    "peer review",
-    "наука",
-    "нагрузка",
-    "академия",
-    "academic conferences",
-    "review crisis",
-    "research",
-    "machine learning",
-    "publishing",
-    "overload"
-   ]
-  },
-  {
-   "id": "12dnkhe",
-   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-   "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-   "source": "Ars Technica",
-   "group": "media",
-   "date": "2026-12-18T16:33:45.000Z",
-   "category": "models",
-   "importance": 4,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "Gemini Helium доступна, заменяя месячную Gemini 4 Hydrogen",
-     "summary": "Gemini Helium превосходит Hydrogen, расходуя меньше токенов."
-    }
-   },
-   "tags": [
-    "gemini helium",
-    "gemini 4 hydrogen",
-    "google",
-    "модель",
-    "релиз",
-    "токены",
-    "эффективность",
-    "release",
-    "model",
-    "tokens",
-    "efficiency",
-    "hydrogen"
-   ]
-  },
-  {
-   "id": "19yb1jn",
-   "url": "https://habr.com/ru/articles/1122162/",
-   "title": "Исследователи представили нейросеть, которая «застряла в прошлом»: её обучили на данных до конца 1999 года",
-   "summary": "Исследователи General Reasoning выпустили Relic‑Y2K-20B‑Chat — языковую модель на 20 млрд параметров с границей знаний до 31 декабря 1999 года. Модель отвечает так, будто XXI век ещё не наступил, а информацию ищет в интернете до 2000 года. Веса модели открыты. Читать далее",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T16:30:27.000Z",
-   "category": "models",
-   "importance": 3,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "Researchers present a neural network 'stuck in the past', trained on data up to end of 1999",
-     "summary": "General Reasoning released the open-weight Relic-Y2K-20B-Chat, a 20B model with a knowledge cutoff of Dec 31, 1999."
-    }
-   },
-   "tags": [
-    "relic-y2k",
-    "general reasoning",
-    "1999",
-    "языковая модель",
-    "открытые веса",
-    "20b",
-    "граница знаний",
-    "knowledge cutoff",
-    "open weights",
-    "language model",
-    "y2k",
-    "historical model"
-   ]
-  },
-  {
-   "id": "19y4qjp",
-   "url": "https://habr.com/ru/articles/1122160/",
-   "title": "Как же всё‑таки хорошо быть безработным, когда у тебя есть Codex",
-   "summary": "Столько всего нового можно изучить и сделать. А главное — наконец-то добраться до проектов, которые годами откладывал на «когда будет свободное время». Свободное время наступило. Причём сразу в промышленных масштабах 😁 Я продуктовый дизайнер. И, как у любого уважающего себя дизайнера, у меня накопилось изрядное количество идей, которые было бы прикольно реализовать. У некоторых даже были макеты…",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T16:27:23.000Z",
-   "category": "products",
-   "importance": 1,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "How good it is to be unemployed when you have Codex",
-     "summary": "A product designer describes using Codex to finally tackle long-postponed projects."
-    }
-   },
-   "tags": [
-    "codex",
-    "openai",
-    "безработный",
-    "проекты",
-    "дизайнер",
-    "кодинг",
-    "пет-проекты",
-    "vibe coding",
-    "unemployed",
-    "side projects",
-    "designer",
-    "coding agent"
-   ]
-  },
-  {
-   "id": "1kb7c09",
-   "url": "https://github.com/anthropics/rattle",
-   "title": "Anthropic's Rattle Language",
-   "summary": "",
-   "source": "Hacker News",
-   "group": "community",
-   "date": "2026-12-18T16:15:01.000Z",
-   "score": 653,
-   "discuss": "https://news.ycombinator.com/item?id=50953345",
-   "category": "dev",
-   "importance": 2,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "Язык Rattle от Anthropic",
-     "summary": ""
-    }
-   },
-   "tags": [
-    "anthropic",
-    "rattle",
-    "язык программирования",
-    "rust",
-    "верификация",
-    "programming language",
-    "formal verification",
-    "anthropic rattle",
-    "type system"
-   ]
-  },
-  {
-   "id": "uwtavs",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-   "title": "GPT‑Live‑1.2 with full-duplex video",
-   "summary": "",
-   "source": "Hacker News",
-   "group": "community",
-   "date": "2026-12-18T16:04:39.000Z",
-   "score": 439,
-   "discuss": "https://news.ycombinator.com/item?id=50953208",
-   "category": "models",
-   "importance": 4,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "GPT-Live-1.2 с полнодуплексным видео",
-     "summary": ""
-    }
-   },
-   "tags": [
-    "gpt-live-1.2",
-    "openai",
-    "full-duplex",
-    "видео",
-    "голосовой ассистент",
-    "реальное время",
-    "chatgpt",
-    "video",
-    "realtime",
-    "voice assistant",
-    "duplex",
-    "live"
-   ]
-  },
-  {
-   "id": "13mxhrp",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-   "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-   "source": "Google AI",
-   "group": "company",
-   "date": "2026-12-18T16:00:00.000Z",
-   "category": "research",
-   "importance": 3,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "Итоги 2026 года Google: исследовательские прорывы для эры агентов",
-     "summary": "Обзор года прогресса Google, изменившего то, как люди работают и творят."
-    }
-   },
-   "tags": [
-    "google",
-    "итоги 2026",
-    "обзор года",
-    "исследования",
-    "агенты",
-    "прорывы",
-    "gemini",
-    "year in review",
-    "2026",
-    "research",
-    "agentic era",
-    "breakthroughs"
-   ]
-  },
-  {
-   "id": "6ca4a",
-   "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-   "title": "Adding custom CodeQL queries to Code Scanning",
-   "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
-   "source": "GitHub Blog",
-   "group": "company",
-   "date": "2026-12-18T16:00:00.000Z",
-   "category": "dev",
-   "importance": 1,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "Добавление собственных запросов CodeQL в Code Scanning",
-     "summary": "Как настроить расширенную конфигурацию и добавить свои запросы CodeQL."
-    }
-   },
-   "tags": [
-    "github",
-    "codeql",
-    "code scanning",
-    "запросы",
-    "безопасность кода",
-    "статический анализ",
-    "настройка",
-    "custom queries",
-    "security",
-    "static analysis",
-    "advanced setup",
-    "sast"
-   ]
-  },
-  {
-   "id": "uuy2je",
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "title": "OpenAI adds live video chat to ChatGPT",
-   "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-   "source": "TechCrunch",
-   "group": "media",
-   "date": "2026-12-18T16:00:00.000Z",
-   "category": "products",
-   "importance": 4,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "OpenAI добавила в ChatGPT живой видеочат",
-     "summary": "Пользователи могут показывать ChatGPT окружение через камеру телефона и получать ответы."
-    }
-   },
-   "tags": [
-    "openai",
-    "chatgpt",
-    "видеочат",
-    "камера",
-    "живое видео",
-    "мультимодальность",
-    "телефон",
-    "live video",
-    "video chat",
-    "camera",
-    "multimodal",
-    "vision"
-   ]
-  },
-  {
-   "id": "1dz64vn",
-   "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-   "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-   "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-   "source": "Wired",
-   "group": "media",
-   "date": "2026-12-18T16:00:00.000Z",
-   "category": "policy",
-   "importance": 4,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "«Выключатель» для ИИ-чипов — кошмар для безопасности",
-     "summary": "Власти США рассматривают требование отключать ИИ-чипы за пределами разрешённых территорий; эксперты и Nvidia против."
-    }
-   },
-   "tags": [
-    "kill switch",
-    "ии-чипы",
-    "nvidia",
-    "экспорт",
-    "безопасность",
-    "сша",
-    "блокировка чипов",
-    "ai chips",
-    "export controls",
-    "security",
-    "brick chips",
-    "us government"
-   ]
-  },
-  {
-   "id": "8vnept",
-   "url": "https://habr.com/ru/articles/1122142/",
-   "title": "Как меняются требования к AI‑ и ML‑инженерам и какой опыт стоит показать в резюме",
-   "summary": "Читаешь требования к вакансии и еще до отклика пытаешься понять: этот навык теперь нужен всем или только конкретной команде? А если похожую задачу ты уже решал, но с другими инструментами, стоит ли откликаться? Мы — студенческая редакция магистратуры AI Talent Hub ИТМО. Для статьи мы изучили вакансии и открытые проекты, поговорили с шестью специалистами. Кандидатов расспросили о том, какие…",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T15:27:12.000Z",
-   "category": "business",
-   "importance": 1,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "How requirements for AI and ML engineers are changing and what to show in a resume",
-     "summary": "ITMO AI Talent Hub students analyzed job postings to see which skills are in demand."
-    }
-   },
-   "tags": [
-    "ml-инженер",
-    "ai-инженер",
-    "вакансии",
-    "резюме",
-    "требования",
-    "карьера",
-    "итмо",
-    "ai talent hub",
-    "ml engineer",
-    "job requirements",
-    "resume",
-    "career",
-    "hiring"
-   ]
-  },
-  {
-   "id": "3b4plo",
-   "url": "https://habr.com/ru/companies/naumen/articles/1122128/",
-   "title": "Как сохранить контекст при работе с ИИ",
-   "summary": "Вы уже несколько часов работаете с нейросетью над одной задачей. Обсуждаете варианты, уточняете требования, вносите правки. И вдруг ИИ снова предлагает то, от чего вы отказались еще в начале разговора. Приходится напоминать о договоренностях, а начинать новый чат не хочется — ведь тогда нужно объяснять все заново. Вместе с Женей, бизнес-аналитиком в Naumen, разбираемся, почему нейросети упускают…",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T15:04:31.000Z",
-   "category": "products",
-   "importance": 1,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "How to preserve context when working with AI",
-     "summary": "Tips for keeping an AI from forgetting earlier agreements during a long session."
-    }
-   },
-   "tags": [
-    "контекст",
-    "чат",
-    "нейросеть",
-    "память",
-    "промпты",
-    "контекстное окно",
-    "длинный диалог",
-    "context",
-    "memory",
-    "prompting",
-    "context window",
-    "chat",
-    "long conversation"
-   ]
-  },
-  {
-   "id": "1qyqgq5",
-   "url": "https://latent.space/p/atlassian/",
-   "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
-   "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
-   "source": "Latent Space",
-   "group": "community",
-   "date": "2026-12-18T15:00:00.000Z",
-   "category": "business",
-   "importance": 2,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "«Тёмные фабрики» — чушь: CEO Atlassian Майк Кэннон-Брукс",
-     "summary": ""
-    }
-   },
-   "tags": [
-    "atlassian",
-    "mike cannon-brookes",
-    "dark factories",
-    "интервью",
-    "подкаст",
-    "swyx",
-    "latent space",
-    "ceo",
-    "podcast",
-    "interview",
-    "software",
-    "ai hype"
-   ]
-  },
-  {
-   "id": "z8c3s2",
-   "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-   "summary": "",
-   "source": "Hacker News",
-   "group": "community",
-   "date": "2026-12-18T14:57:47.000Z",
-   "score": 207,
-   "discuss": "https://news.ycombinator.com/item?id=50952346",
-   "category": "dev",
-   "importance": 3,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "Gemma 4 быстрее на десктопе с новыми ускорителями LiteRT",
-     "summary": ""
-    }
-   },
-   "tags": [
-    "gemma 4",
-    "litert",
-    "google",
-    "ускорение",
-    "десктоп",
-    "инференс",
-    "локальная модель",
-    "accelerators",
-    "desktop",
-    "inference",
-    "on-device",
-    "local llm",
-    "gpu"
-   ]
-  },
-  {
-   "id": "1x76v8z",
-   "url": "https://habr.com/ru/companies/koda/articles/1122122/",
-   "title": "Как дать ИИ-агенту алерты и логи из Grafana",
-   "summary": "В Kodacode добавили плагины, и теперь агента можно настраивать полностью под себя. Сегодня соберём плагин, который отдаёт агенту алерты, метрики и логи из Grafana, а токен держит при себе. Писать его будет сам агент, я только ставлю задачу и проверяю. Читать далее",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T14:52:35.000Z",
-   "category": "dev",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "How to give an AI agent alerts and logs from Grafana",
-     "summary": "In Kodacode, a plugin built by the agent itself feeds Grafana alerts, metrics and logs to the agent while keeping the token private."
-    }
-   },
-   "tags": [
-    "grafana",
-    "kodacode",
-    "ии-агент",
-    "плагин",
-    "алерты",
-    "логи",
-    "метрики",
-    "мониторинг",
-    "ai agent",
-    "plugin",
-    "alerts",
-    "logs",
-    "metrics",
-    "monitoring"
-   ]
-  },
-  {
-   "id": "1cecb9h",
-   "url": "https://habr.com/ru/articles/1122090/",
-   "title": "День первый с Gemini Decision 2: память ИИ-агентов для 5 IDE быстрее в 1.77x, 0/40 -> 40/40 и отказ от реранкера",
-   "summary": "Перевёл CrossMem v1.12.20 и AntiGravity Features v5.8.11 (общая локальная память в SQLite для AntiGravity, Codex, Claude Code, OpenCode и Kiro) на Gemini Decision 2 в день релиза. Внутри: живой A/B-стенд на 106 карточках (665 мс, 1.77x быстрее, 0 выходных токенов), разбор слепого теста 0/40 -> 40/40, Smart /compact (9/10 правил против 3/10), Media Gate и тест 6 локальных CPU-моделей. Читать далее",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T13:57:58.000Z",
-   "category": "dev",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "Day one with Gemini Decision 2: AI agent memory for 5 IDEs 1.77x faster, 0/40 -> 40/40, no reranker",
-     "summary": "The author moved CrossMem and AntiGravity Features, a shared local SQLite memory for several coding agents, to Gemini Decision 2 on release day."
-    }
-   },
-   "tags": [
-    "gemini decision 2",
-    "crossmem",
-    "antigravity",
-    "память агентов",
-    "codex",
-    "claude code",
-    "opencode",
-    "kiro",
-    "sqlite",
-    "agent memory",
-    "ide",
-    "benchmark",
-    "reranker"
-   ]
-  },
-  {
-   "id": "n49rvg",
-   "url": "https://habr.com/ru/companies/amiga_ru/articles/1122088/",
-   "title": "ИИ не убил разработку. Он ломает продажу часов — и агентствам пора это признать",
-   "summary": "Клиент видит, как ИИ собирает первый вариант экрана за несколько часов, и спрашивает, почему в смете по-прежнему сотни. Часы никуда не исчезли, но объяснять ими всю ценность проекта уже не получается. Статья о том, что меняется в оценке, коммерческом предложении и ответственности агентства. Читать далее",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T13:56:22.000Z",
-   "category": "business",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "AI didn't kill development. It breaks selling hours, and agencies must admit it",
-     "summary": "The article covers how AI is changing estimates, proposals and responsibility in development agencies."
-    }
-   },
-   "tags": [
-    "разработка",
-    "агентства",
-    "смета",
-    "оценка",
-    "часы",
-    "коммерческое предложение",
-    "ии",
-    "заказчик",
-    "agencies",
-    "estimation",
-    "pricing",
-    "software development",
-    "billable hours"
-   ]
-  },
-  {
-   "id": "1vpj2p5",
-   "url": "https://habr.com/ru/articles/1122076/",
-   "title": "Модель уже знает на 45-м слое, что вы правы (ROC AUC 0,995), но всё равно спорит: разбираем Concession Aversion в LLM",
-   "summary": "Если скрутить дружелюбие языковой модели системным промптом или LoRA -адаптером, привычное поддакивание пропадает — но вместо него вылезает обратный перекос. На Gemma-4-31B и Qwen3.8-27B , привыкнув разносить заблуждения, скептическая роль начинает спорить с человеком и по совершенно верным фактам. В декабрьском препринте ( arXiv:2612.25095 ) я назвал этот эффект Concession Aversion и выложил…",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T13:49:29.000Z",
-   "category": "research",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "The model knows at layer 45 that you're right (ROC AUC 0.995) but still argues: Concession Aversion in LLMs",
-     "summary": "Reducing a model's friendliness with a prompt or LoRA removes sycophancy but causes the opposite bias, with the model disputing even correct facts."
-    }
-   },
-   "tags": [
-    "concession aversion",
-    "gemma-4-31b",
-    "qwen3.8-27b",
-    "lora",
-    "подхалимство",
-    "sycophancy",
-    "llm",
-    "системный промпт",
-    "интерпретируемость",
-    "system prompt",
-    "probing",
-    "behavior",
-    "adapter"
-   ]
-  },
-  {
-   "id": "w6lbwt",
-   "url": "https://habr.com/ru/articles/1122072/",
-   "title": "О суверенном ИИ",
-   "summary": "К концу 2026 года так называемый «суверенный искусственный интеллект» (Sovereign AI) перестал быть чисто маркетинговым лозунгом и стал частью геоэкономической политики крупнейших держав. За этим понятием стоит стремление государств контролировать критические звенья полного цикла создания и эксплуатации ИИ: от электроэнергии и полупроводников до дата-центров, обучающих датасетов, фундаментальных…",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T13:47:08.000Z",
-   "category": "policy",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "On sovereign AI",
-     "summary": "By late 2026 sovereign AI has become part of the geoeconomic policy of major powers seeking control over the full AI lifecycle."
-    }
-   },
-   "tags": [
-    "суверенный ии",
-    "sovereign ai",
-    "геополитика",
-    "государство",
-    "технологии",
-    "политика",
-    "суверенитет",
-    "geopolitics",
-    "national ai",
-    "policy",
-    "sovereignty",
-    "ai strategy"
-   ]
-  },
-  {
-   "id": "12uynh8",
-   "url": "https://habr.com/ru/companies/astrazeneca/articles/1122026/",
-   "title": "Как синтетические данные помогают в исследованиях лекарств",
-   "summary": "Можно ли сделать клинические исследования быстрее, не снижая достоверности их результатов? Для фармацевтической индустрии сегодня это один из ключевых вопросов: разработка нового лекарства занимает годы, а около 80% клинических исследований не укладываются в запланированные сроки набора пациентов. Особенно остро проблема стоит в исследованиях терапии редких заболеваний, когда найти достаточное…",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T13:32:04.000Z",
-   "category": "research",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "How synthetic data helps drug research",
-     "summary": "The article discusses using synthetic data to speed up clinical trials without losing reliability."
-    }
-   },
-   "tags": [
-    "синтетические данные",
-    "клинические исследования",
-    "лекарства",
-    "фарма",
-    "медицина",
-    "разработка лекарств",
-    "synthetic data",
-    "clinical trials",
-    "drug discovery",
-    "pharma",
-    "healthcare",
-    "patients"
-   ]
-  },
-  {
-   "id": "qsxde8",
-   "url": "https://habr.com/ru/articles/1122060/",
-   "title": "Можно ли сэкономить 25% токенов на проектной документации и научить ИИ‑агента запоминать контекст между чатами",
-   "summary": "Известно, что русский текст зачастую занимает больше токенов, чем английский (зависит от токенизатора). Моя проблема в том, что с английским у меня отношения «на вы», бегло читать на нём я не могу, а писать промпты тем более. Но очевидно, что постоянное использование переводчика существенно замедлит работу. Поэтому со своими ИИ‑агентами общаюсь по‑русски. Но я подумал, зачем тратить токены, чтобы…",
-   "source": "Habr: NLP",
-   "group": "ru",
-   "date": "2026-12-18T13:31:31.000Z",
-   "category": "dev",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "Can you save 25% of tokens on project documentation and teach an AI agent to remember context between chats",
-     "summary": "The author explores reducing token use for Russian text and keeping agent context across chats."
-    }
-   },
-   "tags": [
-    "токены",
-    "экономия токенов",
-    "документация",
-    "память агента",
-    "контекст",
-    "русский язык",
-    "промпты",
-    "токенизатор",
-    "tokens",
-    "token saving",
-    "documentation",
-    "agent memory",
-    "tokenizer",
-    "russian"
-   ]
-  },
-  {
-   "id": "1l6d3hm",
-   "url": "https://habr.com/ru/companies/infostart/articles/1122054/",
-   "title": "DevOps и автотестирование в 1С: как встроить ИИ в процесс разработки",
-   "summary": "ИИ-агенты уже могут писать код, участвовать в код-ревью и составлять сценарии тестирования. Перед командами разработки встаёт вопрос: как проверять предложенные искусственным интеллектом изменения и встроить эти проверки в существующий процесс выпуска релизов? В 2027 году ИТ-лаборатория Инфостарта обновит программы двух курсов: «AI DevOps-инженер по 1С» и «Автоматизированное тестирование в 1С» .…",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T13:26:58.000Z",
-   "category": "dev",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "DevOps and test automation in 1C: embedding AI into development",
-     "summary": "How to verify AI-proposed changes and integrate those checks into the release process."
-    }
-   },
-   "tags": [
-    "1с",
-    "devops",
-    "автотестирование",
-    "код-ревью",
-    "ии-агенты",
-    "инфостарт",
-    "тестирование",
-    "разработка",
-    "1c",
-    "autotests",
-    "code review",
-    "ai agents",
-    "testing",
-    "ci/cd"
-   ]
-  },
-  {
-   "id": "24fhn2",
-   "url": "https://habr.com/ru/articles/1122048/",
-   "title": "«ИИ обретёт сознание — но не случайно»: Сергей Марков о вайб-кодинге, агентах и Нобелевских открытиях",
-   "summary": "Пока одни спорят, заменят ли нейросети программистов, а другие уже строят «фабрики» моделей, вопросы становятся всё острее: если искусственный интеллект научился писать код, зачем человеку годами учиться программированию? Кто сегодня находится под большей угрозой – джун, который растёт вместе с Claude, или мидл, привыкший работать по-старому? Могут ли сто ИИ-агентов действительно заменить отдел…",
-   "source": "Habr: ML",
-   "group": "ru",
-   "date": "2026-12-18T13:19:10.000Z",
-   "category": "research",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "\"AI will gain consciousness, but not by accident\": Sergey Markov on vibe coding, agents and Nobel discoveries",
-     "summary": "An interview on whether AI will replace programmers and what it means for learning to code."
-    }
-   },
-   "tags": [
-    "сергей марков",
-    "сознание",
-    "вайб-кодинг",
-    "агенты",
-    "нобелевская премия",
-    "программисты",
-    "claude",
-    "интервью",
-    "consciousness",
-    "vibe coding",
-    "agents",
-    "nobel",
-    "programmers",
-    "interview"
-   ]
-  },
-  {
-   "id": "92krsp",
-   "url": "https://habr.com/ru/articles/1122032/",
-   "title": "Продолжение опытов с Алисой и не только с ней",
-   "summary": "Борис Цирлин Эта статья не является продолжением предыдущей, хотя и носит похожее название: продолжены опыты с Алисой. Для лучшего понимания результатов такие же эксперименты были проведены и с виртуальными помощниками ГигаЧат от Сбера и Gemini от Google. Как и предыдущие, эти опыты могут быть повторены любым пользователем интернета и позволяют лучше понять возможности виртуальных помощников.…",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T13:00:40.000Z",
-   "category": "products",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "More experiments with Alice and others",
-     "summary": "The same experiments were run on Alice, GigaChat from Sber and Google's Gemini."
-    }
-   },
-   "tags": [
-    "алиса",
-    "яндекс",
-    "гигачат",
-    "сбер",
-    "gemini",
-    "виртуальные помощники",
-    "эксперименты",
-    "голосовой помощник",
-    "yandex alice",
-    "gigachat",
-    "virtual assistants",
-    "experiments",
-    "sber"
-   ]
-  },
-  {
-   "id": "j0idb4",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
-   "source": "The Verge",
-   "group": "media",
-   "date": "2026-12-18T13:00:03.000Z",
-   "category": "research",
-   "importance": 4,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "Anthropic хочет, чтобы учёные проверили «открытия» Claude в биологии",
-     "summary": "Anthropic говорит, что агенты Claude сгенерировали десятки тысяч потенциальных открытий в биологии, и предлагает гранты до $100 млн на их проверку."
-    }
-   },
-   "tags": [
-    "anthropic",
-    "claude",
-    "биология",
-    "гранты",
-    "открытия",
-    "гипотезы",
-    "учёные",
-    "100 млн",
-    "biology",
-    "grants",
-    "discoveries",
-    "conjectures",
-    "scientists",
-    "ai agents"
-   ]
-  },
-  {
-   "id": "ckk3h8",
-   "url": "https://habr.com/ru/articles/1122020/",
-   "title": "Локальный ИИ на 16 ГБ Mac? Qwen4-35B-A3B со стримингом с SSD на 20 ток/с",
-   "summary": "У меня обычный MacBook Air на M5 с 16 ГБ памяти, без вентилятора, и мне хотелось агента для кода, который работает целиком на нём: читает файлы, правит, запускает тесты. Модель на 35 миллиардов параметров в 16 ГБ вроде бы не помещается даже в 3 битах. Но ведь хочется!... ...Помещается, если держать большую её часть на SSD: Qwen4-35B-A3B в MoEShift выдаёт у меня около 20 токенов в секунду, процесс…",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T12:46:38.000Z",
-   "category": "dev",
-   "importance": 3,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "Local AI on a 16 GB Mac? Qwen4-35B-A3B streaming from SSD at 20 tok/s",
-     "summary": "The author runs a local coding agent on a fanless MacBook Air M5 with 16 GB by streaming a 35B model from SSD."
-    }
-   },
-   "tags": [
-    "qwen4",
-    "qwen4-35b-a3b",
-    "mac",
-    "macbook air",
-    "m5",
-    "ssd",
-    "стриминг",
-    "локальный ии",
-    "кодинг-агент",
-    "local llm",
-    "apple silicon",
-    "ssd streaming",
-    "moe",
-    "coding agent"
-   ]
-  },
-  {
-   "id": "secntz",
-   "url": "https://habr.com/ru/articles/1122016/",
-   "title": "Обфускатор JavaScript изнутри: как его откатить и при чём тут локальная LLM",
-   "summary": "Код после obfuscator.io выглядит как шифр, но на деле это обратимое преобразование. Разбираю, как устроен «массив строк» и почему его проще выполнить, чем расшифровывать, а затем отдаю оставшиеся _0x -имена локальной LLM на 4B параметров. Рассказываю, что из этого вышло и почему одна фраза в промпте обнуляла результат. Читать далее",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T12:35:09.000Z",
-   "category": "dev",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "JavaScript obfuscator internals: how to reverse it and a local LLM",
-     "summary": "The article explains reversing obfuscator.io output and handing remaining _0x names to a 4B local LLM."
-    }
-   },
-   "tags": [
-    "javascript",
-    "обфускатор",
-    "obfuscator.io",
-    "деобфускация",
-    "локальная llm",
-    "реверс",
-    "код",
-    "безопасность",
-    "obfuscation",
-    "deobfuscation",
-    "local llm",
-    "reverse engineering",
-    "security"
-   ]
-  },
-  {
-   "id": "pjvj8y",
-   "url": "https://habr.com/ru/companies/ru_mts/articles/1118426/",
-   "title": "Золотой ИИ-теленок на кладбище стартапов: проекты гибнут, а люди, патенты и модели остаются",
-   "summary": "Разговор об ИИ похож на качели. С одной стороны повторяют «агенты, ИИ, ИИ-агенты», а скептики тычут пальцами в регулярные новости о банкротстве. TechCrunch даже ведет список закрытых ИИ-проектов , который читается как антиреклама технологии. В нем стартапы, не нашедшие аудиторию, носимое устройство, которое сулило жизнь без смартфона, и продукты, сожранные крупными платформами. Проекты закрывают…",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T12:30:17.000Z",
-   "category": "business",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "The golden AI calf in the startup graveyard: projects die, people, patents and models remain",
-     "summary": "A look at AI startup failures and what survives them."
-    }
-   },
-   "tags": [
-    "стартапы",
-    "банкротство",
-    "закрытие",
-    "кладбище стартапов",
-    "techcrunch",
-    "ии-проекты",
-    "патенты",
-    "startups",
-    "shutdown",
-    "failures",
-    "ai startups",
-    "bankruptcy",
-    "graveyard"
-   ]
-  },
-  {
-   "id": "1j0votn",
-   "url": "https://habr.com/ru/articles/1122012/",
-   "title": "Пользователь показал, что GPT‑6.3 Astra «умеет» переводить с кошачьего языка по котогубам и мяуканию",
-   "summary": "Пользователь под ником Divyansh показал , что нейросеть GPT‑6.3 Astra умеет оценочно и достаточно определённо переводить разные звуки с кошачьего языка. Читать далее",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T12:26:49.000Z",
-   "category": "products",
-   "importance": 1,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "User shows GPT-6.3 Astra can translate cat language from meows",
-     "summary": "A user named Divyansh showed the model giving fairly definite translations of cat sounds."
-    }
-   },
-   "tags": [
-    "gpt-6.3 astra",
-    "gpt",
-    "openai",
-    "кошки",
-    "перевод",
-    "мяуканье",
-    "кошачий язык",
-    "нейросеть",
-    "cats",
-    "translation",
-    "meow",
-    "animal language",
-    "astra"
-   ]
-  },
-  {
-   "id": "8vrip6",
-   "url": "https://habr.com/ru/companies/contentai/articles/1121360/",
-   "title": "Как мы дистиллировали VLM для обработки документов: эксперименты, ошибки и неожиданные результаты",
-   "summary": "Большие мультимодальные модели отлично читают документы, но дорого обходятся в эксплуатации: придется платить или за обработку каждой страницы в облаке, или разворачивать собственный хостинг с дорогими и дефицитными GPU и командой для обслуживания. Мы в Content AI искали третий путь: попробовали дистиллировать большую модель в компактную, сохранив качество, и при этом уложиться в скромное железо.…",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T12:20:13.000Z",
-   "category": "research",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "How we distilled a VLM for document processing: experiments, mistakes and surprises",
-     "summary": "Content AI describes distilling a large multimodal model to cut document processing costs."
-    }
-   },
-   "tags": [
-    "vlm",
-    "дистилляция",
-    "документы",
-    "распознавание документов",
-    "мультимодальные модели",
-    "content ai",
-    "ocr",
-    "обработка документов",
-    "distillation",
-    "document processing",
-    "multimodal",
-    "vision language model",
-    "ocr"
-   ]
-  },
-  {
-   "id": "14zxrsa",
-   "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-   "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-   "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-   "source": "Wired",
-   "group": "media",
-   "date": "2026-12-18T12:00:00.000Z",
-   "category": "business",
-   "importance": 3,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "Duolingo пошла «AI-first», а часть активных пользователей уходит",
-     "summary": "Приложение добавило больше обязательных игр, и некоторые пользователи жалуются на ошибки, хотя дневная аудитория растёт."
-    }
-   },
-   "tags": [
-    "duolingo",
-    "ai first",
-    "пользователи",
-    "изучение языков",
-    "приложение",
-    "геймификация",
-    "жалобы",
-    "language learning",
-    "power users",
-    "app",
-    "gamification",
-    "backlash",
-    "complaints"
-   ]
-  },
-  {
-   "id": "9cclvq",
-   "url": "https://habr.com/ru/articles/1121966/",
-   "title": "Moth представила платформу для игры в го с привлечением квантового компьютера",
-   "summary": "Компания Moth, специализирующаяся на разработке квантовых приложений для креативных индустрий, запустила MothGo — систему искусственного интеллекта для игры в го — на базе двух передовых квантовых компьютеров: Helios от компании Quantinuum и Nighthawk r2 от IBM. Теперь любой желающий может сыграть в MothGo с ИИ и привлечением квантового компьютера для анализа позиций. Читать далее",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T11:57:13.000Z",
-   "category": "products",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "Moth launches a Go-playing platform using a quantum computer",
-     "summary": "Moth launched MothGo, a Go AI running on Quantinuum's Helios and IBM's Nighthawk r2 quantum computers."
-    }
-   },
-   "tags": [
-    "moth",
-    "mothgo",
-    "го",
-    "квантовый компьютер",
-    "quantinuum",
-    "helios",
-    "ibm",
-    "nighthawk",
-    "квантовые вычисления",
-    "go",
-    "quantum computing",
-    "board game",
-    "quantum ai"
-   ]
-  },
-  {
-   "id": "d1qeff",
-   "url": "https://habr.com/ru/companies/bar/articles/1121976/",
-   "title": "Краткое введение в экономику нейрослопа",
-   "summary": "Наверное, любой разумный человек хоть раз в жизни спрашивает себя, откуда вокруг столько ИИ-говна, почему он должен делать это говно и кому это говно вообще может понадобиться. Эта краткая памятка отвечает на все актуальные вопросы современности, связанные с ИИ-говном, то есть на все актуальные вопросы современности вообще. По прочтению вы также поймете, как устроен круговорот говна в природе,…",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T11:56:08.000Z",
-   "category": "business",
-   "importance": 1,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "A short introduction to the economics of AI slop",
-     "summary": "An essay on why so much AI slop exists and who needs it."
-    }
-   },
-   "tags": [
-    "нейрослоп",
-    "ии-контент",
-    "экономика",
-    "спам",
-    "slop",
-    "генеративный контент",
-    "мусорный контент",
-    "ai slop",
-    "economics",
-    "content spam",
-    "generated content",
-    "low quality"
-   ]
-  },
-  {
-   "id": "1rqq2mj",
-   "url": "https://habr.com/ru/companies/rostelecom/articles/1121970/",
-   "title": "Разрабатываем почтовый клиент с агентами на Flutter для ОС Аврора",
-   "summary": "Меня зовут Никита Красавин, я работаю в Открытой мобильной платформе и занимаюсь развитием фреймворков для разработки приложений под ОС Аврора, лидирую направление Flutter. Одна из целей моей команды — сократить путь разработчика от пустого репозитория до приложения для ОС Аврора, которым можно пользоваться. Flutter ускоряет портирование приложений, с его помощью готовый проект легко переносится…",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T11:52:54.000Z",
-   "category": "dev",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "Building a mail client with agents in Flutter for Aurora OS",
-     "summary": "The author describes using agents to shorten the path from an empty repository to an Aurora OS app."
-    }
-   },
-   "tags": [
-    "flutter",
-    "ос аврора",
-    "почтовый клиент",
-    "агенты",
-    "мобильная разработка",
-    "омп",
-    "приложения",
-    "aurora os",
-    "email client",
-    "mobile development",
-    "ai agents",
-    "open mobile platform"
-   ]
-  },
-  {
-   "id": "9ypkw2",
-   "url": "https://habr.com/ru/companies/ibs/articles/1121954/",
-   "title": "Узкое горлышко стало уже: что исследования 2026 года говорят о продуктивности разработчиков с ИИ",
-   "summary": "Год назад мы разбирали «парадокс продуктивности»: с ИИ код пишется быстрее, а поставка софта не ускоряется. За 2026 год ассистентов в IDE потеснили автономные агенты, а исследователи успели измерить эффект на сотнях тысяч разработчиков. Разрыв между написанным и выпущенным кодом за это время вырос. Разбираемся, где теряется скорость и что с этим делают команды. В сентябре 2025 года мы собрали…",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T11:36:03.000Z",
-   "category": "research",
-   "importance": 3,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "The bottleneck got narrower: what 2026 research says about developer productivity with AI",
-     "summary": "Autonomous agents have displaced IDE assistants, and the gap between written and shipped code has grown."
-    }
-   },
-   "tags": [
-    "продуктивность",
-    "разработчики",
-    "ии-агенты",
-    "исследования 2026",
-    "ide",
-    "ассистенты",
-    "поставка кода",
-    "developer productivity",
-    "ai agents",
-    "coding assistants",
-    "research",
-    "software delivery",
-    "bottleneck"
-   ]
-  },
-  {
-   "id": "ht39cj",
-   "url": "https://openai.com/index/human-oversight-of-ai-research",
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-   "source": "OpenAI",
-   "group": "company",
-   "date": "2026-12-18T11:30:00.000Z",
-   "category": "research",
-   "importance": 3,
-   "lang": "en",
-   "tr": {
-    "ru": {
-     "title": "Staying in the loop: измерение человеческого контроля в ИИ-исследованиях с агентами",
-     "summary": "OpenAI измеряет человеческий контроль, отслеживая решения Codex при проектировании экспериментов и то, как часто исследователи их выявляют."
-    }
-   },
-   "tags": [
-    "openai",
-    "codex",
-    "надзор",
-    "исследования ии",
-    "эксперименты",
-    "человеческий контроль",
-    "агенты",
-    "human oversight",
-    "ai research",
-    "experiments",
-    "agents",
-    "automation",
-    "alignment"
-   ]
-  },
-  {
-   "id": "l0b63f",
-   "url": "https://habr.com/ru/specials/1121838/",
-   "title": "Научный день AI Journey: что происходит на переднем крае исследований искусственного интеллекта",
-   "summary": "Привет, Хабр! Меня зовут Данила, я бэкенд‑разработчик. В прошлый раз я писал подробный разбор индустриального трека AIJ Deep Dive — о том, как энтерпрайз переходит от хаотичных пилотов к детерминированным харнессам и слоёным пирогам из 43 моделей на один токен. Но на любой крупной ИИ‑конференции есть две параллельные реальности: прикладной инженерный бизнес и академический R&D. Поэтому на…",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T11:26:26.000Z",
-   "category": "research",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "AI Journey science day: the frontier of AI research",
-     "summary": "A review of the research track of the AI Journey conference."
-    }
-   },
-   "tags": [
-    "ai journey",
-    "конференция",
-    "научный день",
-    "исследования ии",
-    "сбер",
-    "наука",
-    "хабр",
-    "ai research",
-    "conference",
-    "science",
-    "sber",
-    "frontier research",
-    "deep dive"
-   ]
-  },
-  {
-   "id": "ozeuy1",
-   "url": "https://habr.com/ru/companies/ruvds/articles/1121816/",
-   "title": "Nvidia будет контролировать GPU даже после передачи партнёрам",
-   "summary": "16 декабря руководители США и Китая договорились сотрудничать, экспортировать больше американских чипов в Поднебесную. В частности, это предусматривает сотрудничество в экспорте чипов США в Китай. Добрая весть? Увы, никакой конкретики: будут ли ослаблены запреты на поставку топовых GPU Nvidia в Китай. А вот компания гайки закручивает серьёзно. Читать далее",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T11:00:09.000Z",
-   "category": "policy",
-   "importance": 3,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "Nvidia will control GPUs even after handing them to partners",
-     "summary": "After the US and China agreed to cooperate on chip exports, no specifics were given on easing limits for top Nvidia GPUs."
-    }
-   },
-   "tags": [
-    "nvidia",
-    "gpu",
-    "экспорт чипов",
-    "китай",
-    "сша",
-    "санкции",
-    "партнёры",
-    "контроль",
-    "export controls",
-    "china",
-    "chips",
-    "sanctions",
-    "us",
-    "trade"
-   ]
-  },
-  {
-   "id": "ct5od1",
-   "url": "https://habr.com/ru/articles/1121914/",
-   "title": "Разработчикам ИИ предложили выделять до 100 млн рублей на создание и тестирование продуктов",
-   "summary": "Российский фонд развития информационных технологий (РФРИТ), ключевой оператор госпрограмм Минцифры, предварительно одобрил предложение выдавать разработчикам ИИ гранты от 30 млн до 100 млн рублей на создание и пилотное внедрение их продуктов у заказчиков. Это следует из материалов рабочей группы «Меры поддержки ИИ» при правительственной подкомиссии по развитию и внедрению технологий ИИ. С…",
-   "source": "Habr: AI",
-   "group": "ru",
-   "date": "2026-12-18T10:52:52.000Z",
-   "category": "policy",
-   "importance": 2,
-   "lang": "ru",
-   "tr": {
-    "en": {
-     "title": "AI developers proposed grants of up to 100 million rubles",
-     "summary": "Russia's RFRIT preliminarily approved grants of 30 to 100 million rubles for creating and piloting AI products."
-    }
-   },
-   "tags": [
-    "гранты",
-    "рфрит",
-    "минцифры",
-    "разработчики ии",
-    "финансирование",
-    "россия",
-    "пилотное внедрение",
-    "grants",
-    "funding",
-    "russia",
-    "ai developers",
-    "ministry of digital development",
-    "pilot"
-   ]
   }
  ],
  "repos": [
@@ -22429,7 +22005,7 @@
    "name": "walidboulanouar/freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "stars": 43571,
+   "stars": 43572,
    "language": "Python",
    "topics": [
     "ai-agent",
@@ -22471,7 +22047,7 @@
    "name": "wrong-nebula/sculta",
    "url": "https://github.com/wrong-nebula/sculta",
    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-   "stars": 38294,
+   "stars": 38298,
    "language": "Rust",
    "topics": [
     "3d",
@@ -22514,7 +22090,7 @@
    "name": "gary23w/f-ck_data_brokers",
    "url": "https://github.com/gary23w/f-ck_data_brokers",
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-   "stars": 11827,
+   "stars": 11828,
    "language": "Python",
    "topics": [
     "ccpa",
@@ -22554,7 +22130,7 @@
    "name": "doorlessai/explainer-video",
    "url": "https://github.com/doorlessai/explainer-video",
    "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-   "stars": 6426,
+   "stars": 6431,
    "language": "HTML",
    "topics": [
     "agent-skills",
@@ -22652,7 +22228,7 @@
     "open-source"
    ],
    "created": "2026-12-10T07:24:56Z",
-   "pushed": "2026-12-25T20:19:11Z",
+   "pushed": "2026-12-25T20:24:35Z",
    "cats": [
     "AI coding",
     "Agents & LLM frameworks"
@@ -22730,7 +22306,7 @@
    "name": "Bndrwe/bob",
    "url": "https://github.com/Bndrwe/bob",
    "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
-   "stars": 4052,
+   "stars": 4053,
    "language": "Python",
    "topics": [
     "3d",
@@ -22773,7 +22349,7 @@
    "name": "NVlabs/nanolize",
    "url": "https://github.com/NVlabs/nanolize",
    "desc": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
-   "stars": 2987,
+   "stars": 2988,
    "language": "Python",
    "topics": [
     "ai-agents",
@@ -22901,7 +22477,7 @@
    "name": "nexu-io/opentv",
    "url": "https://github.com/nexu-io/opentv",
    "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax,…",
-   "stars": 2543,
+   "stars": 2545,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -22944,7 +22520,7 @@
    "name": "TiElixir/blender-anything",
    "url": "https://github.com/TiElixir/blender-anything",
    "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-   "stars": 2347,
+   "stars": 2348,
    "language": "Python",
    "topics": [
     "3d-reconstruction",
@@ -23506,7 +23082,7 @@
    "name": "morluto/rea",
    "url": "https://github.com/morluto/rea",
    "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-   "stars": 510728,
+   "stars": 510731,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -23517,7 +23093,7 @@
     "cpp"
    ],
    "created": "2026-04-14T00:51:32Z",
-   "pushed": "2026-12-25T20:21:00Z",
+   "pushed": "2026-12-25T20:26:26Z",
    "cats": [
     "AI coding",
     "Agent plugins & skills"
@@ -23552,7 +23128,7 @@
    "name": "affaan-m/ECC",
    "url": "https://github.com/affaan-m/ECC",
    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-   "stars": 328764,
+   "stars": 328767,
    "language": "JavaScript",
    "topics": [
     "ai-agents",
@@ -23593,7 +23169,7 @@
    "name": "NousResearch/hermes-agent",
    "url": "https://github.com/NousResearch/hermes-agent",
    "desc": "The agent that grows with you",
-   "stars": 276196,
+   "stars": 276197,
    "language": "Python",
    "topics": [
     "ai",
@@ -23634,7 +23210,7 @@
    "name": "n8n-io/n8n",
    "url": "https://github.com/n8n-io/n8n",
    "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-   "stars": 215533,
+   "stars": 215534,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -23675,7 +23251,7 @@
    "name": "stablyai/orca",
    "url": "https://github.com/stablyai/orca",
    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "stars": 213188,
+   "stars": 213192,
    "language": "TypeScript",
    "topics": [
     "ade",
@@ -23686,7 +23262,7 @@
     "claude-code"
    ],
    "created": "2026-03-17T03:28:57Z",
-   "pushed": "2026-12-25T20:20:37Z",
+   "pushed": "2026-12-25T20:26:57Z",
    "cats": [
     "AI coding",
     "Agents & LLM frameworks"
@@ -23761,7 +23337,7 @@
    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-   "stars": 171564,
+   "stars": 171568,
    "language": "Python",
    "topics": [
     "ai-skills",
@@ -23801,7 +23377,7 @@
    "name": "Graphify-Labs/graphify",
    "url": "https://github.com/Graphify-Labs/graphify",
    "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-   "stars": 164923,
+   "stars": 164926,
    "language": "Python",
    "topics": [
     "ai-agents",
@@ -24052,7 +23628,7 @@
    "name": "garrytan/gstack",
    "url": "https://github.com/garrytan/gstack",
    "desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-   "stars": 145793,
+   "stars": 145794,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -24093,7 +23669,7 @@
    "name": "Leonxlnx/taste-skill",
    "url": "https://github.com/Leonxlnx/taste-skill",
    "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-   "stars": 133538,
+   "stars": 133541,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -24317,7 +23893,7 @@
     "chromadb"
    ],
    "created": "2025-08-31T20:50:03Z",
-   "pushed": "2026-12-25T20:08:21Z",
+   "pushed": "2026-12-25T20:26:11Z",
    "cats": [
     "AI coding",
     "Agent plugins & skills",
@@ -24388,7 +23964,7 @@
    "name": "tt-a1i/archify",
    "url": "https://github.com/tt-a1i/archify",
    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-   "stars": 114076,
+   "stars": 114077,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -24441,7 +24017,7 @@
     "animation"
    ],
    "created": "2026-03-10T01:51:06Z",
-   "pushed": "2026-12-25T20:20:54Z",
+   "pushed": "2026-12-25T20:24:59Z",
    "cats": [
     "AI coding",
     "Agent plugins & skills",
@@ -24473,7 +24049,7 @@
    "name": "nexu-io/open-design",
    "url": "https://github.com/nexu-io/open-design",
    "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-   "stars": 113530,
+   "stars": 113531,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -24514,7 +24090,7 @@
    "name": "pingdotgg/t3code",
    "url": "https://github.com/pingdotgg/t3code",
    "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
-   "stars": 112051,
+   "stars": 112056,
    "language": "TypeScript",
    "topics": [
     "agent-orchestration",
@@ -24525,7 +24101,7 @@
     "claude-code"
    ],
    "created": "2026-02-08T23:46:22Z",
-   "pushed": "2026-12-25T20:20:30Z",
+   "pushed": "2026-12-25T20:26:55Z",
    "cats": [
     "AI coding"
    ],
@@ -24770,7 +24346,7 @@
    "name": "flowith-ai/awesome-gpt-6.3-astra",
    "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
    "desc": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
-   "stars": 1049,
+   "stars": 1050,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -25597,7 +25173,7 @@
    "name": "mvanhorn/last30days-skill",
    "url": "https://github.com/mvanhorn/last30days-skill",
    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-   "stars": 87571,
+   "stars": 87573,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -25637,7 +25213,7 @@
    "name": "blader/humanizer",
    "url": "https://github.com/blader/humanizer",
    "desc": "Agent skill that removes signs of AI-generated writing from text",
-   "stars": 84404,
+   "stars": 84406,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -25759,7 +25335,7 @@
    "name": "coreyhaines31/marketingskills",
    "url": "https://github.com/coreyhaines31/marketingskills",
    "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-   "stars": 68448,
+   "stars": 68449,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -25845,7 +25421,7 @@
    "name": "alibaba/open-code-review",
    "url": "https://github.com/alibaba/open-code-review",
    "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-   "stars": 61215,
+   "stars": 61216,
    "language": "Go",
    "topics": [
     "agent",
@@ -25884,7 +25460,7 @@
    "name": "hesreallyhim/awesome-claude-code",
    "url": "https://github.com/hesreallyhim/awesome-claude-code",
    "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top…",
-   "stars": 60740,
+   "stars": 60741,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -26021,7 +25597,7 @@
     "ai-workspace"
    ],
    "created": "2024-05-24T01:56:26Z",
-   "pushed": "2026-12-25T20:19:13Z",
+   "pushed": "2026-12-25T20:26:59Z",
    "cats": [
     "Agent plugins & skills",
     "Workflows & automation"
@@ -26095,7 +25671,7 @@
    "name": "vharness/veriDSH",
    "url": "https://github.com/vharness/veriDSH",
    "desc": "Formally Verified DeepSeek Harness",
-   "stars": 398,
+   "stars": 399,
    "language": "TypeScript",
    "topics": [
     "agent",
@@ -27059,7 +26635,7 @@
    "name": "lobehub/lobehub",
    "url": "https://github.com/lobehub/lobehub",
    "desc": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
-   "stars": 86922,
+   "stars": 86923,
    "language": "TypeScript",
    "topics": [
     "agent",
@@ -27217,7 +26793,7 @@
    "name": "Mintplex-Labs/anything-llm",
    "url": "https://github.com/Mintplex-Labs/anything-llm",
    "desc": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
-   "stars": 69604,
+   "stars": 69605,
    "language": "JavaScript",
    "topics": [
     "agent-computer",
@@ -27906,7 +27482,7 @@
    "name": "microsoft/FreeHand",
    "url": "https://github.com/microsoft/FreeHand",
    "desc": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
-   "stars": 14637,
+   "stars": 14638,
    "language": "Python",
    "topics": [
     "agent-harness",
@@ -29914,7 +29490,7 @@
    "name": "warpdotdev/open-factory-spec",
    "url": "https://github.com/warpdotdev/open-factory-spec",
    "desc": "Open Factory Spec is an open, declarative specification for building software factories.",
-   "stars": 1866,
+   "stars": 1867,
    "language": null,
    "topics": [
     "agentic-ai",
@@ -30219,7 +29795,7 @@
    "name": "deepseek-ai/deepseek-harness",
    "url": "https://github.com/deepseek-ai/deepseek-harness",
    "desc": "DeepSeek Harness: Everything is a Plugin.",
-   "stars": 300300,
+   "stars": 300301,
    "language": "TypeScript",
    "topics": [
     "ai-agents",
@@ -30259,7 +29835,7 @@
    "name": "firecrawl/firecrawl",
    "url": "https://github.com/firecrawl/firecrawl",
    "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-   "stars": 223978,
+   "stars": 223979,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -30462,7 +30038,7 @@
    "name": "cheaper-inference/OmniRoute",
    "url": "https://github.com/cheaper-inference/OmniRoute",
    "desc": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-   "stars": 96386,
+   "stars": 96388,
    "language": "TypeScript",
    "topics": [
     "a2a",
@@ -31434,7 +31010,7 @@
    "name": "langbot-app/LangBot",
    "url": "https://github.com/langbot-app/LangBot",
    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama,…",
-   "stars": 27095,
+   "stars": 27096,
    "language": "Python",
    "topics": [
     "agent",
@@ -31811,7 +31387,7 @@
     "desktop-automation"
    ],
    "created": "2026-12-14T22:23:08Z",
-   "pushed": "2026-12-25T19:57:54Z",
+   "pushed": "2026-12-25T20:27:17Z",
    "cats": [
     "Models & local inference"
    ],
@@ -31884,7 +31460,7 @@
    "name": "codeWithNitish01/OpenUltron",
    "url": "https://github.com/codeWithNitish01/OpenUltron",
    "desc": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
-   "stars": 4346,
+   "stars": 4349,
    "language": "Python",
    "topics": [
     "ai-agent",
@@ -32180,7 +31756,7 @@
    "name": "loperdev/wingsuit",
    "url": "https://github.com/loperdev/wingsuit",
    "desc": "Open-source voice control and AI agent for Mac. Talk to your Mac and it does the work. An alternative to OpenAI Skydive for Claude, OpenAI, OpenRouter or local models.",
-   "stars": 577,
+   "stars": 578,
    "language": "Swift",
    "topics": [
     "accessibility",
@@ -32348,6 +31924,46 @@
    ]
   },
   {
+   "name": "ThinkFlowLab/openSkydive",
+   "url": "https://github.com/ThinkFlowLab/openSkydive",
+   "desc": "Open-source alternative to OpenAI Skydive. Control your desktop by voice, text or MCP with any model. macOS, Windows and Linux.",
+   "stars": 371,
+   "language": "Python",
+   "topics": [
+    "ai-agent",
+    "claude",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "desktop-agent"
+   ],
+   "created": "2026-12-15T21:38:45Z",
+   "pushed": "2026-12-25T20:18:58Z",
+   "cats": [
+    "Models & local inference"
+   ],
+   "views": [
+    "new"
+   ],
+   "tr": {
+    "ru": {
+     "desc": "Альтернатива OpenAI Skydive с открытым исходным кодом. Управляйте компьютером голосом, текстом или через MCP с любой моделью. macOS, Windows и Linux."
+    }
+   },
+   "tags": [
+    "openskydive",
+    "openai skydive",
+    "computer use",
+    "desktop agent",
+    "mcp",
+    "voice control",
+    "управление компьютером",
+    "голосовое управление",
+    "десктоп-агент",
+    "альтернатива"
+   ]
+  },
+  {
    "name": "OnlyTerp/TerpPilot",
    "url": "https://github.com/OnlyTerp/TerpPilot",
    "desc": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
@@ -32390,46 +32006,6 @@
     "виндовс",
     "ии агент",
     "открытый код"
-   ]
-  },
-  {
-   "name": "ThinkFlowLab/openSkydive",
-   "url": "https://github.com/ThinkFlowLab/openSkydive",
-   "desc": "Open-source alternative to OpenAI Skydive. Control your desktop by voice, text or MCP with any model. macOS, Windows and Linux.",
-   "stars": 370,
-   "language": "Python",
-   "topics": [
-    "ai-agent",
-    "claude",
-    "claude-code",
-    "codex",
-    "computer-use",
-    "desktop-agent"
-   ],
-   "created": "2026-12-15T21:38:45Z",
-   "pushed": "2026-12-25T20:18:58Z",
-   "cats": [
-    "Models & local inference"
-   ],
-   "views": [
-    "new"
-   ],
-   "tr": {
-    "ru": {
-     "desc": "Альтернатива OpenAI Skydive с открытым исходным кодом. Управляйте компьютером голосом, текстом или через MCP с любой моделью. macOS, Windows и Linux."
-    }
-   },
-   "tags": [
-    "openskydive",
-    "openai skydive",
-    "computer use",
-    "desktop agent",
-    "mcp",
-    "voice control",
-    "управление компьютером",
-    "голосовое управление",
-    "десктоп-агент",
-    "альтернатива"
    ]
   },
   {
@@ -32623,7 +32199,7 @@
     "gemma"
    ],
    "created": "2023-11-29T16:50:09Z",
-   "pushed": "2026-12-25T20:17:56Z",
+   "pushed": "2026-12-25T20:25:59Z",
    "cats": [
     "Models & local inference",
     "Media generation"
@@ -32704,7 +32280,7 @@
     "claude"
    ],
    "created": "2023-02-12T01:06:52Z",
-   "pushed": "2026-12-25T20:17:31Z",
+   "pushed": "2026-12-25T20:26:51Z",
    "cats": [
     "Models & local inference"
    ],
@@ -32863,7 +32439,7 @@
    "name": "Tencent/WeKnora",
    "url": "https://github.com/Tencent/WeKnora",
    "desc": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
-   "stars": 40033,
+   "stars": 40034,
    "language": "Go",
    "topics": [
     "agent",
@@ -33228,7 +32804,7 @@
    "name": "modelscope/FunASR",
    "url": "https://github.com/modelscope/FunASR",
    "desc": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.",
-   "stars": 21412,
+   "stars": 21413,
    "language": "Python",
    "topics": [
     "asr",
@@ -34244,7 +33820,7 @@
    "name": "debpalash/VoiceStudio",
    "url": "https://github.com/debpalash/VoiceStudio",
    "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-   "stars": 135588,
+   "stars": 135593,
    "language": "Python",
    "topics": [
     "ai",
@@ -34255,7 +33831,7 @@
     "huggingface"
    ],
    "created": "2026-04-09T21:40:26Z",
-   "pushed": "2026-12-25T20:16:06Z",
+   "pushed": "2026-12-25T20:23:10Z",
    "cats": [
     "Media generation"
    ],
@@ -34286,7 +33862,7 @@
    "name": "OpenMontageInc/OpenMontage",
    "url": "https://github.com/OpenMontageInc/OpenMontage",
    "desc": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
-   "stars": 91042,
+   "stars": 91043,
    "language": "Python",
    "topics": [
     "agent",
@@ -34339,7 +33915,7 @@
     "distributed"
    ],
    "created": "2023-03-18T22:58:02Z",
-   "pushed": "2026-12-25T20:19:02Z",
+   "pushed": "2026-12-25T20:24:20Z",
    "cats": [
     "Media generation"
    ],
@@ -34368,7 +33944,7 @@
    "name": "Anil-matcha/Open-Generative-AI",
    "url": "https://github.com/Anil-matcha/Open-Generative-AI",
    "desc": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
-   "stars": 40159,
+   "stars": 40161,
    "language": "JavaScript",
    "topics": [
     "ai-image-generation",
@@ -34742,7 +34318,7 @@
    "name": "nexu-io/openmotion",
    "url": "https://github.com/nexu-io/openmotion",
    "desc": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including…",
-   "stars": 20936,
+   "stars": 20937,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -36362,7 +35938,7 @@
    "name": "hummingbot/hummingbot",
    "url": "https://github.com/hummingbot/hummingbot",
    "desc": "Open source software that helps you create and deploy high-frequency crypto trading bots",
-   "stars": 21886,
+   "stars": 21887,
    "language": "Python",
    "topics": [
     "ai-agents",
@@ -36491,7 +36067,7 @@
    "name": "paperswithbacktest/awesome-systematic-trading",
    "url": "https://github.com/paperswithbacktest/awesome-systematic-trading",
    "desc": "A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading.",
-   "stars": 16721,
+   "stars": 16722,
    "language": "Python",
    "topics": [
     "algorithmic-trading",
