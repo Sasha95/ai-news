@@ -157,7 +157,8 @@ async function collectNews() {
 
 async function fetchRepos() {
   const since = days => iso(now - days * DAY).slice(0, 10)
-  const views = { new: `created:>${since(30)}`, top: `stars:>500 pushed:>${since(7)}` }
+  // Hundreds of stars without forks are bought stars: copies of known projects and "free" apps, often with malware.
+  const views = { new: `created:>${since(30)} stars:>=20 forks:>=3`, top: `stars:>500 pushed:>${since(7)}` }
   const headers = { accept: 'application/vnd.github+json' }
   if (process.env.GITHUB_TOKEN) headers.authorization = `Bearer ${process.env.GITHUB_TOKEN}`
   // GitHub search allows 30 requests a minute with a token and 10 without: space out tokenless (local) runs.

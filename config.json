@@ -8,7 +8,8 @@
     "Agents & LLM frameworks": "ai-agents OR agent-framework OR multi-agent OR rag OR llm-framework OR langchain",
     "Workflows & automation": "agentic-workflow OR agentic-workflows OR ai-workflow OR ai-automation OR workflow-automation OR n8n",
     "Models & local inference": "local-llm OR llm-inference OR fine-tuning OR ollama OR llamacpp OR vllm",
-    "Media generation": "text-to-image OR text-to-video OR text-to-speech OR image-generation OR video-generation OR comfyui"
+    "Media generation": "text-to-image OR text-to-video OR text-to-speech OR image-generation OR video-generation OR comfyui",
+    "Trading & investing": "trading-bot OR algorithmic-trading OR quantitative-trading OR quantitative-finance OR stock-market OR investing"
   },
   "sources": [
     { "name": "OpenAI", "url": "https://openai.com/news/rss.xml", "group": "company" },
