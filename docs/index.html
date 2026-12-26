@@ -38,7 +38,7 @@
   .card.unread { background: color-mix(in srgb, var(--new) 9%, var(--card)); border-color: color-mix(in srgb, var(--new) 32%, var(--line)) }
   .unread .tag { background: color-mix(in srgb, var(--new) 14%, var(--card)) }
   .card.read { background: none }
-  .card.read .t { color: var(--muted); font-weight: 500 }
+  .card.read .t { color: var(--muted) } /* same weight as unread: rewrapped titles would shift the page while scrolling */
   .card.hot.unread { border-left-color: var(--accent) }
   .card.hot.read { border-left-color: color-mix(in srgb, var(--accent) 45%, var(--line)) }
   button.dot { float: right; display: grid; place-items: center; width: 32px; height: 32px; margin: -5px -9px 0 6px; padding: 0; background: none }
@@ -142,7 +142,7 @@ let T = UI[S.lang]
 const set = patch => { Object.assign(S, patch); render() }
 const tr = (it, field) => it.tr?.[S.lang]?.[field] || it[field]
 const nothing = () => h('p', { class: 'muted' }, T.nothing)
-const searchBox = (placeholder, draw) => h('input', { type: 'search', placeholder, value: S.q, oninput: e => { S.q = e.target.value; draw(); markCut($('main')); paintRead() } })
+const searchBox = (placeholder, draw) => h('input', { type: 'search', placeholder, value: S.q, oninput: e => { S.q = e.target.value; draw(); markCut($('main')); paintRead(); watchCards() } })
 
 // Descriptions are clamped to 3 lines. A clamped one gets a button (and the text itself) that shows it whole.
 function markCut(root) {
@@ -163,20 +163,59 @@ function markCut(root) {
   }
 }
 
-// Read news ids live in this browser's localStorage. News is read once its link is opened, its description is expanded
-// or its dot is clicked. Ids that have left data.json are dropped on every write.
-const loadRead = () => { try { return new Set(JSON.parse(localStorage.getItem('read'))) } catch { return new Set() } }
-let read = loadRead()
-function setRead(ids, on) {
-  read = loadRead() // another tab may have written since
-  for (const id of ids) on ? read.add(id) : read.delete(id)
-  localStorage.setItem('read', JSON.stringify(data.news.map(n => n.id).filter(id => read.has(id))))
+// Read news ids live in this browser's localStorage. News is read once it has been scrolled past, its link is opened,
+// its description is expanded or its dot is clicked. News turned back to unread with the dot is kept: scrolling past
+// doesn't mark it again. Ids that have left data.json are dropped on every write.
+const loadIds = key => { try { return new Set(JSON.parse(localStorage.getItem(key))) } catch { return new Set() } }
+const saveIds = (key, ids) => localStorage.setItem(key, JSON.stringify(data.news.map(n => n.id).filter(id => ids.has(id))))
+let read = loadIds('read')
+function setRead(ids, on, keep = false) {
+  read = loadIds('read') // another tab may have written since
+  const kept = loadIds('keep')
+  for (const id of ids) {
+    on ? read.add(id) : read.delete(id)
+    keep ? kept.add(id) : kept.delete(id)
+  }
+  saveIds('read', read)
+  saveIds('keep', kept)
   paintRead()
 }
+// Scrolled past = left through the top after at least SEEN ms on screen, so a jump down the page marks nothing.
+// The last cards can't leave through the top: they are marked when the reader stops at the end of the page.
+const SEEN = 500
+const onScreen = new Map() // card -> when it appeared
+let observer, endTimer
+function markSeen(cards) {
+  const kept = loadIds('keep')
+  const ids = cards.map(c => c.dataset.id).filter(id => !read.has(id) && !kept.has(id))
+  if (ids.length) setRead(ids, true)
+}
+function watchCards() {
+  observer?.disconnect()
+  clearTimeout(endTimer)
+  onScreen.clear()
+  const top = $('header').offsetHeight
+  observer = new IntersectionObserver(entries => {
+    const passed = []
+    for (const e of entries) {
+      if (e.isIntersecting) { onScreen.set(e.target, e.time); continue }
+      const since = onScreen.get(e.target)
+      onScreen.delete(e.target)
+      if (since != null && e.target.isConnected && e.boundingClientRect.bottom <= top + 1 && e.time - since >= SEEN) passed.push(e.target)
+    }
+    markSeen(passed)
+  }, { rootMargin: `-${top}px 0px 0px` })
+  for (const card of document.querySelectorAll('.card[data-id]')) observer.observe(card)
+}
+addEventListener('scroll', () => {
+  clearTimeout(endTimer)
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 2) endTimer = setTimeout(() => markSeen([...onScreen.keys()]), 1000)
+}, { passive: true })
 // Updates what is on the page in place: a full render would collapse expanded cards.
 function paintRead() {
   for (const card of document.querySelectorAll('.card[data-id]')) {
     const isRead = read.has(card.dataset.id)
+    if (card.classList.contains(isRead ? 'read' : 'unread')) continue
     card.classList.toggle('read', isRead)
     card.classList.toggle('unread', !isRead)
     const label = isRead ? T.markUnread : T.markRead
@@ -246,7 +285,7 @@ function digestView() {
 }
 
 const newsCard = n => h('article', { class: n.importance >= 4 ? 'card hot' : 'card', 'data-id': n.id },
-  h('button', { class: 'dot', onclick: () => setRead([n.id], !read.has(n.id)) }),
+  h('button', { class: 'dot', onclick: () => { const on = !read.has(n.id); setRead([n.id], on, !on) } }),
   h('a', { class: 't', href: n.url, ...opens(n) }, tr(n, 'title')),
   tr(n, 'summary') ? h('p', {}, tr(n, 'summary')) : null,
   h('div', { class: 'meta' },
@@ -316,6 +355,7 @@ function render() {
   $('main').replaceChildren(...[{ digest: digestView, news: newsView, repos: reposView }[S.tab]()].flat(Infinity))
   markCut($('main'))
   paintRead()
+  watchCards()
   $('footer').replaceChildren(...[
     h('p', {}, T.sources(data.sources)),
     data.errors.length ? h('p', {}, T.failed(data.errors.map(e => `${e.source} (${e.error})`).join('; '))) : null,
@@ -327,7 +367,7 @@ const data = await fetch('data.json', { cache: 'no-cache' }).then(r => r.json())
 if (!data) {
   $('main').append(h('p', { class: 'muted' }, T.noData))
 } else {
-  addEventListener('storage', e => { if (e.key === 'read') { read = loadRead(); paintRead() } })
+  addEventListener('storage', e => { if (e.key === 'read') { read = loadIds('read'); paintRead() } })
   addEventListener('hashchange', () => set({ tab: tabFromHash() }))
   render()
 }
