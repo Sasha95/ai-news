@@ -7,8 +7,8 @@
 <meta name="description" content="AI news from dozens of sources and trending AI repositories on GitHub. Collected on a schedule by Claude Code.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
 <style>
-  :root { --bg: #f6f6f4; --card: #fff; --fg: #18181b; --muted: #6b6b73; --line: #e4e4e7; --chip: #ebebe8; --accent: #d9480f; color-scheme: light dark }
-  @media (prefers-color-scheme: dark) { :root { --bg: #0e0e10; --card: #17171a; --fg: #f2f2f3; --muted: #a0a0a8; --line: #2a2a2e; --chip: #242428; --accent: #ff8b52 } }
+  :root { --bg: #f6f6f4; --card: #fff; --fg: #18181b; --muted: #6b6b73; --line: #e4e4e7; --chip: #ebebe8; --accent: #d9480f; --new: #2563eb; color-scheme: light dark }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0e0e10; --card: #17171a; --fg: #f2f2f3; --muted: #a0a0a8; --line: #2a2a2e; --chip: #242428; --accent: #ff8b52; --new: #6ea8ff } }
   * { box-sizing: border-box }
   body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased }
   a { color: inherit }
@@ -29,8 +29,22 @@
   .filters { display: grid; gap: 8px; margin: 18px 0 4px }
   input[type="search"] { font: inherit; width: 100%; padding: 9px 13px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: inherit; outline-color: var(--accent) }
   h2 { margin: 26px 0 10px; font-size: 12.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .07em; color: var(--muted) }
+  h2.day { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px }
+  h2.day button { font-size: 12.5px; font-weight: 400; letter-spacing: normal }
+  .count { color: var(--new); font-weight: 600; text-transform: none; letter-spacing: normal }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 15px; margin-bottom: 8px }
   .card.hot { border-left: 3px solid var(--accent) }
+  /* News: unread cards are tinted with a filled dot, read ones are flat with a hollow dot. Orange stays for importance. */
+  .card.unread { background: color-mix(in srgb, var(--new) 9%, var(--card)); border-color: color-mix(in srgb, var(--new) 32%, var(--line)) }
+  .unread .tag { background: color-mix(in srgb, var(--new) 14%, var(--card)) }
+  .card.read { background: none }
+  .card.read .t { color: var(--muted) } /* same weight as unread: rewrapped titles would shift the page while scrolling */
+  .card.hot.unread { border-left-color: var(--accent) }
+  .card.hot.read { border-left-color: color-mix(in srgb, var(--accent) 45%, var(--line)) }
+  button.dot { float: right; display: grid; place-items: center; width: 32px; height: 32px; margin: -5px -9px 0 6px; padding: 0; background: none }
+  button.dot::before { content: ""; width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid var(--muted) }
+  .unread button.dot::before { background: var(--new); border-color: var(--new) }
+  button.dot:hover::before { box-shadow: 0 0 0 4px color-mix(in srgb, var(--new) 25%, transparent) }
   .t { font-weight: 600; font-size: 15.5px; text-decoration: none }
   .t:hover { text-decoration: underline }
   .card p { margin: 4px 0 0; color: var(--muted); font-size: 14px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden }
@@ -84,6 +98,7 @@ const UI = {
     views: { new: 'New in the last 30 days', top: 'Popular, pushed this week' },
     repoCats: {}, // config.json names are already in English
     today: 'Today', yesterday: 'Yesterday', nothing: 'Nothing found', comments: 'comments', more: 'Show more', less: 'Show less',
+    unread: n => `${n} unread`, markRead: 'Mark as read', markUnread: 'Mark as unread', markAll: 'Mark all read', undo: 'Undo',
     noDigest: 'The digest will appear after the next collection run.',
     digest: when => `Top stories of the last 24 hours · ${when}`,
     found: n => `Found: ${n}`,
@@ -105,6 +120,7 @@ const UI = {
     // config.json repoCategories names; a category missing here shows its English name
     repoCats: { 'AI coding': 'AI для разработки', 'Agent plugins & skills': 'Плагины и навыки агентов', Metaframeworks: 'Метафреймворки', 'Token & inference optimization': 'Оптимизация токенов и инференса', 'Agents & LLM frameworks': 'Агенты и LLM-фреймворки', 'Workflows & automation': 'Воркфлоу и автоматизация', 'Models & local inference': 'Модели и локальный запуск', 'Media generation': 'Генерация медиа', 'Trading & investing': 'Трейдинг и инвестиции' },
     today: 'Сегодня', yesterday: 'Вчера', nothing: 'Ничего не найдено', comments: 'обсуждение', more: 'Показать полностью', less: 'Свернуть',
+    unread: n => `Непрочитанных: ${n}`, markRead: 'Отметить прочитанным', markUnread: 'Вернуть в непрочитанные', markAll: 'Всё прочитано', undo: 'Отменить',
     noDigest: 'Сводка появится после следующего сбора.',
     digest: when => `Главное за сутки · ${when}`,
     found: n => `Найдено: ${n}`,
@@ -126,7 +142,7 @@ let T = UI[S.lang]
 const set = patch => { Object.assign(S, patch); render() }
 const tr = (it, field) => it.tr?.[S.lang]?.[field] || it[field]
 const nothing = () => h('p', { class: 'muted' }, T.nothing)
-const searchBox = (placeholder, draw) => h('input', { type: 'search', placeholder, value: S.q, oninput: e => { S.q = e.target.value; draw(); markCut($('main')) } })
+const searchBox = (placeholder, draw) => h('input', { type: 'search', placeholder, value: S.q, oninput: e => { S.q = e.target.value; draw(); markCut($('main')); paintRead(); watchCards() } })
 
 // Descriptions are clamped to 3 lines. A clamped one gets a button (and the text itself) that shows it whole.
 function markCut(root) {
@@ -137,6 +153,8 @@ function markCut(root) {
       const open = p.classList.toggle('open')
       btn.textContent = open ? T.less : T.more
       btn.setAttribute('aria-expanded', open)
+      const id = p.closest('.card').dataset.id
+      if (open && id) setRead([id], true)
     }
     const btn = h('button', { class: 'more', 'aria-expanded': 'false', onclick: toggle }, T.more)
     p.classList.add('cut')
@@ -144,6 +162,95 @@ function markCut(root) {
     p.after(btn)
   }
 }
+
+// Read news ids live in this browser's localStorage. News is read once it has been scrolled past, its link is opened,
+// its description is expanded or its dot is clicked. News turned back to unread with the dot is kept: scrolling past
+// doesn't mark it again. Ids that have left data.json are dropped on every write.
+const loadIds = key => { try { return new Set(JSON.parse(localStorage.getItem(key))) } catch { return new Set() } }
+const saveIds = (key, ids) => localStorage.setItem(key, JSON.stringify(data.news.map(n => n.id).filter(id => ids.has(id))))
+let read = loadIds('read')
+function setRead(ids, on, keep = false) {
+  read = loadIds('read') // another tab may have written since
+  const kept = loadIds('keep')
+  for (const id of ids) {
+    on ? read.add(id) : read.delete(id)
+    keep ? kept.add(id) : kept.delete(id)
+  }
+  saveIds('read', read)
+  saveIds('keep', kept)
+  paintRead()
+}
+// Scrolled past = left through the top after at least SEEN ms on screen, so a jump down the page marks nothing.
+// The last cards can't leave through the top: they are marked when the reader stops at the end of the page.
+const SEEN = 500
+const onScreen = new Map() // card -> when it appeared
+let observer, endTimer
+function markSeen(cards) {
+  const kept = loadIds('keep')
+  const ids = cards.map(c => c.dataset.id).filter(id => !read.has(id) && !kept.has(id))
+  if (ids.length) setRead(ids, true)
+}
+function watchCards() {
+  observer?.disconnect()
+  clearTimeout(endTimer)
+  onScreen.clear()
+  const top = $('header').offsetHeight
+  observer = new IntersectionObserver(entries => {
+    const passed = []
+    for (const e of entries) {
+      if (e.isIntersecting) { onScreen.set(e.target, e.time); continue }
+      const since = onScreen.get(e.target)
+      onScreen.delete(e.target)
+      if (since != null && e.target.isConnected && e.boundingClientRect.bottom <= top + 1 && e.time - since >= SEEN) passed.push(e.target)
+    }
+    markSeen(passed)
+  }, { rootMargin: `-${top}px 0px 0px` })
+  for (const card of document.querySelectorAll('.card[data-id]')) observer.observe(card)
+}
+addEventListener('scroll', () => {
+  clearTimeout(endTimer)
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 2) endTimer = setTimeout(() => markSeen([...onScreen.keys()]), 1000)
+}, { passive: true })
+// Updates what is on the page in place: a full render would collapse expanded cards.
+function paintRead() {
+  for (const card of document.querySelectorAll('.card[data-id]')) {
+    const isRead = read.has(card.dataset.id)
+    if (card.classList.contains(isRead ? 'read' : 'unread')) continue
+    card.classList.toggle('read', isRead)
+    card.classList.toggle('unread', !isRead)
+    const label = isRead ? T.markUnread : T.markRead
+    const dot = card.querySelector('.dot')
+    dot.title = label
+    dot.setAttribute('aria-label', label)
+  }
+  for (const el of document.querySelectorAll('h2.day')) el.paint()
+  // only what the News tab can show: its longest period is a week, data.json keeps a little more
+  const n = data.news.filter(n => !read.has(n.id) && Date.parse(n.date) >= Date.now() - 7 * 864e5).length
+  $('#tabs .count').textContent = n || ''
+  $('#tabs .count').title = n ? T.unread(n) : ''
+}
+// Heading of a news list with its unread count and a button that marks the whole list, with undo.
+function newsHead(text, news) {
+  let undo = null
+  const count = h('span', { class: 'count' })
+  const btn = h('button', { onclick: () => {
+    const ids = undo ?? news.map(n => n.id).filter(id => !read.has(id))
+    const on = !undo
+    undo = on ? ids : null
+    setRead(ids, on)
+  } })
+  const el = h('h2', { class: 'day' }, text, h('span', { class: 'grow' }), count, btn)
+  el.paint = () => {
+    const n = news.filter(n => !read.has(n.id)).length
+    if (n) undo = null
+    count.textContent = n ? T.unread(n) : ''
+    btn.textContent = undo ? T.undo : T.markAll
+    btn.hidden = !n && !undo
+  }
+  return el
+}
+// Attributes for a link to a news item: a click, Enter or a middle click marks it as read.
+const opens = n => ({ onclick: () => setRead([n.id], true), onauxclick: e => { if (e.button === 1) setRead([n.id], true) } })
 
 const rtf = {}
 function ago(d) {
@@ -173,17 +280,18 @@ function digestView() {
   return [
     h('h2', {}, T.digest(when)),
     h('ol', { class: 'digest' }, d[lang].map(p =>
-      h('li', {}, p.text, h('div', { class: 'meta' }, p.ids.map(id => byId.get(id)).filter(Boolean).map(n => h('a', { href: n.url, title: tr(n, 'title') }, n.source)))))),
+      h('li', {}, p.text, h('div', { class: 'meta' }, p.ids.map(id => byId.get(id)).filter(Boolean).map(n => h('a', { href: n.url, title: tr(n, 'title'), ...opens(n) }, n.source)))))),
   ]
 }
 
-const newsCard = n => h('article', { class: n.importance >= 4 ? 'card hot' : 'card' },
-  h('a', { class: 't', href: n.url }, tr(n, 'title')),
+const newsCard = n => h('article', { class: n.importance >= 4 ? 'card hot' : 'card', 'data-id': n.id },
+  h('button', { class: 'dot', onclick: () => { const on = !read.has(n.id); setRead([n.id], on, !on) } }),
+  h('a', { class: 't', href: n.url, ...opens(n) }, tr(n, 'title')),
   tr(n, 'summary') ? h('p', {}, tr(n, 'summary')) : null,
   h('div', { class: 'meta' },
     h('span', {}, n.source), h('span', {}, ago(n.date)), h('span', { class: 'tag' }, T.cat[n.category] ?? n.category),
     n.score ? h('span', {}, `▲ ${n.score}`) : null,
-    n.discuss ? h('a', { href: n.discuss }, T.comments) : null))
+    n.discuss ? h('a', { href: n.discuss, ...opens(n) }, T.comments) : null))
 
 function newsView() {
   const list = h('div')
@@ -191,11 +299,11 @@ function newsView() {
     const since = Date.now() - S.days * 864e5
     const items = data.news.filter(n => Date.parse(n.date) >= since && (!S.group || n.group === S.group) && (!S.cat || n.category === S.cat)).sort((a, b) => Date.parse(b.date) - Date.parse(a.date))
     const found = search(items, S.q, newsFields)
-    if (found) return list.replaceChildren(found.length ? h('h2', {}, T.found(found.length)) : nothing(), ...found.map(newsCard))
+    if (found) return list.replaceChildren(found.length ? newsHead(T.found(found.length), found) : nothing(), ...found.map(newsCard))
     const days = new Map()
     for (const n of items) days.set(dayName(n.date), [...(days.get(dayName(n.date)) ?? []), n])
     list.replaceChildren(...(items.length
-      ? [...days].flatMap(([day, ns]) => [h('h2', {}, day), ...ns.map(newsCard)])
+      ? [...days].flatMap(([day, ns]) => [newsHead(day, ns), ...ns.map(newsCard)])
       : [nothing()]))
   }
   draw()
@@ -243,9 +351,11 @@ function render() {
   document.documentElement.lang = S.lang
   $('#updated').textContent = T.updated(ago(data.updatedAt))
   $('#lang').replaceChildren(seg(Object.fromEntries(Object.keys(UI).map(l => [l, l.toUpperCase()])), S.lang, lang => { localStorage.setItem('lang', lang); set({ lang }) }))
-  $('#tabs').replaceChildren(...TABS.map(tab => h('button', { 'aria-pressed': String(tab === S.tab), onclick: () => { location.hash = tab } }, T.tabs[tab])))
+  $('#tabs').replaceChildren(...TABS.map(tab => h('button', { 'aria-pressed': String(tab === S.tab), onclick: () => { location.hash = tab } }, T.tabs[tab], tab === 'news' ? [' ', h('span', { class: 'count' })] : null)))
   $('main').replaceChildren(...[{ digest: digestView, news: newsView, repos: reposView }[S.tab]()].flat(Infinity))
   markCut($('main'))
+  paintRead()
+  watchCards()
   $('footer').replaceChildren(...[
     h('p', {}, T.sources(data.sources)),
     data.errors.length ? h('p', {}, T.failed(data.errors.map(e => `${e.source} (${e.error})`).join('; '))) : null,
@@ -257,6 +367,7 @@ const data = await fetch('data.json', { cache: 'no-cache' }).then(r => r.json())
 if (!data) {
   $('main').append(h('p', { class: 'muted' }, T.noData))
 } else {
+  addEventListener('storage', e => { if (e.key === 'read') { read = loadIds('read'); paintRead() } })
   addEventListener('hashchange', () => set({ tab: tabFromHash() }))
   render()
 }
