@@ -11,7 +11,7 @@ GitHub Actions cron (daily) → node collect.mjs → claude -p (subscription) �
 1. `collect.mjs` (Node 20+, no dependencies) fetches the sources in `config.json`: RSS/Atom, Hacker News, HF Daily Papers and pages without RSS (Anthropic, Meta AI). It also searches GitHub for AI repositories in nine categories (AI coding, agent plugins and skills, metaframeworks, token and inference optimization, agents, workflows, models, media generation, trading and investing): new in the last 30 days and popular. New ones need at least 20 stars and 3 forks: hundreds of stars without forks are usually bought, and such repositories often carry malware.
 2. New items go to `claude -p`. Claude keeps what is about AI, sets the topic and importance, translates into Russian and English, and writes the daily digest and search tags: keywords and synonyms in both languages.
 3. The result is written to `docs/data.json`, which the site reads. `state.json` keeps track of what has been processed.
-4. `docs/index.html` is the site: the digest; news with filters by source, topic and period; repositories with a category filter; search by meaning in either language (`docs/search.js`): a query for "voiceover" also finds an article about text-to-speech, and a Russian query finds English articles; unread items highlighted on every tab, with read marks kept in the visitor's browser; an EN / RU switch for the interface and the content together, which starts in the browser's language.
+4. `docs/index.html` is the site: the digest; news with filters by source, topic and period; repositories with a category filter; search by meaning in either language (`docs/search.js`): a query for "voiceover" also finds an article about text-to-speech, and a Russian query finds English articles; unread items highlighted on every tab, with read marks kept in the visitor's browser and, after an optional Google sign-in, shared between their devices ([below](#read-marks-on-several-devices)); an EN / RU switch for the interface and the content together, which starts in the browser's language.
 5. `mcp.mjs` is an MCP server over the same data, so Claude Code can answer "what's new in AI today?" ([below](#mcp-server)).
 
 Claude runs without tools, MCP servers, hooks or plugins (`--tools "" --safe-mode --strict-mcp-config`), so feed text is only data to it. `ANTHROPIC_API_KEY` and `ANTHROPIC_AUTH_TOKEN` are removed from the environment: calls always go through the subscription.
@@ -62,6 +62,17 @@ Self-check: `node mcp.mjs --test`.
 5. Actions → collect → **Run workflow**. After that, collection and deployment run by themselves once a day.
 
 Your account's default model is used. Set another one with the repository variable `CLAUDE_MODEL`, for example `sonnet`.
+
+## Read marks on several devices
+
+The site has no server, so read marks stay in the browser. To let visitors share them between their devices, connect a free Firebase project: visitors then get a "Sign in with Google" button, and `docs/sync.js` keeps their marks in Firestore. Without it the site works as before, with no button.
+
+1. Create a project in the [Firebase console](https://console.firebase.google.com/). The free Spark plan is enough and needs no card.
+2. Authentication → Sign-in method → enable **Google**. Then Authentication → Settings → Authorized domains → add your site's domain, for example `sasha95.github.io`.
+3. Firestore Database → create a database in production mode → Rules → paste `firestore.rules` and publish. The rules let everyone read and write only their own marks.
+4. Project settings → Your apps → add a web app and copy its `firebaseConfig` into `FIREBASE` in `docs/sync.js`. These values are public by design; they are not a secret.
+
+Firestore gets one document per signed-in visitor, with the ids of read items; Firebase Authentication keeps their Google name, email and picture. Visitors who don't sign in never contact Firebase. A fork needs its own project, or `FIREBASE = null` to turn sign-in off: this site's project accepts sign-ins only from its own domain.
 
 ## Whose subscription is used
 

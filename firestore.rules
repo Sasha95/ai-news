@@ -1,0 +1,14 @@
+rules_version = '2';
+// Read marks of signed-in visitors (docs/sync.js): everyone reads and writes only their own document.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid} {
+      allow get, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['read', 'keep', 'updatedAt'])
+        && request.resource.data.read is string && request.resource.data.read.size() < 500000
+        && request.resource.data.keep is string && request.resource.data.keep.size() < 500000
+        && request.resource.data.updatedAt == request.time;
+    }
+  }
+}

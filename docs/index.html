@@ -27,6 +27,8 @@
   #tabs { padding-bottom: 8px }
   #tabs button { font-size: 14.5px; border-radius: 8px; padding: 5px 12px; background: none }
   #tabs button[aria-pressed="true"] { background: var(--chip); color: var(--fg); font-weight: 600 }
+  #account { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px }
+  #account:empty { display: none }
   @media (max-width: 480px) { #tabs { gap: 2px } #tabs button { padding: 5px 8px; font-size: 14px } }
   .filters { display: grid; gap: 8px; margin: 18px 0 4px }
   input[type="search"] { font: inherit; width: 100%; padding: 9px 13px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: inherit; outline-color: var(--accent) }
@@ -68,7 +70,7 @@
 <body>
 <header>
   <div class="wrap">
-    <div class="bar"><h1>AI <span>News</span></h1><span id="updated" class="muted"></span><span class="grow"></span><div id="lang"></div></div>
+    <div class="bar"><h1>AI <span>News</span></h1><span id="updated" class="muted"></span><span class="grow"></span><div id="account"></div><div id="lang"></div></div>
     <nav id="tabs" class="row"></nav>
   </div>
 </header>
@@ -76,6 +78,7 @@
 <footer class="wrap muted"></footer>
 <script type="module">
 import { search, newsFields, repoFields } from './search.js'
+import { createSync } from './sync.js'
 const $ = s => document.querySelector(s)
 
 // Tiny DOM builder: text goes into text nodes and links must be http(s), so feed content can't inject HTML.
@@ -103,6 +106,8 @@ const UI = {
     repoCats: {}, // config.json names are already in English
     today: 'Today', yesterday: 'Yesterday', nothing: 'Nothing found', comments: 'comments', more: 'Show more', less: 'Show less',
     unread: n => `${n} unread`, markRead: 'Mark as read', markUnread: 'Mark as unread', markAll: 'Mark all read', undo: 'Undo',
+    signIn: 'Sign in with Google', signOut: 'Sign out', syncHint: 'Shares read marks between your devices', syncedAs: email => `Read marks are shared between devices: ${email}`,
+    signInFailed: 'Sign-in failed, try again', popupBlocked: 'The browser blocked the sign-in window, press again',
     noDigest: 'The digest will appear after the next collection run.',
     digest: when => `Top stories of the last 24 hours · ${when}`,
     found: n => `Found: ${n}`,
@@ -125,6 +130,8 @@ const UI = {
     repoCats: { 'AI coding': 'AI для разработки', 'Agent plugins & skills': 'Плагины и навыки агентов', Metaframeworks: 'Метафреймворки', 'Token & inference optimization': 'Оптимизация токенов и инференса', 'Agents & LLM frameworks': 'Агенты и LLM-фреймворки', 'Workflows & automation': 'Воркфлоу и автоматизация', 'Models & local inference': 'Модели и локальный запуск', 'Media generation': 'Генерация медиа', 'Trading & investing': 'Трейдинг и инвестиции' },
     today: 'Сегодня', yesterday: 'Вчера', nothing: 'Ничего не найдено', comments: 'обсуждение', more: 'Показать полностью', less: 'Свернуть',
     unread: n => `Непрочитанных: ${n}`, markRead: 'Отметить прочитанным', markUnread: 'Вернуть в непрочитанные', markAll: 'Всё прочитано', undo: 'Отменить',
+    signIn: 'Войти через Google', signOut: 'Выйти', syncHint: 'Прочитанное станет общим для всех твоих устройств', syncedAs: email => `Прочитанное общее на всех устройствах: ${email}`,
+    signInFailed: 'Войти не получилось, попробуй ещё раз', popupBlocked: 'Браузер заблокировал окно входа, нажми ещё раз',
     noDigest: 'Сводка появится после следующего сбора.',
     digest: when => `Главное за сутки · ${when}`,
     found: n => `Найдено: ${n}`,
@@ -167,7 +174,7 @@ function markCut(root) {
   }
 }
 
-// Ids of read news, repositories and digest points live in this browser's localStorage. An item is read once it has been scrolled past, its link is opened,
+// Ids of read news, repositories and digest points live in this browser's localStorage, and sync.js shares them between the devices of a signed-in visitor. An item is read once it has been scrolled past, its link is opened,
 // its description is expanded or its dot is clicked. One turned back to unread with the dot is kept: scrolling past
 // doesn't mark it again. Of the ids that are
 // not in data.json now the last 5000 stay: a popular repository can drop out for a day and come back.
@@ -175,9 +182,30 @@ const loadIds = key => { try { return new Set(JSON.parse(localStorage.getItem(ke
 const newsId = n => n.id
 const repoId = r => r.name
 const pointId = p => `digest:${[...p.ids].sort().join('+')}` // the same in every language and as long as the story has the same sources
-const saveIds = (key, ids) => {
+const trimIds = ids => {
   const now = new Set([...data.news.map(newsId), ...data.repos.map(repoId), ...(data.digest?.[data.langs[0]] ?? []).map(pointId)])
-  localStorage.setItem(key, JSON.stringify([...[...ids].filter(id => !now.has(id)).slice(-5000), ...[...ids].filter(id => now.has(id))]))
+  return [...[...ids].filter(id => !now.has(id)).slice(-5000), ...[...ids].filter(id => now.has(id))]
+}
+const saveIds = (key, ids) => localStorage.setItem(key, JSON.stringify(trimIds(ids)))
+const sync = createSync({
+  load: () => ({ read: loadIds('read'), keep: loadIds('keep') }),
+  store: marks => {
+    read = marks.read
+    saveIds('read', read)
+    saveIds('keep', marks.keep)
+    paintRead()
+  },
+  trim: trimIds,
+  onchange: () => paintAccount(),
+})
+function paintAccount() {
+  if (!sync.enabled) return
+  $('#account').replaceChildren(...(sync.signedIn
+    ? [h('button', { title: sync.email && T.syncedAs(sync.email), onclick: sync.signOut }, T.signOut)]
+    : [
+      sync.error ? h('span', { class: 'muted', role: 'status' }, sync.error === 'auth/popup-blocked' ? T.popupBlocked : T.signInFailed) : '',
+      h('button', { title: T.syncHint, onclick: sync.signIn, onpointerenter: () => sync.prepare().catch(() => {}), onfocus: () => sync.prepare().catch(() => {}) }, T.signIn),
+    ]))
 }
 let read = loadIds('read')
 function setRead(ids, on, keep = false) {
@@ -189,6 +217,7 @@ function setRead(ids, on, keep = false) {
   }
   saveIds('read', read)
   saveIds('keep', kept)
+  sync.changed(ids, on ? 'read' : keep ? 'keep' : 'unread')
   paintRead()
 }
 // Scrolled past = left through the top after at least SEEN ms on screen, so a jump down the page marks nothing.
@@ -380,6 +409,7 @@ function render() {
   document.documentElement.lang = S.lang
   $('#updated').textContent = T.updated(ago(data.updatedAt))
   $('#lang').replaceChildren(seg(Object.fromEntries(Object.keys(UI).map(l => [l, l.toUpperCase()])), S.lang, lang => { localStorage.setItem('lang', lang); set({ lang }) }))
+  paintAccount()
   $('#tabs').replaceChildren(...TABS.map(tab => h('button', { 'data-tab': tab, 'aria-pressed': String(tab === S.tab), onclick: () => { location.hash = tab } }, T.tabs[tab], counter(tabIds[tab]()))))
   $('main').replaceChildren(...[{ digest: digestView, news: newsView, repos: reposView }[S.tab]()].flat(Infinity))
   markCut($('main'))
@@ -401,6 +431,7 @@ if (!data) {
   addEventListener('pagehide', leave)
   addEventListener('visibilitychange', () => { if (document.hidden) leave() })
   render()
+  sync.start()
 }
 </script>
 </body>
