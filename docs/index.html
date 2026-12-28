@@ -30,6 +30,8 @@
   #account { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px }
   #account:empty { display: none }
   @media (max-width: 480px) { #tabs { gap: 2px } #tabs button { padding: 5px 8px; font-size: 14px } }
+  .row.end { justify-content: flex-end }
+  .row.end button { color: var(--new); font-weight: 600 }
   .filters { display: grid; gap: 8px; margin: 18px 0 4px }
   input[type="search"] { font: inherit; width: 100%; padding: 9px 13px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: inherit; outline-color: var(--accent) }
   h2 { margin: 26px 0 10px; font-size: 12.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .07em; color: var(--muted) }
@@ -105,7 +107,7 @@ const UI = {
     views: { new: 'New in the last 30 days', top: 'Popular, pushed this week' },
     repoCats: {}, // config.json names are already in English
     today: 'Today', yesterday: 'Yesterday', nothing: 'Nothing found', comments: 'comments', more: 'Show more', less: 'Show less',
-    unread: n => `${n} unread`, markRead: 'Mark as read', markUnread: 'Mark as unread', markAll: 'Mark all read', undo: 'Undo',
+    unread: n => `${n} unread`, markRead: 'Mark as read', markUnread: 'Mark as unread', markAll: 'Mark all read', markTab: n => `Mark the whole tab read (${n})`, undo: 'Undo',
     signIn: 'Sign in with Google', signOut: 'Sign out', syncHint: 'Shares read marks between your devices', syncedAs: email => `Read marks are shared between devices: ${email}`,
     signInFailed: 'Sign-in failed, try again', popupBlocked: 'The browser blocked the sign-in window, press again',
     noDigest: 'The digest will appear after the next collection run.',
@@ -129,7 +131,7 @@ const UI = {
     // config.json repoCategories names; a category missing here shows its English name
     repoCats: { 'AI coding': 'AI для разработки', 'Agent plugins & skills': 'Плагины и навыки агентов', Metaframeworks: 'Метафреймворки', 'Token & inference optimization': 'Оптимизация токенов и инференса', 'Agents & LLM frameworks': 'Агенты и LLM-фреймворки', 'Workflows & automation': 'Воркфлоу и автоматизация', 'Models & local inference': 'Модели и локальный запуск', 'Media generation': 'Генерация медиа', 'Trading & investing': 'Трейдинг и инвестиции' },
     today: 'Сегодня', yesterday: 'Вчера', nothing: 'Ничего не найдено', comments: 'обсуждение', more: 'Показать полностью', less: 'Свернуть',
-    unread: n => `Непрочитанных: ${n}`, markRead: 'Отметить прочитанным', markUnread: 'Вернуть в непрочитанные', markAll: 'Всё прочитано', undo: 'Отменить',
+    unread: n => `Непрочитанных: ${n}`, markRead: 'Отметить прочитанным', markUnread: 'Вернуть в непрочитанные', markAll: 'Всё прочитано', markTab: n => `Прочитать всю вкладку (${n})`, undo: 'Отменить',
     signIn: 'Войти через Google', signOut: 'Выйти', syncHint: 'Прочитанное станет общим для всех твоих устройств', syncedAs: email => `Прочитанное общее на всех устройствах: ${email}`,
     signInFailed: 'Войти не получилось, попробуй ещё раз', popupBlocked: 'Браузер заблокировал окно входа, нажми ещё раз',
     noDigest: 'Сводка появится после следующего сбора.',
@@ -181,9 +183,16 @@ function markCut(root) {
 const loadIds = key => { try { return new Set(JSON.parse(localStorage.getItem(key))) } catch { return new Set() } }
 const newsId = n => n.id
 const repoId = r => r.name
-const pointId = p => `digest:${[...p.ids].sort().join('+')}` // the same in every language and as long as the story has the same sources
+// Claude writes the digest separately for each language, so stories and their sources can differ. A point about the same
+// news as a point of the first language shares its id: read in one language is read in the other.
+const digestPoints = lang => data.digest?.[lang] ?? data.digest?.[data.langs[0]] ?? []
+const pointId = p => {
+  const first = digestPoints(data.langs[0])
+  const same = first.includes(p) ? p : first.find(q => q.ids.some(id => p.ids.includes(id))) ?? p
+  return `digest:${[...same.ids].sort().join('+')}`
+}
 const trimIds = ids => {
-  const now = new Set([...data.news.map(newsId), ...data.repos.map(repoId), ...(data.digest?.[data.langs[0]] ?? []).map(pointId)])
+  const now = new Set([...data.news.map(newsId), ...data.repos.map(repoId), ...data.langs.flatMap(digestPoints).map(pointId)])
   return [...[...ids].filter(id => !now.has(id)).slice(-5000), ...[...ids].filter(id => now.has(id))]
 }
 const saveIds = (key, ids) => localStorage.setItem(key, JSON.stringify(trimIds(ids)))
@@ -267,36 +276,44 @@ function paintRead() {
     dot.title = label
     dot.setAttribute('aria-label', label)
   }
-  for (const el of document.querySelectorAll('h2.list')) el.paint()
+  for (const btn of document.querySelectorAll('button.all')) btn.paint()
   for (const el of document.querySelectorAll('.count')) {
-    if (!el.ids) continue
     const n = el.ids.filter(id => !read.has(id)).length
-    el.textContent = n || ''
+    el.textContent = !n ? '' : el.label ? el.label(n) : n
     el.title = n ? T.unread(n) : ''
   }
 }
 // Unread count of the given items, for a tab or a category button. The space before it is for screen readers and copying.
 const counter = ids => [' ', Object.assign(h('span', { class: 'count' }), { ids })]
-// Heading of a list with its unread count and a button that marks the whole list, with undo.
-function listHead(text, all) {
+// Button that marks all the given items as read, with undo. label(n) is its text while n of them are unread.
+function markAllButton(all, label) {
   let undo = null
-  const count = h('span', { class: 'count' })
-  const btn = h('button', { onclick: () => {
-    const ids = undo ?? all.filter(id => !read.has(id))
-    const on = !undo
-    undo = on ? ids : null
-    setRead(ids, on)
+  const unread = () => all.filter(id => !read.has(id))
+  const btn = h('button', { class: 'all', onclick: () => {
+    if (undo) {
+      const { ids, kept } = undo
+      undo = null
+      setRead(ids, false)
+      if (kept.length) setRead(kept, false, true)
+    } else {
+      const ids = unread(), keep = loadIds('keep')
+      undo = { ids, kept: ids.filter(id => keep.has(id)) }
+      setRead(ids, true)
+    }
   } })
-  const el = h('h2', { class: 'list' }, text, h('span', { class: 'grow' }), count, btn)
-  el.paint = () => {
-    const n = all.filter(id => !read.has(id)).length
+  btn.paint = () => {
+    const n = unread().length
     if (n) undo = null
-    count.textContent = n ? T.unread(n) : ''
-    btn.textContent = undo ? T.undo : T.markAll
+    btn.textContent = undo ? T.undo : label(n)
     btn.hidden = !n && !undo
   }
-  return el
+  return btn
 }
+// Heading of a list with its unread count and a button that marks the whole list.
+const listHead = (text, all) => h('h2', { class: 'list' }, text, h('span', { class: 'grow' }),
+  Object.assign(h('span', { class: 'count' }), { ids: all, label: n => T.unread(n) }), markAllButton(all, () => T.markAll))
+// Marks everything the tab can show, whatever filters are chosen. The digest is a single list, so its heading has this already.
+const tabButton = tab => h('div', { class: 'row end' }, markAllButton(tabIds[tab](), T.markTab))
 // Attributes for a link: a click, Enter or a middle click marks the items as read.
 const opens = (...ids) => ({ onclick: () => setRead(ids, true), onauxclick: e => { if (e.button === 1) setRead(ids, true) } })
 const dot = id => h('button', { class: 'dot', onclick: () => { const on = !read.has(id); setRead([id], on, !on) } })
@@ -323,12 +340,12 @@ const seg = (opts, cur, pick, extra = () => null) => h('div', { class: 'row' }, 
 function digestView() {
   const d = data.digest
   if (!d) return h('p', { class: 'muted' }, T.noDigest)
-  const lang = d[S.lang] ? S.lang : data.langs[0]
+  const points = digestPoints(S.lang)
   const byId = new Map(data.news.map(n => [n.id, n]))
   const when = new Date(d.date).toLocaleString(S.lang, { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })
   return [
-    listHead(T.digest(when), d[lang].map(pointId)),
-    h('ol', { class: 'digest' }, d[lang].map(p =>
+    listHead(T.digest(when), points.map(pointId)),
+    h('ol', { class: 'digest' }, points.map(p =>
       h('li', { 'data-id': pointId(p) }, dot(pointId(p)), p.text, h('div', { class: 'meta' }, p.ids.map(id => byId.get(id)).filter(Boolean).map(n => h('a', { href: n.url, title: tr(n, 'title'), ...opens(n.id, pointId(p)) }, n.source)))))),
   ]
 }
@@ -362,7 +379,8 @@ function newsView() {
       searchBox(T.searchNews, draw),
       seg({ '': T.allSources, ...T.group }, S.group, group => set({ group })),
       seg({ '': T.allTopics, ...T.cat }, S.cat, cat => set({ cat }), cat => cat && counter(pool.filter(n => n.category === cat).map(newsId))),
-      seg(T.days, S.days, days => set({ days }))),
+      seg(T.days, S.days, days => set({ days })),
+      tabButton('news')),
     list,
   ]
 }
@@ -393,14 +411,15 @@ function reposView() {
       seg(T.views, S.view, view => set({ view })),
       h('div', { class: 'row' },
         h('button', { 'aria-pressed': String(!S.cats.size), onclick: () => { S.cats.clear(); render() } }, T.allCats),
-        data.repoCats.map(c => h('button', { 'aria-pressed': String(S.cats.has(c)), onclick: () => toggle(c) }, T.repoCats[c] ?? c, counter(pool.filter(r => r.cats.includes(c)).map(repoId)))))),
+        data.repoCats.map(c => h('button', { 'aria-pressed': String(S.cats.has(c)), onclick: () => toggle(c) }, T.repoCats[c] ?? c, counter(pool.filter(r => r.cats.includes(c)).map(repoId))))),
+      tabButton('repos')),
     list,
   ]
 }
 
 // What each tab can show at most: the News tab's longest period is a week, data.json keeps a little more.
 const tabIds = {
-  digest: () => (data.digest?.[data.langs[0]] ?? []).map(pointId),
+  digest: () => digestPoints(S.lang).map(pointId),
   news: () => data.news.filter(n => Date.parse(n.date) >= Date.now() - 7 * 864e5).map(newsId),
   repos: () => data.repos.map(repoId),
 }
