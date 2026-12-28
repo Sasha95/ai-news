@@ -109,7 +109,7 @@ const UI = {
     today: 'Today', yesterday: 'Yesterday', nothing: 'Nothing found', comments: 'comments', more: 'Show more', less: 'Show less',
     unread: n => `${n} unread`, markRead: 'Mark as read', markUnread: 'Mark as unread', markAll: 'Mark all read', markTab: n => `Mark the whole tab read (${n})`, undo: 'Undo',
     signIn: 'Sign in with Google', signOut: 'Sign out', syncHint: 'Shares read marks between your devices', syncedAs: email => `Read marks are shared between devices: ${email}`,
-    signInFailed: 'Sign-in failed, try again', popupBlocked: 'The browser blocked the sign-in window, press again',
+    syncFailed: 'Read marks are not syncing', signInFailed: 'Sign-in failed, try again', popupBlocked: 'The browser blocked the sign-in window, press again',
     noDigest: 'The digest will appear after the next collection run.',
     digest: when => `Top stories of the last 24 hours · ${when}`,
     found: n => `Found: ${n}`,
@@ -133,7 +133,7 @@ const UI = {
     today: 'Сегодня', yesterday: 'Вчера', nothing: 'Ничего не найдено', comments: 'обсуждение', more: 'Показать полностью', less: 'Свернуть',
     unread: n => `Непрочитанных: ${n}`, markRead: 'Отметить прочитанным', markUnread: 'Вернуть в непрочитанные', markAll: 'Всё прочитано', markTab: n => `Прочитать всю вкладку (${n})`, undo: 'Отменить',
     signIn: 'Войти через Google', signOut: 'Выйти', syncHint: 'Прочитанное станет общим для всех твоих устройств', syncedAs: email => `Прочитанное общее на всех устройствах: ${email}`,
-    signInFailed: 'Войти не получилось, попробуй ещё раз', popupBlocked: 'Браузер заблокировал окно входа, нажми ещё раз',
+    syncFailed: 'Прочитанное не синхронизируется', signInFailed: 'Войти не получилось, попробуй ещё раз', popupBlocked: 'Браузер заблокировал окно входа, нажми ещё раз',
     noDigest: 'Сводка появится после следующего сбора.',
     digest: when => `Главное за сутки · ${when}`,
     found: n => `Найдено: ${n}`,
@@ -210,7 +210,7 @@ const sync = createSync({
 function paintAccount() {
   if (!sync.enabled) return
   $('#account').replaceChildren(...(sync.signedIn
-    ? [h('button', { title: sync.email && T.syncedAs(sync.email), onclick: sync.signOut }, T.signOut)]
+    ? [sync.failed ? h('span', { class: 'muted', role: 'status' }, T.syncFailed) : '', h('button', { title: sync.email && T.syncedAs(sync.email), onclick: sync.signOut }, T.signOut)]
     : [
       sync.error ? h('span', { class: 'muted', role: 'status' }, sync.error === 'auth/popup-blocked' ? T.popupBlocked : T.signInFailed) : '',
       h('button', { title: T.syncHint, onclick: sync.signIn, onpointerenter: () => sync.prepare().catch(() => {}), onfocus: () => sync.prepare().catch(() => {}) }, T.signIn),

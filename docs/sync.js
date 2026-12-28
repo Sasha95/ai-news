@@ -10,7 +10,8 @@ const FIREBASE = {
 
 const SDK = 'https://www.gstatic.com/firebasejs/13.5.1'
 const PUSH_EVERY = 10_000 // ms; scrolling marks items one by one, and every push is a billed write
-const PULL_EVERY = 30_000
+const PULL_EVERY = 60_000 // while the page is on screen
+const PULL_ON_RETURN = 5_000 // coming back to the page fetches at once, but not more often than this
 
 // localStorage: `syncOwner` is the account the local marks belong to, `syncOn` is set while signed in,
 // `pending` holds marks not sent yet: id -> 'read', 'unread' or 'keep' (unread, and scrolling past doesn't change it).
@@ -24,7 +25,7 @@ function applyTo({ read, keep }, marks) {
 }
 
 // load() returns the local marks as { read, keep } sets, store() replaces them, trim() turns a set into
-// the array worth keeping, onchange() is called when `signedIn` or `error` changes.
+// the array worth keeping, onchange() is called when `signedIn`, `error` or `failed` changes.
 export function createSync({ load, store, trim, onchange }) {
   let sdk, user, timer, busy, again, pulledAt = 0
   const sync = {
@@ -32,14 +33,19 @@ export function createSync({ load, store, trim, onchange }) {
     signedIn: !!FIREBASE && !!localStorage.getItem('syncOn'),
     email: '',
     error: '', // Firebase error code of the last failed sign-in
+    failed: false, // the last exchange of marks didn't go through
     prepare, signIn, signOut, changed,
     start() {
       if (!FIREBASE) return
       if (sync.signedIn) prepare().catch(console.warn)
+      const pull = age => { if (!document.hidden && Date.now() - pulledAt >= age) exchange() }
       document.addEventListener('visibilitychange', () => {
-        if (document.hidden ? Object.keys(loadPending()).length : Date.now() - pulledAt > PULL_EVERY) exchange()
+        if (!document.hidden) pull(PULL_ON_RETURN)
+        else if (Object.keys(loadPending()).length) exchange()
       })
+      addEventListener('focus', () => pull(PULL_ON_RETURN)) // switching windows on a computer doesn't hide the page
       addEventListener('online', exchange)
+      setInterval(() => pull(PULL_EVERY), PULL_EVERY)
     },
   }
 
@@ -112,7 +118,11 @@ export function createSync({ load, store, trim, onchange }) {
     if (busy) { again = true; return busy }
     clearTimeout(timer)
     timer = null
-    busy = run(user).catch(console.warn)
+    busy = run(user).then(() => false, e => { console.warn(e); return true }).then(failed => {
+      if (failed === sync.failed) return
+      sync.failed = failed
+      onchange()
+    })
     await busy
     busy = null
     if (again) { again = false; await exchange() }
