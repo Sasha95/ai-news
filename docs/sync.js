@@ -1,7 +1,12 @@
 // Optional sign-in with Google that shares read marks between a visitor's devices.
-// Setup: README.md, section "Read marks on several devices". While this is null, the site shows no sign-in button.
+// Setup: README.md, section "Read marks on several devices". If this is null, the site shows no sign-in button.
 // The values are public by design: access is limited by firestore.rules and the project's authorized domains.
-const FIREBASE = null
+const FIREBASE = {
+  apiKey: 'AIzaSyCtY-ni5OsXKdCKf45X1sRTFh4KdNGcM_A',
+  authDomain: 'ai-news-3c7dc.firebaseapp.com',
+  projectId: 'ai-news-3c7dc',
+  appId: '1:1088786915254:web:150744e4e7c30e70edab17',
+}
 
 const SDK = 'https://www.gstatic.com/firebasejs/13.5.1'
 const PUSH_EVERY = 10_000 // ms; scrolling marks items one by one, and every push is a billed write

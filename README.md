@@ -72,7 +72,7 @@ The site has no server, so read marks stay in the browser. To let visitors share
 3. Firestore Database → create a database in production mode → Rules → paste `firestore.rules` and publish. The rules let everyone read and write only their own marks.
 4. Project settings → Your apps → add a web app and copy its `firebaseConfig` into `FIREBASE` in `docs/sync.js`. These values are public by design; they are not a secret.
 
-Firestore gets one document per signed-in visitor, with the ids of read items; Firebase Authentication keeps their Google name, email and picture. Visitors who don't sign in never contact Firebase. A fork needs its own project.
+Firestore gets one document per signed-in visitor, with the ids of read items; Firebase Authentication keeps their Google name, email and picture. Visitors who don't sign in never contact Firebase. A fork needs its own project, or `FIREBASE = null` to turn sign-in off: this site's project accepts sign-ins only from its own domain.
 
 ## Whose subscription is used
 
