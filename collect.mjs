@@ -394,6 +394,7 @@ if (process.argv.includes('--check')) {
   await inPool(found, async r => { r.lines = await suspicious(`https://github.com/${r.name}`) }, 8)
   for (const part of await Promise.all(inChunks(found.filter(r => r.lines), judge, 6))) for (const { r, trap, why } of part) Object.assign(r, { trap, why })
   for (const { name, lines, trap, why } of found) console.log(`${trap ? 'TRAP' : 'ok'} ${name}: ${why ?? 'nothing suspicious found'}${lines.replace(/^(?=.)/gm, '\n     ').replace(/\n\n/g, '\n')}`)
+  await new Promise(done => process.stdout.write('', done)) // process.exit() cuts off what is still being printed
   process.exit()
 }
 
