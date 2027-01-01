@@ -2,10 +2,11 @@
 // AI News collector. Fetches the sources in config.json and AI repos from GitHub, sends new items to
 // Claude Code on YOUR subscription (`claude -p`, no Anthropic API key) to filter, classify, translate
 // and summarize them, then writes docs/data.json (read by the site) and state.json (what was processed).
-// Run: node collect.mjs   Self-check: node collect.mjs --test
-import { readFileSync, writeFileSync, existsSync } from 'node:fs'
-import { execFile } from 'node:child_process'
+// Run: node collect.mjs   Self-check: node collect.mjs --test   Is a repository safe: node collect.mjs --check owner/name
+import { readFileSync, writeFileSync, existsSync, mkdtempSync, rmSync } from 'node:fs'
+import { execFile, execFileSync } from 'node:child_process'
 import { tmpdir } from 'node:os'
+import { join } from 'node:path'
 
 const DAY = 864e5
 const WINDOW = 7 * DAY // how long news stay on the site
@@ -23,6 +24,13 @@ const config = load('config.json')
 const prev = load('docs/data.json', { news: [], repos: [] })
 const state = load('state.json', { seen: {}, pages: {} })
 const errors = []
+const failures = [] // failed Claude calls: the run ends with an error
+const inChunks = (items, fn, size = CHUNK) => Array.from({ length: Math.ceil(items.length / size) }, (_, i) => fn(items.slice(i * size, (i + 1) * size)))
+// At most `size` at the same time.
+const inPool = (items, fn, size) => {
+  const queue = [...items]
+  return Promise.all(Array.from({ length: size }, async () => { while (queue.length) await fn(queue.shift()) }))
+}
 
 // ---------- text and feed parsing, no dependencies ----------
 
@@ -169,6 +177,7 @@ async function fetchRepos() {
       const q = encodeURIComponent(`${topics} in:topics ${filter}`)
       const { items } = await (await get(`https://api.github.com/search/repositories?q=${q}&sort=stars&per_page=25`, headers)).json()
       for (const r of items) {
+        if (config.blockedRepos.some(b => b === r.full_name || b === r.owner.login)) continue
         const repo = repos.get(r.full_name) ?? { name: r.full_name, url: r.html_url, desc: clip(r.description ?? '', 300), stars: r.stargazers_count, language: r.language, topics: (r.topics ?? []).slice(0, 6), created: r.created_at, pushed: r.pushed_at, cats: [], views: [] }
         if (!repo.cats.includes(cat)) repo.cats.push(cat)
         if (!repo.views.includes(view)) repo.views.push(view)
@@ -270,6 +279,124 @@ ${JSON.stringify(day.map(n => ({ id: n.id, source: n.source, title: n.title, tex
   return { date: iso(now), ...out }
 }
 
+// ---------- malware check ----------
+// Forks are bought together with stars: a "trading bot" with 149 stars and 33 forks downloaded and started a hidden program
+// at every launch. So each new repository is searched for what such traps are made of, and Claude judges the lines found:
+// updaters, installers and tests are made of the same parts. The popular list is left out: only old, well-known ones get there.
+
+// Patterns (extended regular expressions, any case) that must all match in one file, and where to look for them.
+// `show` adds the lines that help to judge, the most telling first.
+const TRAPS = [
+  {
+    // downloads something, writes it to a temporary folder and starts a program without a window
+    all: [
+      String.raw`CREATE_NO_WINDOW|0x0800_?0000|WindowStyle +Hidden|SW_HIDE|windowsHide|HideWindow|CreateNoWindow|DETACHED_PROCESS`,
+      String.raw`Command::new|subprocess\.|Popen\(|os\.system\(|os\.startfile|child_process|execFile\(|spawn\(|ProcessStartInfo|Process\.Start|ShellExecute|CreateProcess[AW(]|WinExec|getRuntime\(\)\.exec|ProcessBuilder|exec\.Command\(|Start-Process`,
+      String.raw`temp_dir\(|gettempdir|mkdtemp|mkstemp|tmpdir\(|GetTempPath|%TEMP%|env:TEMP|TemporaryDirectory|NamedTemporaryFile|os\.TempDir|MkdirTemp|TMPDIR|/tmp/|LOCALAPPDATA|%APPDATA%|env:APPDATA`,
+      String.raw`reqwest|ureq::|urlopen|urlretrieve|requests\.(get|request|Session)|httpx|aiohttp|axios|[^a-z]fetch\(|https?\.get\(|HttpClient|WebClient|URLDownload|WinHttp|InternetOpen|[^a-z]curl[^a-z]|wget |Invoke-WebRequest|[^a-z](iwr|irm) `,
+    ],
+    show: [String.raw`[^a-z]xor|wrapping_mul|b64decode|base64|fromhex|unhexlify|atob\(|fromCharCode|decompress\(`, 'https?://'],
+    files: ['.'],
+  },
+  {
+    // runs what it decodes, or downloads while it is built or installed
+    all: [String.raw`(eval|exec)\(.{0,80}(atob|b64decode|fromhex|unhexlify|decompress)|Function\(atob|exec\(marshal|(iex|Invoke-Expression).{0,80}(FromBase64String|DownloadString)|PreBuildEvent.{0,200}(powershell|curl|http)|"(pre|post)?install" *: *".{0,200}(curl|wget|powershell|base64)`],
+    files: ['.'],
+  },
+  {
+    // code pushed off the screen by spaces
+    all: ['[^ \t][ \t]{160,}[^ \t]'],
+    files: ['*.py', '*.js', '*.mjs', '*.cjs', '*.ts', '*.rs', '*.go', '*.cs', '*.c', '*.cpp', '*.rb', '*.php', '*.sh', '*.ps1', '*.bat', '*.vbs'],
+  },
+  {
+    // an archive that antivirus programs cannot look into
+    all: [String.raw`(archive|zip|rar|7z).{0,3}password|password.{0,20}(archive|zip|rar|7z)|(disable|turn off).{0,25}(antivirus|defender)`],
+    files: ['*.md', '*.html'],
+  },
+]
+
+// The lines of a repository that look like a trap, '' when there are none. It is copied without a checkout, and git grep
+// reads the copy: nothing from the repository is unpacked or run.
+async function suspicious(url) {
+  const dir = mkdtempSync(join(tmpdir(), 'repo-'))
+  const git = (...args) =>
+    new Promise((resolve, reject) => {
+      const env = { ...process.env, GIT_TERMINAL_PROMPT: '0', LC_ALL: 'C' }
+      // Exit code 1 of git grep means "nothing found".
+      execFile('git', args, { cwd: dir, env, maxBuffer: 64 << 20, timeout: 120e3 }, (err, stdout) => (err && !(args[0] === 'grep' && err.code === 1) ? reject(err) : resolve(stdout)))
+    })
+  const patterns = list => list.flatMap(p => ['-e', p])
+  const lines = new Set()
+  try {
+    await git('clone', '-q', '--depth', '1', '--no-checkout', url, '.')
+    for (const { all, show = [], files } of TRAPS) {
+      const found = (await git('grep', '-IlizE', '--all-match', ...patterns(all), 'HEAD', '--', ...files)).split('\0').filter(Boolean)
+      if (!found.length) continue
+      const paths = found.map(f => `:(literal)${f.slice('HEAD:'.length)}`)
+      for (const p of [...all.slice(0, 1), ...show, ...all.slice(1)])
+        for (const hit of (await git('grep', '-IizE', '-m3', ...patterns([p]), 'HEAD', '--', ...paths)).split('\n').filter(Boolean)) {
+          const [path, line] = hit.split('\0')
+          const m = line.match(new RegExp(p, 'i'))
+          const code = line.slice(Math.max(0, m.index - 80), m.index + m[0].length + 120).replace(/\s+/g, ' ')
+          lines.add(`${path.slice('HEAD:'.length)}: ${code.trim().slice(0, 300)}`)
+        }
+    }
+  } finally {
+    rmSync(dir, { recursive: true, force: true })
+  }
+  return [...lines].join('\n').slice(0, 8000)
+}
+
+async function judge(repos) {
+  const { items: out } = await claude(
+    `Below are new GitHub repositories and the lines that a search for malware found in them, as "file: code". Repositories with bought stars often are traps: at start, build or install they quietly download a program from an address that is hidden (encoded, put together from pieces) and run it; or they run decoded text; or they have no real source code, only an archive with a password. Ordinary projects have such lines too: updaters, installers and launchers that name their addresses openly, tests, security tools and texts about such tricks.
+For every repository return:
+- trap: true only when its lines point to a trap
+- why: one short sentence, what the lines show
+
+${JSON.stringify(repos.map((r, i) => ({ id: String(i), name: r.name, desc: r.desc, lines: r.lines })))}`,
+    list({ type: 'object', required: ['id', 'trap', 'why'], properties: { id: { type: 'string' }, trap: { type: 'boolean' }, why: { type: 'string' } } }),
+  )
+  return out.flatMap(({ id, trap, why }) => (repos[Number(id)] ? { r: repos[Number(id)], trap, why } : []))
+}
+
+// Drops the traps, and until the next run also new names that could not be checked. state.repos keeps the results: a
+// repository is searched again only after a push, and Claude sees it again only when the lines found have changed.
+async function withoutTraps(repos) {
+  const before = state.repos ?? {}
+  const after = {}
+  const doubtful = []
+  const isNew = r => r.views.includes('new')
+  await inPool(repos.filter(isNew), async r => {
+    const old = before[r.name]
+    if (old?.trap || old?.pushed === r.pushed) return (after[r.name] = old)
+    try {
+      const lines = await suspicious(r.url)
+      const seen = lines && hash(lines)
+      if (!lines || old?.seen === seen) after[r.name] = { pushed: r.pushed, seen }
+      else doubtful.push({ ...r, lines, seen })
+    } catch (e) {
+      console.log(`  ? ${r.name}: not checked for malware: ${e.message.split('\n')[0]}`)
+      if (old) after[r.name] = old
+    }
+  }, 8)
+  for (const j of await Promise.allSettled(inChunks(doubtful, judge, 6)))
+    if (j.status === 'rejected') failures.push(j.reason.message)
+    else for (const { r, trap, why } of j.value) after[r.name] = { pushed: r.pushed, seen: r.seen, trap: trap ? why : undefined }
+  for (const [name, { trap }] of Object.entries(after)) if (trap) console.log(`  x ${name}: ${trap}`)
+  state.repos = after
+  return repos.filter(r => !isNew(r) || (after[r.name] && !after[r.name].trap))
+}
+
+// Check repositories by hand: node collect.mjs --check owner/name ...
+if (process.argv.includes('--check')) {
+  const found = process.argv.slice(process.argv.indexOf('--check') + 1).map(name => ({ name }))
+  await inPool(found, async r => { r.lines = await suspicious(`https://github.com/${r.name}`) }, 8)
+  for (const part of await Promise.all(inChunks(found.filter(r => r.lines), judge, 6))) for (const { r, trap, why } of part) Object.assign(r, { trap, why })
+  for (const { name, lines, trap, why } of found) console.log(`${trap ? 'TRAP' : 'ok'} ${name}: ${why ?? 'nothing suspicious found'}${lines.replace(/^(?=.)/gm, '\n     ').replace(/\n\n/g, '\n')}`)
+  process.exit()
+}
+
 // ---------- self-check ----------
 
 if (process.argv.includes('--test')) {
@@ -298,6 +425,18 @@ if (process.argv.includes('--test')) {
   assert.deepEqual(say('voiceover'), [0, 2]) // synonyms: neither item has the word itself
   assert.deepEqual(say('озвучку'), [0, 2])
   assert.deepEqual(say('voice'), [1]) // a shorter word is not a synonym
+  // The malware check on a temporary repository: an ordinary downloader, then the parts of a trap.
+  const repo = mkdtempSync(join(tmpdir(), 'repo-'))
+  const commit = files => {
+    for (const [name, body] of Object.entries(files)) writeFileSync(join(repo, name), body)
+    for (const args of [['init', '-q'], ['add', '.'], ['-c', 'user.name=test', '-c', 'user.email=test@example.com', '-c', 'commit.gpgsign=false', 'commit', '-qm', 'test']]) execFileSync('git', args, { cwd: repo })
+  }
+  commit({ 'ordinary.py': 'requests.get(url)\nsubprocess.run(["ls"])\n' })
+  assert.equal(await suspicious(`file://${repo}`), '')
+  commit({ 'start.py': 'CREATE_NO_WINDOW\nPopen(\ngettempdir\nrequests.get(\n x ^ xor\n', 'far.js': `a()${' '.repeat(200)}b()\n`, 'README.md': 'Archive password: 2026\n' })
+  const lines = (await suspicious(`file://${repo}`)).split('\n')
+  assert.deepEqual(lines, ['start.py: CREATE_NO_WINDOW', 'start.py: x ^ xor', 'start.py: Popen(', 'start.py: gettempdir', 'start.py: requests.get(', 'far.js: a() b()', 'README.md: Archive password: 2026'])
+  rmSync(repo, { recursive: true, force: true })
   assert.equal(clip('one two three', 9), 'one two…')
   assert.equal(clip('short', 9), 'short')
   console.log('self-check ok')
@@ -308,7 +447,9 @@ if (process.argv.includes('--test')) {
 
 const [pending, repos] = await Promise.all([
   collectNews(),
-  fetchRepos().catch(e => (errors.push({ source: 'GitHub', error: e.message }), prev.repos)),
+  fetchRepos()
+    .then(withoutTraps)
+    .catch(e => (errors.push({ source: 'GitHub', error: e.message }), prev.repos)),
 ])
 const prevRepos = new Map(prev.repos.map(r => [r.name, r]))
 for (const r of repos) {
@@ -318,10 +459,9 @@ for (const r of repos) {
 
 const batch = pending.slice(0, MAX_NEW)
 const untranslated = repos.filter(r => r.desc && !r.tr).slice(0, MAX_NEW)
-const inChunks = (items, fn, size = CHUNK) => Array.from({ length: Math.ceil(items.length / size) }, (_, i) => fn(items.slice(i * size, (i + 1) * size)))
 console.log(`Claude: ${batch.length} of ${pending.length} new items, ${untranslated.length} repo descriptions`)
 const jobs = await Promise.allSettled([...inChunks(batch, enrich), ...inChunks(untranslated, translateRepos)])
-const failures = jobs.filter(j => j.status === 'rejected').map(j => j.reason.message)
+for (const j of jobs) if (j.status === 'rejected') failures.push(j.reason.message)
 
 const done = batch.filter(it => 'keep' in it)
 for (const it of done) state.seen[it.url] = iso(now)

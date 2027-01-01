@@ -1,0 +1,22 @@
+# One-off: how Claude judges the malware check's findings. Removed before the merge.
+name: try
+on:
+  push:
+    branches: [claude/project-thread-0fkyce]
+permissions:
+  contents: read
+jobs:
+  try:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install Claude Code
+        run: |
+          curl -fsSL https://claude.ai/install.sh | bash -s stable
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - run: node collect.mjs --test
+      - run: node collect.mjs --check walidboulanouar/freefall future-agi/omega context-dot-dev/blood-browser NVlabs/nanolize LiteLoaderCC/LiteloaderCC nexu-io/opentv thom-heinrich/piratecontextprotocol rustyardorg/rustyard andrew-babo/gflow4ai starixs/StarDive web-casa/divemakeup vharness/veriDSH XHToken/spark-ace-harness smixs/fabrika sc117-labs/plinth devxdh/tokrim ashlrai/spool yunjingyu/TruthBenchmark stencil-hq/tern KrisWuli006/k-graph-saas FangKuaiAAA/DSDiveX UCAS-ZTC/Pelago ohackercego/blacktex 51bodila/all-uncensored-ai ACE-Music/ACE-Music-V1-Flash LocalMaxxer/LocalMaxxer OnlyTerp/TerpPilot ThinkFlowLab/openSkydive SSS-Sunshine/QwenDive 51bodila/jailbreak-ai ZSeven-W/craft-flow MieMieeeee/ComfyUI-Mie-Tela heartypicket/solana-rust-arbitrage-bot Alan-su712/PrismQuant 0xh0ll0w/ChartDesk matheusmongarde/carteirada Inertiapiwrench/bitcoin-price-tracker ParakeetTrip/binance-trading-bot 
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
