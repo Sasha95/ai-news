@@ -29987,50 +29987,6 @@
    ]
   },
   {
-   "name": "heartypicket/solana-rust-arbitrage-bot",
-   "url": "https://github.com/heartypicket/solana-rust-arbitrage-bot",
-   "desc": "High-performance Solana DEX arbitrage & trading bot in Rust with a native TUI — triangular arb routed via Jupiter across Raydium, Orca & Meteora with dry-run & risk controls",
-   "stars": 149,
-   "language": "Rust",
-   "topics": [
-    "arbitrage",
-    "arbitrage-bot",
-    "crypto-trading",
-    "defi",
-    "dex",
-    "hft"
-   ],
-   "created": "2026-12-31T05:02:57Z",
-   "pushed": "2026-12-31T08:35:39Z",
-   "cats": [
-    "Trading & investing"
-   ],
-   "views": [
-    "new"
-   ],
-   "tr": {
-    "ru": {
-     "desc": "Высокопроизводительный арбитражный и торговый бот для Solana DEX на Rust с нативным TUI — треугольный арбитраж через Jupiter по Raydium, Orca и Meteora, с dry-run и контролем рисков"
-    }
-   },
-   "tags": [
-    "solana",
-    "арбитраж",
-    "торговый бот",
-    "rust",
-    "jupiter",
-    "raydium",
-    "dex",
-    "криптовалюта",
-    "arbitrage bot",
-    "trading bot",
-    "crypto",
-    "defi",
-    "orca",
-    "meteora"
-   ]
-  },
-  {
    "name": "Naton1/printer",
    "url": "https://github.com/Naton1/printer",
    "desc": "Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call, and order, viewable in a web dashboard. Supports paper and live trading in stocks, options,…",

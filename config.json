@@ -11,6 +11,7 @@
     "Media generation": "text-to-image OR text-to-video OR text-to-speech OR image-generation OR video-generation OR comfyui",
     "Trading & investing": "trading-bot OR algorithmic-trading OR quantitative-trading OR quantitative-finance OR stock-market OR investing"
   },
+  "blockedRepos": ["heartypicket"],
   "sources": [
     { "name": "OpenAI", "url": "https://openai.com/news/rss.xml", "group": "company" },
     { "name": "Anthropic", "url": "https://www.anthropic.com/news", "type": "page", "group": "company" },
