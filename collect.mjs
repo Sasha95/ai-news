@@ -296,7 +296,7 @@ const TRAPS = [
       String.raw`reqwest|ureq::|urlopen|urlretrieve|requests\.(get|request|Session)|httpx|aiohttp|axios|[^a-z]fetch\(|https?\.get\(|HttpClient|WebClient|URLDownload|WinHttp|InternetOpen|[^a-z]curl[^a-z]|wget |Invoke-WebRequest|[^a-z](iwr|irm) `,
     ],
     show: [String.raw`[^a-z]xor|wrapping_mul|b64decode|base64|fromhex|unhexlify|atob\(|fromCharCode|decompress\(`, 'https?://'],
-    files: ['.'],
+    files: ['.', ':!*.md', ':!*.mdx', ':!*.json', ':!*.txt'],
   },
   {
     // runs what it decodes, or downloads while it is built or installed
@@ -351,7 +351,7 @@ async function judge(repos) {
   const { items: out } = await claude(
     `Below are new GitHub repositories and the lines that a search for malware found in them, as "file: code". Repositories with bought stars often are traps: at start, build or install they quietly download a program from an address that is hidden (encoded, put together from pieces) and run it; or they run decoded text; or they have no real source code, only an archive with a password. Ordinary projects have such lines too: updaters, installers and launchers that name their addresses openly, tests, security tools and texts about such tricks.
 For every repository return:
-- trap: true only when its lines point to a trap
+- trap: true only when its lines point to a trap; a fork, a renamed copy or a program that encodes its own code to pass it on is not one by itself
 - why: one short sentence, what the lines show
 
 ${JSON.stringify(repos.map((r, i) => ({ id: String(i), name: r.name, desc: r.desc, lines: r.lines })))}`,

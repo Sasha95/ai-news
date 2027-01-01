@@ -8,7 +8,7 @@ GitHub Actions cron (daily) → node collect.mjs → claude -p (subscription) �
 
 ## How it works
 
-1. `collect.mjs` (Node 20+, no dependencies) fetches the sources in `config.json`: RSS/Atom, Hacker News, HF Daily Papers and pages without RSS (Anthropic, Meta AI). It also searches GitHub for AI repositories in nine categories (AI coding, agent plugins and skills, metaframeworks, token and inference optimization, agents, workflows, models, media generation, trading and investing): new in the last 30 days and popular. New ones need at least 20 stars and 3 forks: hundreds of stars without forks are usually bought, and such repositories often carry malware.
+1. `collect.mjs` (Node 20+, no dependencies) fetches the sources in `config.json`: RSS/Atom, Hacker News, HF Daily Papers and pages without RSS (Anthropic, Meta AI). It also searches GitHub for AI repositories in nine categories (AI coding, agent plugins and skills, metaframeworks, token and inference optimization, agents, workflows, models, media generation, trading and investing): new in the last 30 days and popular. New ones need at least 20 stars and 3 forks: hundreds of stars without forks are usually bought, and such repositories often carry malware. Forks can be bought too, so new ones are also [checked for malware](#malware-check).
 2. New items go to `claude -p`. Claude keeps what is about AI, sets the topic and importance, translates into Russian and English, and writes the daily digest and search tags: keywords and synonyms in both languages.
 3. The result is written to `docs/data.json`, which the site reads. `state.json` keeps track of what has been processed.
 4. `docs/index.html` is the site: the digest; news with filters by source, topic and period; repositories with a category filter; search by meaning in either language (`docs/search.js`): a query for "voiceover" also finds an article about text-to-speech, and a Russian query finds English articles; unread items highlighted on every tab, with read marks kept in the visitor's browser and, after an optional Google sign-in, shared between their devices ([below](#read-marks-on-several-devices)); an EN / RU switch for the interface and the content together, which starts in the browser's language.
@@ -16,9 +16,21 @@ GitHub Actions cron (daily) → node collect.mjs → claude -p (subscription) �
 
 Claude runs without tools, MCP servers, hooks or plugins (`--tools "" --safe-mode --strict-mcp-config`), so feed text is only data to it. `ANTHROPIC_API_KEY` and `ANTHROPIC_AUTH_TOKEN` are removed from the environment: calls always go through the subscription.
 
+## Malware check
+
+A new repository gets on the site only after a check. The collector copies it without a checkout, so nothing from it is unpacked or run, and searches the files for what such traps are made of: a download that starts a hidden program, decoded text that is run, code pushed off the screen by spaces, an archive with a password. Updaters, installers and tests are made of the same parts, so Claude judges the lines found. What it takes for a trap stays off the site; the reason is in the run's log and in `state.json`. A repository is checked again after every push.
+
+The check catches known tricks and proves nothing: read the code before you run anything from the list. To check a repository by hand:
+
+```bash
+node collect.mjs --check owner/name
+```
+
+To keep a repository or everything of its owner off the site, add `owner/name` or `owner` to `blockedRepos` in `config.json`.
+
 ## Running locally
 
-You need Node 20+ and Claude Code signed in to an account with a subscription (`claude`, then `/login`).
+You need Node 20+, git and Claude Code signed in to an account with a subscription (`claude`, then `/login`).
 
 ```bash
 node collect.mjs
@@ -88,6 +100,7 @@ Anthropic documents the `claude setup-token` token for CI and scripts. Still, su
 Everything is in `config.json`:
 
 - `langs` — languages of translations, the digest and search tags. The site's interface strings for each language are in `UI` in `docs/index.html`.
+- `blockedRepos` — repositories (`owner/name`) and owners that never get on the site.
 - `sources` — news sources. `group`: `company`, `media`, `community` or `ru`. Types:
   - no `type` — RSS or Atom at `url`. With `"pages": N` a WordPress feed is also read at `?paged=2..N`: for feeds whose first page holds less than a day of posts. A feed should cover more than a day, since runs are daily and GitHub may start them hours late;
   - `"type": "page"` — a page without RSS. On the first run the links on it are remembered; after that every new link counts as news. Works only if the links are in the page's HTML (no JS rendering);
