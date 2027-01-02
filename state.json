@@ -1,148 +1,5 @@
 {
  "seen": {
-  "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122320/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122312/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/selectel/articles/1121746/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122296/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/bothub/articles/1122308/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/selectel/articles/1118962/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/selectel/articles/1122002/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122286/": "2026-12-19T09:27:53.583Z",
-  "https://latent.space/p/ainews-gpt-live-1-2/": "2026-12-19T09:27:53.583Z",
-  "https://opendingo.com/research/2026-11-popular-websites": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122272/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122040/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1121436/": "2026-12-19T09:27:53.583Z",
-  "https://news.ycombinator.com/item?id=50960937": "2026-12-19T09:27:53.583Z",
-  "https://blog.cappnc.org/blog/alphafold-part-two/": "2026-12-19T09:27:53.583Z",
-  "https://weirdware.io/aurora/cyberpunk-performance.html": "2026-12-19T09:27:53.583Z",
-  "https://dev.meta.ai/models/muse-video": "2026-12-19T09:27:53.583Z",
-  "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1121674/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122260/": "2026-12-19T09:27:53.583Z",
-  "https://avartha.ai/blog/cascaded-approach-to-duplex/": "2026-12-19T09:27:53.583Z",
-  "https://modulovalue.com/blog/bugs-in-a-verified-parser/": "2026-12-19T09:27:53.583Z",
-  "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": "2026-12-19T09:27:53.583Z",
-  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": "2026-12-19T09:27:53.583Z",
-  "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/": "2026-12-19T09:27:53.583Z",
-  "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/": "2026-12-19T09:27:53.583Z",
-  "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/": "2026-12-19T09:27:53.583Z",
-  "https://immich.app/blog/v4.0.0-release": "2026-12-19T09:27:53.583Z",
-  "https://portwatch-vi.xyz/": "2026-12-19T09:27:53.583Z",
-  "https://simonwillison.net/2026/Dec/18/search-open-data-portals/": "2026-12-19T09:27:53.583Z",
-  "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/": "2026-12-19T09:27:53.583Z",
-  "https://dev.meta.ai/models/muse-glimmer": "2026-12-19T09:27:53.583Z",
-  "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key": "2026-12-19T09:27:53.583Z",
-  "https://www.cockroachlabs.com/blog/source-code-protection/": "2026-12-19T09:27:53.583Z",
-  "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/": "2026-12-19T09:27:53.583Z",
-  "https://twitter.com/NeelNanda5/status/2134011578966216936": "2026-12-19T09:27:53.583Z",
-  "https://bongo.cat/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/raft/articles/1122146/": "2026-12-19T09:27:53.583Z",
-  "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/": "2026-12-19T09:27:53.583Z",
-  "https://github.com/V3sr/chonk.cpp": "2026-12-19T09:27:53.583Z",
-  "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/": "2026-12-19T09:27:53.583Z",
-  "https://research.google/blog/mathematical-proof-discovery-with-gemini/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122210/": "2026-12-19T09:27:53.583Z",
-  "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/bothub/articles/1122206/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122204/": "2026-12-19T09:27:53.583Z",
-  "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122196/": "2026-12-19T09:27:53.583Z",
-  "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122188/": "2026-12-19T09:27:53.583Z",
-  "https://therecord.media/british-tax-agency-hacked-and-never-told-victims": "2026-12-19T09:27:53.583Z",
-  "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/": "2026-12-19T09:27:53.583Z",
-  "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc": "2026-12-19T09:27:53.583Z",
-  "https://project-elyx.github.io/ATor/": "2026-12-19T09:27:53.583Z",
-  "https://github.com/emberian/swarmholler": "2026-12-19T09:27:53.583Z",
-  "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/": "2026-12-19T09:27:53.583Z",
-  "https://latent.space/p/databricks-unity-ontology/": "2026-12-19T09:27:53.583Z",
-  "https://simonwillison.net/2026/Dec/18/ijson-pyodide/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1120120/": "2026-12-19T09:27:53.583Z",
-  "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/": "2026-12-19T09:27:53.583Z",
-  "https://news.ycombinator.com/item?id=50954030": "2026-12-19T09:27:53.583Z",
-  "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/": "2026-12-19T09:27:53.583Z",
-  "https://rohan.padhye.org/posts/peer-review-is-broken.html": "2026-12-19T09:27:53.583Z",
-  "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/": "2026-12-19T09:27:53.583Z",
-  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122162/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122160/": "2026-12-19T09:27:53.583Z",
-  "https://github.com/anthropics/rattle": "2026-12-19T09:27:53.583Z",
-  "https://openai.com/index/introducing-gpt-live-1-2/": "2026-12-19T09:27:53.583Z",
-  "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": "2026-12-19T09:27:53.583Z",
-  "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/": "2026-12-19T09:27:53.583Z",
-  "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/": "2026-12-19T09:27:53.583Z",
-  "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/": "2026-12-19T09:27:53.583Z",
-  "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122142/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/naumen/articles/1122128/": "2026-12-19T09:27:53.583Z",
-  "https://latent.space/p/atlassian/": "2026-12-19T09:27:53.583Z",
-  "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/koda/articles/1122122/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122104/": "2026-12-19T09:27:53.583Z",
-  "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959": "2026-12-19T09:27:53.583Z",
-  "https://chalmovsky.com/posts/contabo": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122090/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/amiga_ru/articles/1122088/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122076/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122072/": "2026-12-19T09:27:53.583Z",
-  "https://murugappan.com/long-live-annas-archive/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/astrazeneca/articles/1122026/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122060/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/infostart/articles/1122054/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122048/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1121686/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122032/": "2026-12-19T09:27:53.583Z",
-  "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122020/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122016/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/ru_mts/articles/1118426/": "2026-12-19T09:27:53.583Z",
-  "https://carette.xyz/posts/money_vs_justice/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1122012/": "2026-12-19T09:27:53.583Z",
-  "https://news.ycombinator.com/item?id=50950472": "2026-12-19T09:27:53.583Z",
-  "https://enshittification.peng.ly/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/contentai/articles/1121360/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/studyai/articles/1121456/": "2026-12-19T09:27:53.583Z",
-  "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1121966/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/bar/articles/1121976/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/rostelecom/articles/1121970/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/ibs/articles/1121954/": "2026-12-19T09:27:53.583Z",
-  "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328": "2026-12-19T09:27:53.583Z",
-  "https://openai.com/index/human-oversight-of-ai-research": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/specials/1121838/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/ruvds/articles/1121816/": "2026-12-19T09:27:53.583Z",
-  "https://www.wired.com/story/the-20-most-wired-books-of-all-time/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1121914/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1121896/": "2026-12-19T09:27:53.583Z",
-  "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/skbkontur/articles/1121664/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1121878/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1121884/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/hexlet/articles/1121876/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/companies/ru_mts/articles/1121826/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1121874/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1121866/": "2026-12-19T09:27:53.583Z",
-  "https://habr.com/ru/articles/1121870/": "2026-12-19T09:27:53.583Z",
-  "https://hamel.dev/blog/posts/benchmarks/": "2026-12-19T09:27:53.583Z",
-  "https://openai.com/index/how-we-built-intelligent-ui": "2026-12-19T09:27:53.583Z",
-  "https://openai.com/index/introducing-gpt-live-1-2": "2026-12-19T09:27:53.583Z",
-  "https://www.gr.inc/releases/relic": "2026-12-19T09:27:53.583Z",
-  "https://livingmechanisms.com/blog/piaf-in-shenzhen/": "2026-12-19T09:27:53.583Z",
-  "https://arxiv.org/abs/2612.26424": "2026-12-19T09:27:53.583Z",
-  "https://github.com/tczajka/slow-sort": "2026-12-19T09:27:53.583Z",
-  "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T09:27:53.583Z",
-  "https://openai.com/business/customer-stories/qodo": "2026-12-19T09:27:53.583Z",
-  "https://openai.com/index/market-beyond-your-means": "2026-12-19T09:27:53.583Z",
-  "https://openai.com/index/faster-inference-with-etched": "2026-12-19T09:27:53.583Z",
-  "https://huggingface.co/blog/qwen4-harness-adapters": "2026-12-19T09:27:53.583Z",
-  "https://machinelearning.apple.com/research/scaling-laws-speech-models": "2026-12-19T09:27:53.583Z",
-  "https://huggingface.co/papers/2612.23279": "2026-12-19T09:27:53.583Z",
-  "https://huggingface.co/papers/2612.28817": "2026-12-19T09:27:53.583Z",
-  "https://huggingface.co/papers/2612.29160": "2026-12-19T09:27:53.583Z",
-  "https://huggingface.co/papers/2612.29132": "2026-12-19T09:27:53.583Z",
-  "https://seriot.ch/security/macos_securityd_system.html": "2026-12-19T09:27:53.583Z",
   "https://habr.com/ru/articles/1122248/": "2026-12-20T09:35:15.412Z",
   "https://habr.com/ru/articles/1122564/": "2026-12-20T09:35:15.412Z",
   "https://habr.com/ru/companies/bothub/articles/1122566/": "2026-12-20T09:35:15.412Z",
@@ -1824,7 +1681,25 @@
   "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/": "2027-01-01T20:42:07.304Z",
   "https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html": "2027-01-01T20:42:07.304Z",
   "https://github.com/RoanBrand/espix": "2027-01-01T20:42:07.304Z",
-  "https://huggingface.co/papers/2612.43775": "2027-01-01T20:42:07.304Z"
+  "https://huggingface.co/papers/2612.43775": "2027-01-01T20:42:07.304Z",
+  "https://habr.com/ru/articles/1127574/": "2027-01-02T10:37:22.378Z",
+  "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/": "2027-01-02T10:37:22.378Z",
+  "https://habr.com/ru/articles/1127556/": "2027-01-02T10:37:22.378Z",
+  "https://simonwillison.net/2027/Jan/2/trivial/": "2027-01-02T10:37:22.378Z",
+  "https://habr.com/ru/articles/1127548/": "2027-01-02T10:37:22.378Z",
+  "https://habr.com/ru/articles/1127330/": "2027-01-02T10:37:22.378Z",
+  "https://habr.com/ru/articles/1127368/": "2027-01-02T10:37:22.378Z",
+  "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756": "2027-01-02T10:37:22.378Z",
+  "https://simonwillison.net/2027/Jan/1/2026-in-llms/": "2027-01-02T10:37:22.378Z",
+  "https://habr.com/ru/articles/1127510/": "2027-01-02T10:37:22.378Z",
+  "https://spacexsi.com/legal/terms-of-service": "2027-01-02T10:37:22.378Z",
+  "https://habr.com/ru/articles/1127502/": "2027-01-02T10:37:22.378Z",
+  "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": "2027-01-02T10:37:22.378Z",
+  "https://arxiv.org/abs/2612.49265": "2027-01-02T10:37:22.378Z",
+  "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/": "2027-01-02T10:37:22.378Z",
+  "https://news.ycombinator.com/item?id=51147014": "2027-01-02T10:37:22.378Z",
+  "https://huggingface.co/papers/2612.39189": "2027-01-02T10:37:22.378Z",
+  "https://huggingface.co/papers/2612.48539": "2027-01-02T10:37:22.378Z"
  },
  "pages": {
   "Anthropic": [
@@ -1867,124 +1742,144 @@
   ]
  },
  "repos": {
+  "walidboulanouar/freefall": {
+   "pushed": "2026-12-30T17:25:09Z",
+   "seen": "1xg7kh2"
+  },
+  "doorlessai/explainer-video": {
+   "pushed": "2027-01-01T02:45:05Z",
+   "seen": ""
+  },
   "lymvista/DeskDive": {
    "pushed": "2027-01-01T19:27:35Z",
    "seen": ""
   },
-  "Bndrwe/bob": {
-   "pushed": "2027-01-01T07:56:17Z",
+  "NVlabs/nanolize": {
+   "pushed": "2026-12-30T15:52:33Z",
+   "seen": "vjjdpi"
+  },
+  "LiteLoaderCC/LiteloaderCC": {
+   "pushed": "2026-12-31T13:04:17Z",
    "seen": ""
   },
   "erkamyaman/sleepytoken": {
    "pushed": "2027-01-01T19:57:32Z",
    "seen": ""
   },
-  "LiteLoaderCC/LiteloaderCC": {
-   "pushed": "2026-12-31T13:04:17Z",
+  "pingdotgg/t3os": {
+   "pushed": "2027-01-01T23:29:24Z",
    "seen": ""
   },
   "TiElixir/blender-anything": {
-   "pushed": "2026-12-26T17:43:15Z",
+   "pushed": "2027-01-02T05:40:26Z",
    "seen": ""
   },
-  "pingdotgg/t3os": {
-   "pushed": "2027-01-01T06:57:20Z",
+  "Bndrwe/bob": {
+   "pushed": "2027-01-02T02:27:42Z",
    "seen": ""
   },
-  "DeadInternetStudios/wet-pixels": {
-   "pushed": "2027-01-01T20:13:41Z",
-   "seen": ""
+  "thom-heinrich/piratecontextprotocol": {
+   "pushed": "2026-12-30T11:28:46Z",
+   "seen": "v3lr3b"
   },
-  "fournarin/claymation": {
-   "pushed": "2027-01-01T18:17:58Z",
-   "seen": ""
+  "rustyardorg/rustyard": {
+   "pushed": "2027-01-02T03:16:00Z",
+   "seen": "fd4nxe"
   },
-  "EL4CTEO/rust-blender-mcp": {
-   "pushed": "2026-12-31T22:06:46Z",
-   "seen": ""
+  "andrew-babo/gflow4ai": {
+   "pushed": "2027-01-01T05:46:30Z",
+   "seen": "q49n9y"
+  },
+  "context-dot-dev/blood-browser": {
+   "pushed": "2027-01-02T10:19:27Z",
+   "seen": "uk5i9s"
   },
   "Sudhendra/pretrain-index": {
    "pushed": "2026-12-28T17:55:13Z",
    "seen": ""
   },
-  "mirabase/mirabase": {
-   "pushed": "2027-01-01T20:22:18Z",
+  "fournarin/claymation": {
+   "pushed": "2027-01-02T09:55:39Z",
+   "seen": ""
+  },
+  "anomalyco/bleed": {
+   "pushed": "2027-01-02T08:31:55Z",
+   "seen": ""
+  },
+  "gogoymh/ontology-anything": {
+   "pushed": "2027-01-02T07:59:16Z",
    "seen": ""
   },
   "O2eg/prompt-and-agent-engineering": {
    "pushed": "2026-12-23T20:01:13Z",
    "seen": ""
   },
-  "AgentlyLabs/OpenFactory": {
-   "pushed": "2027-01-01T20:00:55Z",
-   "seen": ""
+  "nexu-io/opentv": {
+   "pushed": "2027-01-02T07:49:00Z",
+   "seen": "196mb6m"
   },
   "maobao-ai/banana3-25d-parallax": {
    "pushed": "2026-12-15T15:16:31Z",
-   "seen": ""
-  },
-  "gogoymh/ontology-anything": {
-   "pushed": "2026-12-28T13:01:30Z",
-   "seen": ""
-  },
-  "doorlessai/explainer-video": {
-   "pushed": "2027-01-01T02:45:05Z",
-   "seen": ""
-  },
-  "adaptyteam/paywall-expert": {
-   "pushed": "2026-12-24T20:35:06Z",
    "seen": ""
   },
   "realMatthewhsu/folkbench-mcp": {
    "pushed": "2026-12-29T16:50:53Z",
    "seen": ""
   },
-  "DeadInternetStudios/unslop-godot": {
-   "pushed": "2026-12-20T22:56:15Z",
+  "adaptyteam/paywall-expert": {
+   "pushed": "2026-12-24T20:35:06Z",
    "seen": ""
   },
   "Jaksenc/icon-design": {
    "pushed": "2026-12-09T23:07:57Z",
    "seen": ""
   },
-  "anomalyco/bleed": {
-   "pushed": "2027-01-01T19:56:08Z",
-   "seen": ""
-  },
-  "clipy-recorder/claude-watch-video": {
-   "pushed": "2026-12-25T05:28:31Z",
-   "seen": ""
-  },
-  "xraymemory/shrooms.md": {
-   "pushed": "2026-12-31T06:50:12Z",
-   "seen": ""
-  },
-  "Jonnyhlkw/muse-xkit": {
-   "pushed": "2027-01-01T15:09:32Z",
-   "seen": ""
-  },
-  "papapitufo/atlas": {
-   "pushed": "2027-01-01T17:29:30Z",
-   "seen": ""
-  },
-  "Intelfy-Co/virality-skills": {
-   "pushed": "2026-12-27T17:59:24Z",
+  "flowith-ai/awesome-gpt-6.3-astra": {
+   "pushed": "2026-12-27T15:25:51Z",
    "seen": ""
   },
   "farrashaykar/not-just-x": {
    "pushed": "2027-01-01T10:35:13Z",
    "seen": ""
   },
-  "flowith-ai/awesome-gpt-6.3-astra": {
-   "pushed": "2026-12-27T15:25:51Z",
+  "xraymemory/shrooms.md": {
+   "pushed": "2026-12-31T06:50:12Z",
+   "seen": ""
+  },
+  "clipy-recorder/claude-watch-video": {
+   "pushed": "2026-12-25T05:28:31Z",
+   "seen": ""
+  },
+  "AgentlyLabs/OpenFactory": {
+   "pushed": "2027-01-02T03:16:02Z",
+   "seen": ""
+  },
+  "papapitufo/atlas": {
+   "pushed": "2027-01-01T17:29:30Z",
+   "seen": ""
+  },
+  "Jonnyhlkw/muse-xkit": {
+   "pushed": "2027-01-01T15:09:32Z",
    "seen": ""
   },
   "xsser/agx": {
    "pushed": "2026-12-17T06:05:49Z",
    "seen": ""
   },
+  "Intelfy-Co/virality-skills": {
+   "pushed": "2026-12-27T17:59:24Z",
+   "seen": ""
+  },
   "Carm1ne6/quant-strategies": {
    "pushed": "2026-12-11T23:41:27Z",
+   "seen": ""
+  },
+  "michaelheina/threejs-cinematic-skill-for-agents": {
+   "pushed": "2026-12-10T16:16:14Z",
+   "seen": ""
+  },
+  "DeadInternetStudios/wet-pixels": {
+   "pushed": "2027-01-02T10:18:36Z",
    "seen": ""
   },
   "nyosegawa/muse-talk": {
@@ -1995,80 +1890,88 @@
    "pushed": "2026-12-22T04:35:12Z",
    "seen": ""
   },
-  "michaelheina/threejs-cinematic-skill-for-agents": {
-   "pushed": "2026-12-10T16:16:14Z",
+  "vharness/veriDSH": {
+   "pushed": "2026-12-26T02:54:39Z",
+   "seen": "j667qr"
+  },
+  "OpenBMB/CPM-o-Desktop": {
+   "pushed": "2026-12-30T06:25:04Z",
    "seen": ""
   },
-  "nanafy/memhole": {
-   "pushed": "2026-12-30T16:19:12Z",
-   "seen": ""
-  },
-  "AgentExams/RSIBench": {
-   "pushed": "2026-12-31T08:19:06Z",
-   "seen": ""
+  "XHToken/spark-ace-harness": {
+   "pushed": "2026-12-31T07:02:59Z",
+   "seen": "1ai35rb"
   },
   "Harrypatria/senior-fde": {
    "pushed": "2027-01-01T12:01:33Z",
-   "seen": ""
-  },
-  "MakiLoop/hello-agent-memory": {
-   "pushed": "2026-12-18T08:12:23Z",
-   "seen": ""
-  },
-  "Misakago/langcore-live2d-studio": {
-   "pushed": "2027-01-01T08:28:39Z",
-   "seen": ""
-  },
-  "inclusionAI/Ling-Harness": {
-   "pushed": "2026-12-24T14:49:25Z",
-   "seen": ""
-  },
-  "coder-xieshijie/dev-skills": {
-   "pushed": "2026-12-29T07:33:26Z",
-   "seen": ""
-  },
-  "LeoBernazzoli/co-op": {
-   "pushed": "2027-01-01T19:55:29Z",
-   "seen": ""
-  },
-  "seandavi/pi-freehand": {
-   "pushed": "2026-12-27T03:02:10Z",
    "seen": ""
   },
   "lokospace-ai/LokoSpace-AI-Desktop": {
    "pushed": "2026-12-30T14:22:30Z",
    "seen": ""
   },
-  "OpenBMB/CPM-o-Desktop": {
-   "pushed": "2026-12-30T06:25:04Z",
+  "AgentExams/RSIBench": {
+   "pushed": "2026-12-31T08:19:06Z",
    "seen": ""
   },
-  "zzz178493/chao-toolbox": {
-   "pushed": "2027-01-01T20:38:30Z",
+  "inclusionAI/Ling-Harness": {
+   "pushed": "2026-12-24T14:49:25Z",
+   "seen": ""
+  },
+  "MakiLoop/hello-agent-memory": {
+   "pushed": "2026-12-18T08:12:23Z",
+   "seen": ""
+  },
+  "TargetZero1/paperbat": {
+   "pushed": "2027-01-02T10:30:49Z",
+   "seen": ""
+  },
+  "coder-xieshijie/dev-skills": {
+   "pushed": "2026-12-29T07:33:26Z",
+   "seen": ""
+  },
+  "AutonomOps/OpenDevv": {
+   "pushed": "2026-12-29T09:46:12Z",
+   "seen": ""
+  },
+  "seandavi/pi-freehand": {
+   "pushed": "2026-12-27T03:02:10Z",
+   "seen": ""
+  },
+  "yigitkucuk/zerogrep": {
+   "pushed": "2026-12-19T11:36:18Z",
    "seen": ""
   },
   "andykog/pi-binder": {
    "pushed": "2026-12-31T09:24:45Z",
    "seen": ""
   },
+  "mirabase/mirabase": {
+   "pushed": "2027-01-02T09:29:06Z",
+   "seen": ""
+  },
+  "ndragun92/gamedev-craft": {
+   "pushed": "2026-12-27T14:26:28Z",
+   "seen": ""
+  },
+  "smixs/fabrika": {
+   "pushed": "2027-01-02T05:31:44Z",
+   "seen": "1ky2jkx"
+  },
   "uclanlp/Awesome-Visual-Tool-Use-Agent": {
    "pushed": "2027-01-01T10:33:17Z",
    "seen": ""
   },
-  "hridaya423/kelvin": {
-   "pushed": "2027-01-01T15:02:33Z",
-   "seen": ""
-  },
-  "chinnac52/Rebill-Graph": {
-   "pushed": "2027-01-01T08:10:53Z",
+  "mikaozhao-dot/hardfence": {
+   "pushed": "2026-12-21T12:23:37Z",
    "seen": ""
   },
   "nethangabrielb/vctx": {
    "pushed": "2027-01-01T02:52:43Z",
    "seen": ""
   },
-  "yigitkucuk/zerogrep": {
-   "pushed": "2026-12-19T11:36:18Z",
+  "zzz178493/chao-toolbox": {
+   "pushed": "2027-01-01T22:39:10Z",
    "seen": ""
   },
   "cocoindex-io/cocomem": {
@@ -2079,128 +1982,148 @@
    "pushed": "2026-12-08T07:02:07Z",
    "seen": ""
   },
-  "mikaozhao-dot/hardfence": {
-   "pushed": "2026-12-21T12:23:37Z",
-   "seen": ""
-  },
   "AlibabaResearch/SparkDiffusion": {
    "pushed": "2026-12-31T04:05:24Z",
    "seen": ""
   },
-  "elourenco/legion-orca-bots": {
-   "pushed": "2026-12-30T19:38:49Z",
+  "RL-MIND/LibRSI": {
+   "pushed": "2026-12-29T05:05:55Z",
    "seen": ""
   },
-  "zach0028/oxil": {
-   "pushed": "2026-12-30T10:20:32Z",
+  "chinnac52/Rebill-Graph": {
+   "pushed": "2027-01-01T22:28:47Z",
    "seen": ""
   },
   "rohitrppatil9188/ferrous-llm": {
    "pushed": "2027-01-01T16:28:57Z",
    "seen": ""
   },
-  "oktin-labs/oktin": {
-   "pushed": "2027-01-01T05:17:19Z",
+  "off-grid-ai/qwen4-phone": {
+   "pushed": "2026-12-28T15:14:33Z",
    "seen": ""
   },
   "openasic-org/OpenNPU": {
    "pushed": "2026-12-29T10:57:29Z",
    "seen": ""
   },
-  "SergiioB/xe-serve": {
-   "pushed": "2027-01-01T19:09:57Z",
+  "devxdh/tokrim": {
+   "pushed": "2027-01-02T08:47:10Z",
+   "seen": "9zzgde"
+  },
+  "zach0028/oxil": {
+   "pushed": "2027-01-02T10:15:18Z",
    "seen": ""
   },
   "rgrluo/anytts-zh": {
    "pushed": "2026-12-30T15:20:16Z",
    "seen": ""
   },
-  "off-grid-ai/qwen4-phone": {
-   "pushed": "2026-12-28T15:14:33Z",
-   "seen": ""
-  },
   "KyokoTanaami/strata-relic": {
    "pushed": "2026-12-31T13:09:11Z",
    "seen": ""
   },
-  "aktor-lab/weight-xray": {
-   "pushed": "2026-12-29T01:58:02Z",
-   "seen": ""
-  },
-  "AutonomOps/OpenDevv": {
-   "pushed": "2026-12-29T09:46:12Z",
-   "seen": ""
-  },
-  "Sisyphbaous-DT-Project/qwen4-35b-a3b-8gb-vram-512k-146toks": {
-   "pushed": "2026-12-10T16:36:14Z",
-   "seen": ""
-  },
-  "andginja/spark.cu": {
-   "pushed": "2027-01-01T20:20:07Z",
+  "oktin-labs/oktin": {
+   "pushed": "2027-01-02T08:33:22Z",
    "seen": ""
   },
   "aktor-lab/Qwen4-TensorFold-FITQ": {
    "pushed": "2026-12-29T01:58:07Z",
    "seen": ""
   },
-  "fashffffffff/flact": {
-   "pushed": "2026-12-16T00:18:05Z",
-   "seen": ""
-  },
-  "913688905/Qwen4-8G-32G-Six-Modes": {
-   "pushed": "2026-12-25T00:24:22Z",
-   "seen": ""
-  },
-  "ashanpicture-hue/narrowband": {
-   "pushed": "2026-12-30T14:28:37Z",
-   "seen": ""
-  },
-  "Anionex/mac-inference-recipes": {
-   "pushed": "2027-01-01T07:22:05Z",
-   "seen": ""
-  },
-  "warpdotdev/open-factory-spec": {
-   "pushed": "2026-12-18T20:14:56Z",
-   "seen": ""
-  },
-  "nagisanzenin/nagi-quant": {
-   "pushed": "2026-12-31T13:43:11Z",
-   "seen": ""
-  },
-  "colombo-77/Trapman": {
-   "pushed": "2027-01-01T18:27:24Z",
+  "andginja/spark.cu": {
+   "pushed": "2027-01-01T20:20:07Z",
    "seen": ""
   },
   "aktor-lab/Qwen4-Basalt-NVFP4": {
    "pushed": "2026-12-30T12:35:33Z",
    "seen": ""
   },
-  "51bodila/awesome-chatgpt-trading": {
-   "pushed": "2026-12-14T19:25:22Z",
+  "Sisyphbaous-DT-Project/qwen4-35b-a3b-8gb-vram-512k-146toks": {
+   "pushed": "2026-12-10T16:36:14Z",
+   "seen": ""
+  },
+  "yunjingyu/TruthBenchmark": {
+   "pushed": "2027-01-01T00:18:53Z",
+   "seen": "1d7ozpo"
+  },
+  "fashffffffff/flact": {
+   "pushed": "2026-12-16T00:18:05Z",
+   "seen": ""
+  },
+  "ashanpicture-hue/narrowband": {
+   "pushed": "2026-12-30T14:28:37Z",
+   "seen": ""
+  },
+  "aktor-lab/weight-xray": {
+   "pushed": "2027-01-02T01:28:44Z",
+   "seen": ""
+  },
+  "913688905/Qwen4-8G-32G-Six-Modes": {
+   "pushed": "2026-12-25T00:24:22Z",
+   "seen": ""
+  },
+  "Anionex/mac-inference-recipes": {
+   "pushed": "2027-01-01T07:22:05Z",
+   "seen": ""
+  },
+  "starixs/StarDive": {
+   "pushed": "2027-01-02T09:23:40Z",
+   "seen": "d2p0vc"
+  },
+  "OraLLMCompress/ora-vllm": {
+   "pushed": "2026-12-30T17:53:37Z",
+   "seen": ""
+  },
+  "nagisanzenin/nagi-quant": {
+   "pushed": "2027-01-02T08:04:36Z",
+   "seen": ""
+  },
+  "warpdotdev/open-factory-spec": {
+   "pushed": "2026-12-18T20:14:56Z",
+   "seen": ""
+  },
+  "LeoBernazzoli/co-op": {
+   "pushed": "2027-01-02T10:35:41Z",
    "seen": ""
   },
   "nassim-arifette/mobile-runner": {
    "pushed": "2026-12-30T14:26:36Z",
    "seen": ""
   },
+  "colombo-77/Trapman": {
+   "pushed": "2027-01-02T09:19:23Z",
+   "seen": ""
+  },
+  "xzx34/PaperDraw": {
+   "pushed": "2027-01-01T22:41:06Z",
+   "seen": ""
+  },
   "HyunSeob/droidpod": {
-   "pushed": "2027-01-01T07:40:37Z",
+   "pushed": "2027-01-02T07:03:46Z",
+   "seen": ""
+  },
+  "51bodila/awesome-chatgpt-trading": {
+   "pushed": "2026-12-14T19:25:22Z",
+   "seen": ""
+  },
+  "KrisWuli006/k-graph-saas": {
+   "pushed": "2027-01-02T05:07:22Z",
+   "seen": "jvmoz4"
+  },
+  "joeseesun/rockshot": {
+   "pushed": "2026-12-22T16:22:52Z",
+   "seen": ""
+  },
+  "postory-io/postory": {
+   "pushed": "2026-12-30T14:39:33Z",
+   "seen": ""
+  },
+  "Misakago/langcore-live2d-studio": {
+   "pushed": "2027-01-02T10:06:32Z",
    "seen": ""
   },
   "Yufan-Du/SymbioSys-LLM-Serving": {
    "pushed": "2026-12-22T09:39:42Z",
-   "seen": ""
-  },
-  "FangKuaiAAA/DSDiveX": {
-   "pushed": "2027-01-01T20:07:08Z",
-   "seen": ""
-  },
-  "maiyulao-collective/maiyulao-cad": {
-   "pushed": "2027-01-01T20:38:31Z",
-   "seen": ""
-  },
-  "joeseesun/rockshot": {
-   "pushed": "2026-12-22T16:22:52Z",
    "seen": ""
   },
   "srvrsoorg/serveravatar-core": {
@@ -2211,373 +2134,337 @@
    "pushed": "2026-12-24T19:34:41Z",
    "seen": ""
   },
-  "HongyuHe/Paperbraid": {
-   "pushed": "2026-12-21T17:22:07Z",
+  "blackshrub/wavepost": {
+   "pushed": "2026-12-31T14:36:07Z",
+   "seen": ""
+  },
+  "ohackercego/blacktex": {
+   "pushed": "2026-12-31T15:16:40Z",
+   "seen": "ib8s2f"
+  },
+  "openindo/openindo.com": {
+   "pushed": "2027-01-02T09:53:01Z",
    "seen": ""
   },
   "nextlevelbuilder/emree-app": {
    "pushed": "2026-12-31T04:08:10Z",
    "seen": ""
   },
-  "project820/anthill": {
-   "pushed": "2027-01-01T04:39:32Z",
+  "HongyuHe/Paperbraid": {
+   "pushed": "2026-12-21T17:22:07Z",
    "seen": ""
   },
-  "postory-io/postory": {
-   "pushed": "2026-12-30T14:39:33Z",
-   "seen": ""
-  },
-  "HatsuneMiku3939/hermes-waltz": {
-   "pushed": "2027-01-01T15:50:18Z",
-   "seen": ""
-  },
-  "WorgenZhang/orca-mindtree": {
-   "pushed": "2026-12-30T13:16:55Z",
-   "seen": ""
-  },
-  "blackshrub/wavepost": {
-   "pushed": "2026-12-31T14:36:07Z",
-   "seen": ""
-  },
-  "trustabl/shadow-ai": {
-   "pushed": "2026-12-31T10:54:29Z",
-   "seen": ""
-  },
-  "saadkamal/opensky": {
-   "pushed": "2027-01-01T15:58:25Z",
-   "seen": ""
-  },
-  "HKUDS/Game-Anything": {
-   "pushed": "2027-01-01T18:51:33Z",
-   "seen": ""
-  },
-  "Covex-Code/covex-neuron": {
-   "pushed": "2026-12-31T14:59:51Z",
+  "FangKuaiAAA/DSDiveX": {
+   "pushed": "2027-01-02T05:31:39Z",
    "seen": ""
   },
   "hachly/madops": {
    "pushed": "2027-01-01T15:11:55Z",
    "seen": ""
   },
-  "corpdock-ai/corpdock": {
-   "pushed": "2026-12-28T10:27:31Z",
+  "trustabl/shadow-ai": {
+   "pushed": "2026-12-31T10:54:29Z",
    "seen": ""
   },
-  "Joker-x-dev/DeftHand": {
-   "pushed": "2026-12-29T12:04:00Z",
+  "HatsuneMiku3939/hermes-waltz": {
+   "pushed": "2027-01-02T07:29:51Z",
+   "seen": ""
+  },
+  "WorgenZhang/orca-mindtree": {
+   "pushed": "2027-01-02T02:59:58Z",
+   "seen": ""
+  },
+  "FURUYAN1234/furu-manga-automation": {
+   "pushed": "2027-01-02T07:48:08Z",
+   "seen": ""
+  },
+  "project820/anthill": {
+   "pushed": "2027-01-02T08:03:04Z",
+   "seen": ""
+  },
+  "51bodila/all-uncensored-ai": {
+   "pushed": "2026-12-28T07:22:11Z",
+   "seen": "79e24f"
+  },
+  "sc117-labs/plinth": {
+   "pushed": "2027-01-02T10:36:38Z",
+   "seen": "1xz24ud"
+  },
+  "Covex-Code/covex-neuron": {
+   "pushed": "2026-12-31T14:59:51Z",
+   "seen": ""
+  },
+  "LocalMaxxer/LocalMaxxer": {
+   "pushed": "2026-12-30T21:44:32Z",
+   "seen": "wqfnsb"
+  },
+  "web-casa/divemakeup": {
+   "pushed": "2026-12-31T04:45:01Z",
+   "seen": "oc5k6"
+  },
+  "maiyulao-collective/maiyulao-cad": {
+   "pushed": "2027-01-02T10:30:37Z",
+   "seen": ""
+  },
+  "corpdock-ai/corpdock": {
+   "pushed": "2026-12-28T10:27:31Z",
    "seen": ""
   },
   "sherwinvishesh/bungee": {
    "pushed": "2026-12-28T00:52:59Z",
    "seen": ""
   },
-  "EschatiaLabs/localdive": {
-   "pushed": "2027-01-01T12:45:18Z",
+  "oy-ai/konyok": {
+   "pushed": "2026-12-30T21:47:39Z",
    "seen": ""
   },
-  "ZackO2o/WenFeng": {
-   "pushed": "2027-01-01T20:31:15Z",
+  "recardo520/WingSH": {
+   "pushed": "2027-01-02T07:05:06Z",
    "seen": ""
+  },
+  "EschatiaLabs/localdive": {
+   "pushed": "2027-01-02T10:31:25Z",
+   "seen": ""
+  },
+  "ACE-Music/ACE-Music-V1-Flash": {
+   "pushed": "2027-01-02T10:27:53Z",
+   "seen": "1a4jbb4"
   },
   "icodehq/icode-dive": {
    "pushed": "2027-01-01T04:04:26Z",
    "seen": ""
   },
-  "oy-ai/konyok": {
-   "pushed": "2026-12-30T21:47:39Z",
-   "seen": ""
-  },
-  "ThinkOffApp/tensorfold-iphone": {
-   "pushed": "2026-12-29T11:22:36Z",
-   "seen": ""
-  },
-  "museaigen/awesome-muse-prompts": {
-   "pushed": "2026-12-30T09:19:12Z",
-   "seen": ""
-  },
-  "MassLab-SII/WorldAAKit": {
-   "pushed": "2026-12-31T03:21:28Z",
-   "seen": ""
-  },
-  "dialectmaterial/extensa": {
-   "pushed": "2027-01-01T20:36:00Z",
-   "seen": ""
-  },
-  "synvia-corp/Open-Higgsfield": {
-   "pushed": "2026-12-24T17:56:01Z",
-   "seen": ""
-  },
-  "indahcajames65/wan-video-cost-comparison": {
-   "pushed": "2026-12-31T20:45:16Z",
+  "Joker-x-dev/DeftHand": {
+   "pushed": "2027-01-02T10:09:26Z",
    "seen": ""
   },
   "loperdev/wingsuit": {
    "pushed": "2026-12-17T22:14:27Z",
    "seen": ""
   },
+  "ZackO2o/WenFeng": {
+   "pushed": "2027-01-02T08:14:57Z",
+   "seen": ""
+  },
+  "saadkamal/opensky": {
+   "pushed": "2027-01-02T10:34:51Z",
+   "seen": ""
+  },
+  "51bodila/jailbreak-ai": {
+   "pushed": "2026-12-22T13:29:23Z",
+   "seen": "1kch7k5"
+  },
   "V3sr/chonk.cpp": {
    "pushed": "2026-12-30T07:12:32Z",
    "seen": ""
   },
-  "vipeak/vipeak-ai-intro": {
-   "pushed": "2026-12-21T04:10:26Z",
+  "museaigen/awesome-muse-prompts": {
+   "pushed": "2026-12-30T09:19:12Z",
    "seen": ""
   },
-  "Hajimi0721owo/HachiMic": {
-   "pushed": "2026-12-30T03:23:44Z",
+  "indahcajames65/wan-video-cost-comparison": {
+   "pushed": "2026-12-31T20:45:16Z",
    "seen": ""
   },
-  "nyosegawa/irodori-cpu": {
-   "pushed": "2026-12-20T07:01:25Z",
+  "MassLab-SII/WorldAAKit": {
+   "pushed": "2026-12-31T03:21:28Z",
    "seen": ""
   },
-  "kantiai/kanti-tts": {
-   "pushed": "2027-01-01T11:13:57Z",
-   "seen": ""
-  },
-  "Enderfga/PixRenderer": {
-   "pushed": "2026-12-28T15:12:08Z",
-   "seen": ""
-  },
-  "rammcodes/rust-studio": {
-   "pushed": "2026-12-25T13:41:57Z",
-   "seen": ""
-  },
-  "TaobaoTmall-AlgorithmProducts/wearact": {
-   "pushed": "2026-12-29T10:09:49Z",
-   "seen": ""
-  },
-  "Jasper1277/muse-video-replica": {
-   "pushed": "2026-12-13T06:00:31Z",
-   "seen": ""
-  },
-  "dsAI-Q/h3-tela-Studio": {
-   "pushed": "2027-01-01T13:00:22Z",
-   "seen": ""
-  },
-  "RitOnchain/awesome-claude-trading": {
-   "pushed": "2026-12-09T10:21:23Z",
-   "seen": ""
-  },
-  "11charts/11charts-app": {
-   "pushed": "2026-12-24T17:40:06Z",
-   "seen": ""
-  },
-  "51bodila/quant-trading-math": {
-   "pushed": "2026-12-10T17:31:23Z",
-   "seen": ""
-  },
-  "Linus-Ma/CryptoPerpML": {
-   "pushed": "2026-12-14T04:07:15Z",
-   "seen": ""
-  },
-  "maxdeg0/awesome-astra-trading": {
-   "pushed": "2026-12-12T16:59:07Z",
-   "seen": ""
-  },
-  "AlphaPilotHQ/apilot": {
-   "pushed": "2027-01-01T15:29:28Z",
-   "seen": ""
-  },
-  "DipperPol/quant-formulas-trading": {
-   "pushed": "2026-12-10T10:18:43Z",
-   "seen": ""
-  },
-  "blsssdsavip/ai-trading-desk": {
-   "pushed": "2026-12-29T15:44:16Z",
-   "seen": ""
-  },
-  "kevinke1203/a-share-mcp": {
-   "pushed": "2027-01-01T03:56:35Z",
-   "seen": ""
-  },
-  "ea-forexlab/open-source-forex-ea": {
-   "pushed": "2026-12-21T15:28:16Z",
-   "seen": ""
-  },
-  "codesiddhant/3d-animator-lite": {
-   "pushed": "2027-01-01T15:38:34Z",
-   "seen": ""
-  },
-  "ruuOnChain/101-Quant-Strategies": {
-   "pushed": "2026-12-25T14:15:34Z",
-   "seen": ""
-  },
-  "heysanjeevv/mws-charts": {
-   "pushed": "2026-12-07T19:51:36Z",
-   "seen": ""
-  },
-  "Correr-Zhou/code2image-master": {
-   "pushed": "2026-12-28T08:26:51Z",
-   "seen": ""
-  },
-  "Naton1/printer": {
-   "pushed": "2027-01-01T20:28:28Z",
-   "seen": ""
-  },
-  "insogao/a-stock-quark": {
-   "pushed": "2026-12-31T11:14:40Z",
-   "seen": ""
-  },
-  "simonlin1212/Vibe-Quant": {
-   "pushed": "2026-12-21T14:52:53Z",
-   "seen": ""
-  },
-  "ChengTang1205/signal-brief": {
-   "pushed": "2026-12-31T03:56:40Z",
-   "seen": ""
-  },
-  "51bodila/awesome-grokbot-trading": {
-   "pushed": "2026-12-11T00:04:51Z",
-   "seen": ""
-  },
-  "BinCVER/nostos": {
-   "pushed": "2026-12-26T17:56:11Z",
-   "seen": ""
-  },
-  "MrDunum9/stock-ai-lab": {
-   "pushed": "2026-12-22T12:25:49Z",
-   "seen": ""
-  },
-  "naturalintell/open-financial-data": {
-   "pushed": "2026-12-29T19:15:07Z",
+  "synvia-corp/Open-Higgsfield": {
+   "pushed": "2026-12-24T17:56:01Z",
    "seen": ""
   },
   "lukaizj/prompt-gallery": {
    "pushed": "2027-01-01T12:56:25Z",
    "seen": ""
   },
-  "walidboulanouar/freefall": {
-   "pushed": "2026-12-30T17:25:09Z",
-   "seen": "1xg7kh2"
+  "TaobaoTmall-AlgorithmProducts/wearact": {
+   "pushed": "2026-12-29T10:09:49Z",
+   "seen": ""
   },
-  "context-dot-dev/blood-browser": {
-   "pushed": "2027-01-01T20:39:33Z",
-   "seen": "uk5i9s"
-  },
-  "rustyardorg/rustyard": {
-   "pushed": "2027-01-01T19:58:35Z",
-   "seen": "fd4nxe"
-  },
-  "nexu-io/opentv": {
-   "pushed": "2027-01-01T16:39:20Z",
-   "seen": "196mb6m"
-  },
-  "thom-heinrich/piratecontextprotocol": {
-   "pushed": "2026-12-30T11:28:46Z",
-   "seen": "v3lr3b"
-  },
-  "andrew-babo/gflow4ai": {
-   "pushed": "2027-01-01T05:46:30Z",
-   "seen": "q49n9y"
-  },
-  "NVlabs/nanolize": {
-   "pushed": "2026-12-30T15:52:33Z",
-   "seen": "vjjdpi"
-  },
-  "XHToken/spark-ace-harness": {
-   "pushed": "2026-12-31T07:02:59Z",
-   "seen": "1ai35rb"
-  },
-  "smixs/fabrika": {
-   "pushed": "2027-01-01T08:14:54Z",
-   "seen": "1ky2jkx"
-  },
-  "devxdh/tokrim": {
-   "pushed": "2027-01-01T17:40:48Z",
-   "seen": "9zzgde"
-  },
-  "yunjingyu/TruthBenchmark": {
-   "pushed": "2027-01-01T00:18:53Z",
-   "seen": "1d7ozpo"
-  },
-  "vharness/veriDSH": {
-   "pushed": "2026-12-26T02:54:39Z",
-   "seen": "j667qr"
-  },
-  "ashlrai/spool": {
-   "pushed": "2027-01-01T20:41:49Z",
-   "seen": "12rt07r"
-  },
-  "KrisWuli006/k-graph-saas": {
-   "pushed": "2026-12-31T06:46:26Z",
-   "seen": "jvmoz4"
-  },
-  "sc117-labs/plinth": {
-   "pushed": "2027-01-01T20:14:32Z",
-   "seen": "1xz24ud"
-  },
-  "future-agi/omega": {
-   "pushed": "2027-01-01T20:11:28Z",
-   "seen": "1kn9le1"
-  },
-  "51bodila/all-uncensored-ai": {
-   "pushed": "2026-12-28T07:22:11Z",
-   "seen": "79e24f"
-  },
-  "ACE-Music/ACE-Music-V1-Flash": {
-   "pushed": "2027-01-01T20:02:59Z",
-   "seen": "1a4jbb4"
-  },
-  "LocalMaxxer/LocalMaxxer": {
-   "pushed": "2026-12-30T21:44:32Z",
-   "seen": "wqfnsb"
-  },
-  "stencil-hq/tern": {
-   "pushed": "2027-01-01T20:25:37Z",
-   "seen": "1sspt6s"
-  },
-  "web-casa/divemakeup": {
-   "pushed": "2026-12-31T04:45:01Z",
-   "seen": "oc5k6"
-  },
-  "starixs/StarDive": {
-   "pushed": "2027-01-01T17:32:31Z",
-   "seen": "d2p0vc"
-  },
-  "ohackercego/blacktex": {
-   "pushed": "2026-12-31T15:16:40Z",
-   "seen": "ib8s2f"
-  },
-  "SSS-Sunshine/QwenDive": {
-   "pushed": "2027-01-01T17:27:41Z",
-   "seen": "e7vyfd"
-  },
-  "51bodila/jailbreak-ai": {
-   "pushed": "2026-12-22T13:29:23Z",
-   "seen": "1kch7k5"
-  },
-  "ThinkFlowLab/openSkydive": {
-   "pushed": "2027-01-01T11:58:37Z",
-   "seen": "1jdjfvi"
-  },
-  "MieMieeeee/ComfyUI-Mie-Tela": {
-   "pushed": "2027-01-01T06:51:00Z",
-   "seen": "1nkacvo"
+  "HKUDS/Game-Anything": {
+   "pushed": "2027-01-02T05:14:04Z",
+   "seen": ""
   },
   "ZSeven-W/craft-flow": {
    "pushed": "2027-01-01T14:24:35Z",
    "seen": "17aacf0"
   },
-  "OnlyTerp/TerpPilot": {
-   "pushed": "2027-01-01T20:38:41Z",
-   "seen": "1lij98s"
+  "ThinkOffApp/tensorfold-iphone": {
+   "pushed": "2027-01-02T08:32:43Z",
+   "seen": ""
   },
-  "matheusmongarde/carteirada": {
-   "pushed": "2027-01-01T15:29:29Z",
-   "seen": "9dub2u"
+  "nyosegawa/irodori-cpu": {
+   "pushed": "2026-12-20T07:01:25Z",
+   "seen": ""
   },
-  "0xh0ll0w/ChartDesk": {
-   "pushed": "2026-12-13T21:57:19Z",
-   "seen": "14sxtyb"
+  "vipeak/vipeak-ai-intro": {
+   "pushed": "2026-12-21T04:10:26Z",
+   "seen": ""
+  },
+  "Enderfga/PixRenderer": {
+   "pushed": "2026-12-28T15:12:08Z",
+   "seen": ""
+  },
+  "Hajimi0721owo/HachiMic": {
+   "pushed": "2027-01-02T03:23:40Z",
+   "seen": ""
+  },
+  "rammcodes/rust-studio": {
+   "pushed": "2026-12-25T13:41:57Z",
+   "seen": ""
+  },
+  "kantiai/kanti-tts": {
+   "pushed": "2027-01-02T09:36:26Z",
+   "seen": ""
+  },
+  "Correr-Zhou/code2image-master": {
+   "pushed": "2026-12-28T08:26:51Z",
+   "seen": ""
+  },
+  "Jasper1277/muse-video-replica": {
+   "pushed": "2026-12-13T06:00:31Z",
+   "seen": ""
+  },
+  "codesiddhant/3d-animator-lite": {
+   "pushed": "2027-01-01T15:38:34Z",
+   "seen": ""
+  },
+  "dsAI-Q/h3-tela-Studio": {
+   "pushed": "2027-01-02T09:04:55Z",
+   "seen": ""
+  },
+  "RitOnchain/awesome-claude-trading": {
+   "pushed": "2026-12-09T10:21:23Z",
+   "seen": ""
+  },
+  "51bodila/quant-trading-math": {
+   "pushed": "2026-12-10T17:31:23Z",
+   "seen": ""
+  },
+  "11charts/11charts-app": {
+   "pushed": "2026-12-24T17:40:06Z",
+   "seen": ""
+  },
+  "Linus-Ma/CryptoPerpML": {
+   "pushed": "2026-12-14T04:07:15Z",
+   "seen": ""
+  },
+  "dialectmaterial/extensa": {
+   "pushed": "2027-01-01T21:37:43Z",
+   "seen": ""
+  },
+  "blsssdsavip/ai-trading-desk": {
+   "pushed": "2026-12-29T15:44:16Z",
+   "seen": ""
+  },
+  "maxdeg0/awesome-astra-trading": {
+   "pushed": "2026-12-12T16:59:07Z",
+   "seen": ""
+  },
+  "DipperPol/quant-formulas-trading": {
+   "pushed": "2026-12-10T10:18:43Z",
+   "seen": ""
+  },
+  "kevinke1203/a-share-mcp": {
+   "pushed": "2027-01-01T03:56:35Z",
+   "seen": ""
+  },
+  "Naton1/printer": {
+   "pushed": "2027-01-01T20:28:28Z",
+   "seen": ""
+  },
+  "ea-forexlab/open-source-forex-ea": {
+   "pushed": "2026-12-21T15:28:16Z",
+   "seen": ""
+  },
+  "insogao/a-stock-quark": {
+   "pushed": "2026-12-31T11:14:40Z",
+   "seen": ""
+  },
+  "heysanjeevv/mws-charts": {
+   "pushed": "2026-12-07T19:51:36Z",
+   "seen": ""
+  },
+  "ruuOnChain/101-Quant-Strategies": {
+   "pushed": "2026-12-25T14:15:34Z",
+   "seen": ""
+  },
+  "simonlin1212/Vibe-Quant": {
+   "pushed": "2026-12-21T14:52:53Z",
+   "seen": ""
+  },
+  "MieMieeeee/ComfyUI-Mie-Tela": {
+   "pushed": "2027-01-02T07:39:17Z",
+   "seen": "1nkacvo"
+  },
+  "naturalintell/open-financial-data": {
+   "pushed": "2026-12-29T19:15:07Z",
+   "seen": ""
   },
   "Alan-su712/PrismQuant": {
    "pushed": "2027-01-01T11:51:18Z",
    "seen": "zl2trb"
   },
-  "UCAS-ZTC/Pelago": {
-   "pushed": "2027-01-01T20:08:59Z",
-   "seen": "8mcl9k"
+  "51bodila/awesome-grokbot-trading": {
+   "pushed": "2026-12-11T00:04:51Z",
+   "seen": ""
+  },
+  "0xh0ll0w/ChartDesk": {
+   "pushed": "2026-12-13T21:57:19Z",
+   "seen": "14sxtyb"
+  },
+  "matheusmongarde/carteirada": {
+   "pushed": "2027-01-01T15:29:29Z",
+   "seen": "9dub2u"
+  },
+  "MrDunum9/stock-ai-lab": {
+   "pushed": "2026-12-22T12:25:49Z",
+   "seen": ""
+  },
+  "ThinkFlowLab/openSkydive": {
+   "pushed": "2027-01-02T10:33:20Z",
+   "seen": "1jdjfvi"
+  },
+  "AlphaPilotHQ/apilot": {
+   "pushed": "2027-01-01T22:40:36Z",
+   "seen": ""
+  },
+  "ChengTang1205/signal-brief": {
+   "pushed": "2027-01-02T07:04:20Z",
+   "seen": ""
+  },
+  "6m44yq5zq8-create/LuminaStock": {
+   "pushed": "2026-12-24T12:33:42Z",
+   "seen": ""
+  },
+  "OnlyTerp/TerpPilot": {
+   "pushed": "2027-01-02T01:55:54Z",
+   "seen": "1lij98s"
+  },
+  "stencil-hq/tern": {
+   "pushed": "2027-01-02T10:25:17Z",
+   "seen": "1sspt6s"
+  },
+  "mynya/jingjing-voice": {
+   "pushed": "2027-01-02T00:27:27Z",
+   "seen": ""
+  },
+  "future-agi/omega": {
+   "pushed": "2027-01-02T10:24:42Z",
+   "seen": "1kn9le1"
+  },
+  "zeroharness-ai/zeroharness": {
+   "pushed": "2027-01-01T15:46:06Z",
+   "seen": "1g4pwb7"
+  },
+  "ashlrai/spool": {
+   "pushed": "2027-01-02T10:37:03Z",
+   "seen": "1y29oiy"
+  },
+  "SSS-Sunshine/QwenDive": {
+   "pushed": "2027-01-02T05:14:35Z",
+   "seen": "5lu50l"
   }
  }
 }
